@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30",
+  "fetchedAt": "2026-12-01",
   "source": "slotsreach",
   "total": 6562,
   "thumbs": {
@@ -8359,7 +8359,7 @@
       "releaseDate": "2026-10-01",
       "rating": 7,
       "payType": "scatter-pays",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Greek",
         "Mythology",
@@ -8392,7 +8392,7 @@
       "releaseDate": "2026-10-01",
       "rating": 7,
       "payType": "cluster",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Horror",
         "Gothic",
@@ -8426,7 +8426,7 @@
       "releaseDate": "2026-10-01",
       "rating": 7,
       "payType": "megaways",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Horror",
         "Gothic"
