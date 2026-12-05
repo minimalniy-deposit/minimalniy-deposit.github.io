@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-05",
   "source": "slotsreach",
-  "total": 6562,
+  "total": 6589,
   "thumbs": {
     "downloaded": 0,
     "failed": 0,
@@ -1254,8 +1254,8 @@
         "Scatter",
         "Multiplier",
         "Buy Bonus",
-        "Xways",
-        "Xnudge"
+        "xWays",
+        "xNudge"
       ],
       "image": "/slots/img/mental-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/mental-nolimit-city-gameplay.webp",
@@ -4431,7 +4431,7 @@
         "Comedy"
       ],
       "features": [
-        "Xways",
+        "xWays",
         "Free Spins",
         "Sticky Wilds",
         "Expanding Grid",
@@ -4760,11 +4760,11 @@
         "Crime"
       ],
       "features": [
-        "Xnudge",
+        "xNudge",
         "Ways",
         "Free Spins",
         "Buy Bonus",
-        "Xways",
+        "xWays",
         "Split Symbols",
         "Respins"
       ],
@@ -5660,10 +5660,10 @@
       ],
       "features": [
         "Expanding Grid",
-        "Xnudge",
+        "xNudge",
         "Buy Bonus",
         "Ante Bet",
-        "Xways",
+        "xWays",
         "Split Symbols",
         "Expanding Symbols",
         "Free Spins"
@@ -6084,7 +6084,7 @@
         "Mexican"
       ],
       "features": [
-        "Xnudge",
+        "xNudge",
         "Respins",
         "Sticky Wilds",
         "Free Spins",
@@ -6216,9 +6216,9 @@
       ],
       "features": [
         "Ways",
-        "Xways",
+        "xWays",
         "Split Symbols",
-        "Xnudge",
+        "xNudge",
         "Wild",
         "Scatter",
         "Free Spins"
@@ -6682,7 +6682,7 @@
         "Dark"
       ],
       "features": [
-        "Xways",
+        "xWays",
         "Tumble",
         "Buy Bonus"
       ],
@@ -6878,8 +6878,8 @@
         "Crime"
       ],
       "features": [
-        "Xways",
-        "Xnudge",
+        "xWays",
+        "xNudge",
         "Free Spins",
         "Buy Bonus"
       ],
@@ -7137,7 +7137,7 @@
         "Zombies"
       ],
       "features": [
-        "Xways",
+        "xWays",
         "Free Spins",
         "Buy Bonus",
         "Sticky Wilds",
@@ -7171,8 +7171,8 @@
         "Tv Movie"
       ],
       "features": [
-        "Xways",
-        "Xnudge",
+        "xWays",
+        "xNudge",
         "Free Spins",
         "Buy Bonus",
         "Expanding Grid",
@@ -7329,7 +7329,7 @@
         "Urban"
       ],
       "features": [
-        "Xways",
+        "xWays",
         "Split Symbols",
         "Jumping Wilds",
         "Mystery Symbol",
@@ -8327,7 +8327,7 @@
       "releaseDate": "2026-10-05",
       "rating": 7,
       "payType": "lines",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Underwater",
         "Treasure",
