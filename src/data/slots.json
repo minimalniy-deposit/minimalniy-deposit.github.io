@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-06",
   "source": "slotsreach",
-  "total": 6589,
+  "total": 6593,
   "thumbs": {
     "downloaded": 0,
     "failed": 0,
@@ -8293,7 +8293,7 @@
       "releaseDate": "2026-10-06",
       "rating": 7,
       "payType": "cluster",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Horror",
         "Voodoo",
