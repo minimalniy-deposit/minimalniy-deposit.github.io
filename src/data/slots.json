@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-06",
+  "fetchedAt": "2026-12-08",
   "source": "slotsreach",
-  "total": 6593,
+  "total": 6609,
   "thumbs": {
     "downloaded": 0,
     "failed": 0,
@@ -8261,7 +8261,7 @@
       "releaseDate": "2026-10-08",
       "rating": 7,
       "payType": "cluster",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Food",
         "Asian"
