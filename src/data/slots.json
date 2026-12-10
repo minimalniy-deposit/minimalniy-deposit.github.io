@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-09",
+  "fetchedAt": "2026-12-10",
   "source": "slotsreach",
-  "total": 6616,
+  "total": 6626,
   "thumbs": {
-    "downloaded": 0,
+    "downloaded": 2,
     "failed": 0,
     "errors": {}
   },
@@ -637,40 +637,6 @@
       "demoUrl": null
     },
     {
-      "slug": "gates-of-olympus-super-scatter-pragmatic-play",
-      "name": "Gates of Olympus Super Scatter",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.5,
-      "volatility": "very-high",
-      "maxWin": "50,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2025-04-28",
-      "rating": 9,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Greek",
-        "Gods",
-        "Fantasy"
-      ],
-      "features": [
-        "Free Spins",
-        "Scatter",
-        "Buy Bonus",
-        "Ante Bet",
-        "Multiplier",
-        "Tumble",
-        "Jackpot",
-        "Retrigger"
-      ],
-      "image": "/slots/img/gates-of-olympus-super-scatter-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/gates-of-olympus-super-scatter-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/gates-of-olympus-super-scatter-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "mental-2-nolimit-city",
       "name": "Mental 2",
       "provider": "Nolimit City",
@@ -1260,39 +1226,6 @@
       "image": "/slots/img/mental-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/mental-nolimit-city-gameplay.webp",
       "sourceUrl": "https://slotsreach.com/games/mental-nolimit-city",
-      "demoUrl": null
-    },
-    {
-      "slug": "big-bass-bonanza-pragmatic-play",
-      "name": "Big Bass Bonanza",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.71,
-      "volatility": "medium-high",
-      "maxWin": "2,100x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2020-12-14",
-      "rating": 9,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fishing",
-        "Animals",
-        "Money",
-        "Underwater"
-      ],
-      "features": [
-        "Free Spins",
-        "Cash Collect",
-        "Symbol Collection",
-        "Multiplier",
-        "Retrigger",
-        "Random Features"
-      ],
-      "image": "/slots/img/big-bass-bonanza-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/big-bass-bonanza-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/big-bass-bonanza-pragmatic-play",
       "demoUrl": null
     },
     {
@@ -10010,6 +9943,73 @@
       "image": "/slots/img/le-bruno-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-bruno-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/le-bruno-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "le-prechaun-hacksaw-gaming",
+      "name": "Le Prechaun",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 96.28,
+      "volatility": "very-high",
+      "maxWin": "15,000x",
+      "grid": "6x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-16",
+      "rating": 7,
+      "payType": "scatter-pays",
+      "isNew": false,
+      "themes": [
+        "Irish",
+        "Fantasy",
+        "Lucky"
+      ],
+      "features": [
+        "Scatter Pays",
+        "Tumble",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Free Spins",
+        "Buy Bonus",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/le-prechaun-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/le-prechaun-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/le-prechaun-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "enriched-wicked-games",
+      "name": "Enriched",
+      "provider": "Wicked Games",
+      "providerSlug": "wicked-games",
+      "rtp": 96.17,
+      "volatility": "very-high",
+      "maxWin": "10,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-16",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Comedy",
+        "Cartoon"
+      ],
+      "features": [
+        "Hold And Win",
+        "Free Spins",
+        "Wheel Bonus",
+        "Multiplier",
+        "Buy Bonus",
+        "Ante Bet",
+        "Wild",
+        "Scatter"
+      ],
+      "image": "/slots/img/enriched-wicked-games.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/enriched-wicked-games/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/enriched-wicked-games",
       "demoUrl": null
     }
   ]
