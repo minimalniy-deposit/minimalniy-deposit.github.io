@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-11",
   "source": "slotsreach",
-  "total": 6626,
+  "total": 6629,
   "thumbs": {
-    "downloaded": 2,
+    "downloaded": 0,
     "failed": 0,
     "errors": {}
   },
@@ -6992,7 +6992,7 @@
       "provider": "Hacksaw Gaming",
       "providerSlug": "hacksaw-gaming",
       "rtp": 96.38,
-      "volatility": "high",
+      "volatility": "very-high",
       "maxWin": "12,500x",
       "grid": "5x5",
       "hitFrequency": 19.36,
