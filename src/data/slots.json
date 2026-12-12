@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-11",
+  "fetchedAt": "2026-12-12",
   "source": "slotsreach",
-  "total": 6629,
+  "total": 6635,
   "thumbs": {
-    "downloaded": 0,
+    "downloaded": 4,
     "failed": 0,
     "errors": {}
   },
@@ -1166,36 +1166,6 @@
       "demoUrl": null
     },
     {
-      "slug": "sugar-rush-pragmatic-play",
-      "name": "Sugar Rush",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.5,
-      "volatility": "high",
-      "maxWin": "5,000x",
-      "grid": "7x7",
-      "hitFrequency": 34.48,
-      "releaseDate": "2022-06-30",
-      "rating": 9,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Candy",
-        "Food"
-      ],
-      "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Free Spins",
-        "Buy Bonus"
-      ],
-      "image": "/slots/img/sugar-rush-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/sugar-rush-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/sugar-rush-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "mental-nolimit-city",
       "name": "Mental",
       "provider": "Nolimit City",
@@ -1262,7 +1232,7 @@
         "Volatility Switch"
       ],
       "image": "/slots/img/money-train-5-relax-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/money-train-5-relax-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/money-train-5-relax-gaming/gameplay-1-20261031.webp",
       "sourceUrl": "https://slotsreach.com/games/money-train-5-relax-gaming",
       "demoUrl": null
     },
@@ -1371,7 +1341,7 @@
         "Scatter"
       ],
       "image": "/slots/img/le-outlaw-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/le-outlaw-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/le-outlaw-hacksaw-gaming/gameplay-1-20261031.webp",
       "sourceUrl": "https://slotsreach.com/games/le-outlaw-hacksaw-gaming",
       "demoUrl": null
     },
@@ -7268,8 +7238,8 @@
         "Mystery Symbol",
         "Buy Bonus",
         "Ways",
-        "Wild Symbol",
-        "Scatter"
+        "Scatter",
+        "Wild"
       ],
       "image": "/slots/img/san-quentin-xways-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/san-quentin-nolimit-city-gameplay.webp",
@@ -7837,40 +7807,6 @@
       "demoUrl": null
     },
     {
-      "slug": "le-clubber-hacksaw-gaming",
-      "name": "Le Clubber",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.34,
-      "volatility": "medium",
-      "maxWin": "10,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2026-11-03",
-      "rating": 7,
-      "payType": "cluster",
-      "isNew": true,
-      "themes": [
-        "Nightlife",
-        "Disco",
-        "Party"
-      ],
-      "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Symbol Collection",
-        "Instant Prize",
-        "Cash Collect",
-        "Multiplier",
-        "Free Spins",
-        "Buy Bonus"
-      ],
-      "image": "/slots/img/le-clubber-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/le-clubber-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-clubber-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "nuclear-tumble-relax-gaming",
       "name": "Nuclear Tumble",
       "provider": "Relax Gaming",
@@ -8071,7 +8007,7 @@
         "Ante Bet"
       ],
       "image": "/slots/img/dont-die-wicked-games.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/dont-die-wicked-games/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/dont-die-wicked-games/gameplay-1-20261024.webp",
       "sourceUrl": "https://slotsreach.com/games/dont-die-wicked-games",
       "demoUrl": null
     },
@@ -8243,7 +8179,7 @@
         "Scatter"
       ],
       "image": "/slots/img/demonic-dolls-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/demonic-dolls-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/demonic-dolls-hacksaw-gaming/gameplay-1-20261029.webp",
       "sourceUrl": "https://slotsreach.com/games/demonic-dolls-hacksaw-gaming",
       "demoUrl": null
     },
@@ -8275,7 +8211,7 @@
         "Multiplier"
       ],
       "image": "/slots/img/deep-sea-frenzy-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/deep-sea-frenzy-pragmatic-play/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/deep-sea-frenzy-pragmatic-play/gameplay-1-20261027.webp",
       "sourceUrl": "https://slotsreach.com/games/deep-sea-frenzy-pragmatic-play",
       "demoUrl": null
     },
@@ -8374,7 +8310,7 @@
         "Scatter"
       ],
       "image": "/slots/img/forever-split-megaways-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/forever-split-megaways-pragmatic-play/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/forever-split-megaways-pragmatic-play/gameplay-1-20261028.webp",
       "sourceUrl": "https://slotsreach.com/games/forever-split-megaways-pragmatic-play",
       "demoUrl": null
     },
@@ -8474,7 +8410,7 @@
         "Retrigger"
       ],
       "image": "/slots/img/gates-of-olympus-2500-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/gates-of-olympus-2500-pragmatic-play/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/gates-of-olympus-2500-pragmatic-play/gameplay-1-20261029.webp",
       "sourceUrl": "https://slotsreach.com/games/gates-of-olympus-2500-pragmatic-play",
       "demoUrl": null
     },
@@ -8544,7 +8480,7 @@
         "Wild"
       ],
       "image": "/slots/img/concrete-cowboys-elk-studios.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/concrete-cowboys-elk-studios/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/concrete-cowboys-elk-studios/gameplay-1-20261030.webp",
       "sourceUrl": "https://slotsreach.com/games/concrete-cowboys-elk-studios",
       "demoUrl": null
     },
@@ -8577,7 +8513,7 @@
         "Retrigger"
       ],
       "image": "/slots/img/bonanza-billion-merge-up-bgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/bonanza-billion-merge-up-bgaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/bonanza-billion-merge-up-bgaming/gameplay-1-20261020.webp",
       "sourceUrl": "https://slotsreach.com/games/bonanza-billion-merge-up-bgaming",
       "demoUrl": null
     },
@@ -8815,42 +8751,8 @@
         "Ante Bet"
       ],
       "image": "/slots/img/pots-of-power-dragons-blessing-avatarux.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/pots-of-power-dragons-blessing-avatarux/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/pots-of-power-dragons-blessing-avatarux/gameplay-1-20261024.webp",
       "sourceUrl": "https://slotsreach.com/games/pots-of-power-dragons-blessing-avatarux",
-      "demoUrl": null
-    },
-    {
-      "slug": "crabbys-gold-iii-playn-go",
-      "name": "Crabby's Gold III",
-      "provider": "Play'n GO",
-      "providerSlug": "playn-go",
-      "rtp": 96.2,
-      "volatility": "medium",
-      "maxWin": "35,000x",
-      "grid": "6x4",
-      "hitFrequency": 31.15,
-      "releaseDate": "2026-09-11",
-      "rating": 7,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Pirate",
-        "Treasure",
-        "Gold",
-        "Adventure"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Cash Collect",
-        "Expanding Wilds",
-        "Sticky Wilds",
-        "Multiplier",
-        "Gamble"
-      ],
-      "image": "/slots/img/crabbys-gold-iii-playn-go.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/crabbys-gold-iii-playn-go/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/crabbys-gold-iii-playn-go",
       "demoUrl": null
     },
     {
@@ -9092,7 +8994,7 @@
         "Scatter"
       ],
       "image": "/slots/img/dragons-pub-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/dragons-pub-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/dragons-pub-hacksaw-gaming/gameplay-1-20261028.webp",
       "sourceUrl": "https://slotsreach.com/games/dragons-pub-hacksaw-gaming",
       "demoUrl": null
     },
@@ -9158,7 +9060,7 @@
         "Bonus Game"
       ],
       "image": "/slots/img/unleashed-chaos-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/unleashed-chaos-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/unleashed-chaos-hacksaw-gaming/gameplay-1-20261030.webp",
       "sourceUrl": "https://slotsreach.com/games/unleashed-chaos-hacksaw-gaming",
       "demoUrl": null
     },
@@ -9258,46 +9160,8 @@
         "Random Wilds"
       ],
       "image": "/slots/img/tipping-point-drop-zone-relax-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/tipping-point-drop-zone-relax-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/tipping-point-drop-zone-relax-gaming/gameplay-1-20261029.webp",
       "sourceUrl": "https://slotsreach.com/games/tipping-point-drop-zone-relax-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "buffalo-blitz-3-playtech",
-      "name": "Buffalo Blitz 3",
-      "provider": "Playtech",
-      "providerSlug": "playtech",
-      "rtp": 95.55,
-      "volatility": "high",
-      "maxWin": "4,684x",
-      "grid": "6x4",
-      "hitFrequency": null,
-      "releaseDate": "2026-08-23",
-      "rating": 7,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Buffalo",
-        "Animals",
-        "American",
-        "Nature"
-      ],
-      "features": [
-        "Ways",
-        "Free Spins",
-        "Buy Bonus",
-        "Ante Bet",
-        "Expanding Grid",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Symbol Collection",
-        "Symbol Transformation",
-        "Retrigger"
-      ],
-      "image": "/slots/img/buffalo-blitz-3-playtech.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/buffalo-blitz-3-playtech/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/buffalo-blitz-3-playtech",
       "demoUrl": null
     },
     {
@@ -9330,7 +9194,7 @@
         "Bonus Game"
       ],
       "image": "/slots/img/spicy-sixsixsix-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/spicy-sixsixsix-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/spicy-sixsixsix-hacksaw-gaming/gameplay-1-20261028.webp",
       "sourceUrl": "https://slotsreach.com/games/spicy-sixsixsix-hacksaw-gaming",
       "demoUrl": null
     },
@@ -9466,7 +9330,7 @@
         "Retrigger"
       ],
       "image": "/slots/img/decay-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/decay-hacksaw-gaming/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/decay-hacksaw-gaming/gameplay-1-20261029.webp",
       "sourceUrl": "https://slotsreach.com/games/decay-hacksaw-gaming",
       "demoUrl": null
     },
@@ -9500,7 +9364,7 @@
         "Mega Fire Blaze"
       ],
       "image": "/slots/img/mega-fire-blaze-coyol-diosa-de-la-luna-playtech.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/mega-fire-blaze-coyol-diosa-de-la-luna-playtech/gameplay-1.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/mega-fire-blaze-coyol-diosa-de-la-luna-playtech/gameplay-1-20261028.webp",
       "sourceUrl": "https://slotsreach.com/games/mega-fire-blaze-coyol-diosa-de-la-luna-playtech",
       "demoUrl": null
     },
@@ -10010,6 +9874,144 @@
       "image": "/slots/img/enriched-wicked-games.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/enriched-wicked-games/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/enriched-wicked-games",
+      "demoUrl": null
+    },
+    {
+      "slug": "the-robbery-betsoft",
+      "name": "The Robbery",
+      "provider": "Betsoft",
+      "providerSlug": "betsoft",
+      "rtp": 96.13,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-16",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Steampunk"
+      ],
+      "features": [
+        "Cash Collect",
+        "Instant Prize",
+        "Free Spins",
+        "Expanding Grid",
+        "Buy Bonus",
+        "Wild",
+        "Scatter",
+        "Jackpot"
+      ],
+      "image": "/slots/img/the-robbery-betsoft.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/the-robbery-betsoft/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/the-robbery-betsoft",
+      "demoUrl": null
+    },
+    {
+      "slug": "bolts-of-zeus-coin-grid-microgaming",
+      "name": "Bolts of Zeus Coin Grid",
+      "provider": "Microgaming",
+      "providerSlug": "microgaming",
+      "rtp": 96,
+      "volatility": "very-high",
+      "maxWin": "13,282x",
+      "grid": "5x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-15",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Greek",
+        "Gods",
+        "Mythology"
+      ],
+      "features": [
+        "Hold And Win",
+        "Respins",
+        "Jackpot",
+        "Symbol Collection",
+        "Cash Collect",
+        "Multiplier",
+        "Stacked Symbols",
+        "Free Spins",
+        "Buy Bonus"
+      ],
+      "image": "/slots/img/bolts-of-zeus-coin-grid-microgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/bolts-of-zeus-coin-grid-microgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/bolts-of-zeus-coin-grid-microgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "phoenix-blaze-microgaming",
+      "name": "Phoenix Blaze",
+      "provider": "Microgaming",
+      "providerSlug": "microgaming",
+      "rtp": 96.05,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "5x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-15",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Fire",
+        "Volcano",
+        "Mythology",
+        "Fantasy"
+      ],
+      "features": [
+        "Hold And Win",
+        "Respins",
+        "Jackpot",
+        "Buy Bonus",
+        "Free Spins",
+        "Multiplier",
+        "Cash Collect",
+        "Symbol Collection",
+        "Expanding Grid",
+        "Stacked Symbols"
+      ],
+      "image": "/slots/img/phoenix-blaze-microgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/phoenix-blaze-microgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/phoenix-blaze-microgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "train-heist-johnny-cash-bgaming",
+      "name": "Train Heist Johnny Cash",
+      "provider": "BGaming",
+      "providerSlug": "bgaming",
+      "rtp": 97,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "6x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-09",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Trains"
+      ],
+      "features": [
+        "Cluster Pays",
+        "Tumble",
+        "Cash Collect",
+        "Multiplier",
+        "Wild",
+        "Free Spins",
+        "Buy Bonus",
+        "Ante Bet"
+      ],
+      "image": "/slots/img/train-heist-johnny-cash-bgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/train-heist-johnny-cash-bgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/train-heist-johnny-cash-bgaming",
       "demoUrl": null
     }
   ]
