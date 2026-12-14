@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-14",
   "source": "slotsreach",
-  "total": 6635,
+  "total": 6649,
   "thumbs": {
-    "downloaded": 4,
+    "downloaded": 2,
     "failed": 0,
     "errors": {}
   },
@@ -8024,7 +8024,7 @@
       "releaseDate": "2026-10-14",
       "rating": 7,
       "payType": "ways",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Horror",
         "Romance",
@@ -8059,7 +8059,7 @@
       "releaseDate": "2026-10-14",
       "rating": 7,
       "payType": "scatter-pays",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Pirate",
         "Treasure"
@@ -8346,39 +8346,6 @@
       "image": "/slots/img/moon-dynasty-backseat-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/moon-dynasty-backseat-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/moon-dynasty-backseat-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "three-pots-of-the-genie-playn-go",
-      "name": "Three Pots of the Genie",
-      "provider": "Play'n GO",
-      "providerSlug": "playn-go",
-      "rtp": 96.2,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "6x4",
-      "hitFrequency": null,
-      "releaseDate": "2026-09-29",
-      "rating": 7,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Arabian",
-        "Aladdin",
-        "Magic"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Cash Collect",
-        "Instant Prize",
-        "Symbol Collection",
-        "Scatter",
-        "Wild"
-      ],
-      "image": "/slots/img/three-pots-of-the-genie-playn-go.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/three-pots-of-the-genie-play-n-go/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/three-pots-of-the-genie-playn-go",
       "demoUrl": null
     },
     {
@@ -8890,38 +8857,6 @@
       "image": "/slots/img/grizzly-stampede-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/grizzly-stampede-elk-studios/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/grizzly-stampede-elk-studios",
-      "demoUrl": null
-    },
-    {
-      "slug": "prosperity-lanterns-pg-soft",
-      "name": "Prosperity Lanterns",
-      "provider": "PG Soft",
-      "providerSlug": "pg-soft",
-      "rtp": 96.77,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "5x3",
-      "hitFrequency": 34.01,
-      "releaseDate": "2026-09-01",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Chinese",
-        "Festival",
-        "Fortune",
-        "Sky"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Multiplier",
-        "Expanding Grid",
-        "Random Features"
-      ],
-      "image": "/slots/img/prosperity-lanterns-pg-soft.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/prosperity-lanterns-pg-soft/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/prosperity-lanterns-pg-soft",
       "demoUrl": null
     },
     {
@@ -10012,6 +9947,72 @@
       "image": "/slots/img/train-heist-johnny-cash-bgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/train-heist-johnny-cash-bgaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/train-heist-johnny-cash-bgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "monopoly-rush-hour-big-time-gaming",
+      "name": "Monopoly Rush Hour",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.51,
+      "volatility": "high",
+      "maxWin": "28,600x",
+      "grid": "4x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-08",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Board Game",
+        "Money",
+        "Luxury"
+      ],
+      "features": [
+        "Bonus Game",
+        "Multiplier",
+        "Free Spins",
+        "Buy Bonus",
+        "Random Features",
+        "Wild"
+      ],
+      "image": "/slots/img/monopoly-rush-hour-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/monopoly-rush-hour-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/monopoly-rush-hour-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "big-bass-blast-pragmatic-play",
+      "name": "Big Bass Blast",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "5x3",
+      "hitFrequency": 10.64,
+      "releaseDate": "2026-07-06",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Fishing",
+        "Nature",
+        "Animals"
+      ],
+      "features": [
+        "Free Spins",
+        "Cash Collect",
+        "Multiplier",
+        "Buy Bonus",
+        "Ante Bet",
+        "Scatter",
+        "Wild",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/big-bass-blast-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/big-bass-blast-pragmatic-play/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/big-bass-blast-pragmatic-play",
       "demoUrl": null
     }
   ]
