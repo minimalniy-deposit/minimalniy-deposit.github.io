@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-16",
   "source": "slotsreach",
-  "total": 6649,
+  "total": 6669,
   "thumbs": {
-    "downloaded": 2,
+    "downloaded": 0,
     "failed": 0,
     "errors": {}
   },
@@ -7991,7 +7991,7 @@
       "releaseDate": "2026-10-15",
       "rating": 7,
       "payType": "lines",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Comedy",
         "Sci Fi"
