@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-18",
   "source": "slotsreach",
-  "total": 6669,
+  "total": 6693,
   "thumbs": {
-    "downloaded": 0,
+    "downloaded": 1,
     "failed": 0,
     "errors": {}
   },
@@ -5645,38 +5645,6 @@
       "demoUrl": null
     },
     {
-      "slug": "pirots-2-elk-studios",
-      "name": "Pirots 2",
-      "provider": "ELK Studios",
-      "providerSlug": "elk-studios",
-      "rtp": 94,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "6x6-8x8",
-      "hitFrequency": 25.4,
-      "releaseDate": "2023-11-07",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Dinosaurs",
-        "Jungle",
-        "Adventure",
-        "Cartoon"
-      ],
-      "features": [
-        "Symbol Collection",
-        "Cluster Pays",
-        "Expanding Grid",
-        "Free Spins",
-        "Buy Bonus"
-      ],
-      "image": "/slots/img/pirots-2-elk-studios.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/pirots-2-elk-studios/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/pirots-2-elk-studios",
-      "demoUrl": null
-    },
-    {
       "slug": "eye-of-the-panda-hacksaw-gaming",
       "name": "Eye of the Panda",
       "provider": "Hacksaw Gaming",
@@ -10013,6 +9981,40 @@
       "image": "/slots/img/big-bass-blast-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/big-bass-blast-pragmatic-play/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/big-bass-blast-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "monopoly-megapots-big-time-gaming",
+      "name": "Monopoly Megapots",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.45,
+      "volatility": "high",
+      "maxWin": "98,850x",
+      "grid": "6x2-7",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-03",
+      "rating": 7,
+      "payType": "megaways",
+      "isNew": false,
+      "themes": [
+        "Board Game",
+        "Money",
+        "Luxury"
+      ],
+      "features": [
+        "Megaways",
+        "Tumble",
+        "Hold And Win",
+        "Jackpot",
+        "Multiplier",
+        "Free Spins",
+        "Buy Bonus",
+        "Cash Collect"
+      ],
+      "image": "/slots/img/monopoly-megapots-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/monopoly-megapots-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/monopoly-megapots-big-time-gaming",
       "demoUrl": null
     }
   ]
