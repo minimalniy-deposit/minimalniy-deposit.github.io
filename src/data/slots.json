@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "source": "slotsreach",
-  "total": 6693,
+  "total": 6706,
   "thumbs": {
-    "downloaded": 1,
+    "downloaded": 5,
     "failed": 0,
     "errors": {}
   },
@@ -1832,41 +1832,6 @@
       "image": "/slots/img/sweet-bonanza-2500-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sweet-bonanza-2500-pragmatic-play/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/sweet-bonanza-2500-pragmatic-play",
-      "demoUrl": null
-    },
-    {
-      "slug": "huff-n-puff-collectr-elk-studios",
-      "name": "Huff N' Puff CollectR",
-      "provider": "ELK Studios",
-      "providerSlug": "elk-studios",
-      "rtp": 96,
-      "volatility": "high",
-      "maxWin": "5,000x",
-      "grid": "6x6-8x8",
-      "hitFrequency": 26,
-      "releaseDate": "2026-04-23",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Cartoon",
-        "Animals"
-      ],
-      "features": [
-        "Symbol Collection",
-        "Tumble",
-        "Expanding Grid",
-        "Wild",
-        "Buy Bonus",
-        "Bonus Game",
-        "Multiplier",
-        "Wheel Bonus",
-        "Level Up",
-        "Symbol Transformation"
-      ],
-      "image": "/slots/img/huff-n-puff-collectr-elk-studios.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/huff-n-puff-collectr-elk-studios/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/huff-n-puff-collectr-elk-studios",
       "demoUrl": null
     },
     {
@@ -8588,74 +8553,6 @@
       "demoUrl": null
     },
     {
-      "slug": "thunder-coins-xxl-booster-cells-playson",
-      "name": "Thunder Coins XXL: Booster Cells",
-      "provider": "Playson",
-      "providerSlug": "playson",
-      "rtp": 95.65,
-      "volatility": "high",
-      "maxWin": "12,000x",
-      "grid": "3x5",
-      "hitFrequency": null,
-      "releaseDate": "2026-09-17",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fruit",
-        "Classic",
-        "Gold"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Cash Collect",
-        "Buy Bonus",
-        "Ante Bet",
-        "Jackpot",
-        "Booster",
-        "Random Features"
-      ],
-      "image": "/slots/img/thunder-coins-xxl-booster-cells-playson.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/thunder-coins-xxl-booster-cells-playson/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/thunder-coins-xxl-booster-cells-playson",
-      "demoUrl": null
-    },
-    {
-      "slug": "mahjong-wilds-link-merge-microgaming",
-      "name": "Mahjong Wilds Link & Merge",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96.16,
-      "volatility": "very-high",
-      "maxWin": "10,000x",
-      "grid": "6x6",
-      "hitFrequency": null,
-      "releaseDate": "2026-09-16",
-      "rating": 7,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Mahjong",
-        "Chinese",
-        "Fortune"
-      ],
-      "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Hold And Win",
-        "Free Spins",
-        "Buy Bonus",
-        "Jackpot",
-        "Multiplier",
-        "Big Symbols"
-      ],
-      "image": "/slots/img/mahjong-wilds-link-merge-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/mahjong-wilds-link-merge-microgaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/mahjong-wilds-link-merge-microgaming",
-      "demoUrl": null
-    },
-    {
       "slug": "pots-of-power-dragons-blessing-avatarux",
       "name": "Pots of Power: Dragon's Blessing",
       "provider": "AvatarUX",
@@ -9813,78 +9710,6 @@
       "demoUrl": null
     },
     {
-      "slug": "bolts-of-zeus-coin-grid-microgaming",
-      "name": "Bolts of Zeus Coin Grid",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96,
-      "volatility": "very-high",
-      "maxWin": "13,282x",
-      "grid": "5x5",
-      "hitFrequency": null,
-      "releaseDate": "2026-07-15",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Greek",
-        "Gods",
-        "Mythology"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Jackpot",
-        "Symbol Collection",
-        "Cash Collect",
-        "Multiplier",
-        "Stacked Symbols",
-        "Free Spins",
-        "Buy Bonus"
-      ],
-      "image": "/slots/img/bolts-of-zeus-coin-grid-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/bolts-of-zeus-coin-grid-microgaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/bolts-of-zeus-coin-grid-microgaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "phoenix-blaze-microgaming",
-      "name": "Phoenix Blaze",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96.05,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "5x4",
-      "hitFrequency": null,
-      "releaseDate": "2026-07-15",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fire",
-        "Volcano",
-        "Mythology",
-        "Fantasy"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Jackpot",
-        "Buy Bonus",
-        "Free Spins",
-        "Multiplier",
-        "Cash Collect",
-        "Symbol Collection",
-        "Expanding Grid",
-        "Stacked Symbols"
-      ],
-      "image": "/slots/img/phoenix-blaze-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/phoenix-blaze-microgaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/phoenix-blaze-microgaming",
-      "demoUrl": null
-    },
-    {
       "slug": "train-heist-johnny-cash-bgaming",
       "name": "Train Heist Johnny Cash",
       "provider": "BGaming",
@@ -10015,6 +9840,174 @@
       "image": "/slots/img/monopoly-megapots-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monopoly-megapots-big-time-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/monopoly-megapots-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "the-gem-master-betsoft",
+      "name": "The Gem Master",
+      "provider": "Betsoft",
+      "providerSlug": "betsoft",
+      "rtp": 96.18,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "5x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-02",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Gems",
+        "Luxury"
+      ],
+      "features": [
+        "Hold And Win",
+        "Cash Collect",
+        "Multiplier",
+        "Free Spins",
+        "Wild",
+        "Buy Bonus",
+        "Ante Bet",
+        "Respins"
+      ],
+      "image": "/slots/img/the-gem-master-betsoft.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/the-gem-master-betsoft/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/the-gem-master-betsoft",
+      "demoUrl": null
+    },
+    {
+      "slug": "fruit-shop-grand-re-opening-netent",
+      "name": "Fruit Shop Grand Re-Opening",
+      "provider": "NetEnt",
+      "providerSlug": "netent",
+      "rtp": 96.37,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "5x3",
+      "hitFrequency": 21.93,
+      "releaseDate": "2026-07-02",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Fruit"
+      ],
+      "features": [
+        "Respins",
+        "Free Spins",
+        "Multiplier",
+        "Expanding Grid",
+        "Sticky Wilds",
+        "Retrigger",
+        "Buy Bonus",
+        "Ante Bet",
+        "Symbol Transformation"
+      ],
+      "image": "/slots/img/fruit-shop-grand-re-opening-netent.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/fruit-shop-grand-re-opening-netent/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/fruit-shop-grand-re-opening-netent",
+      "demoUrl": null
+    },
+    {
+      "slug": "the-goonies-cash-inferno-blueprint-gaming",
+      "name": "The Goonies Cash Inferno",
+      "provider": "Blueprint Gaming",
+      "providerSlug": "blueprint-gaming",
+      "rtp": 94,
+      "volatility": "high",
+      "maxWin": "10,500x",
+      "grid": "6x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-02",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Tv Movie",
+        "Adventure",
+        "Treasure"
+      ],
+      "features": [
+        "Cash Collect",
+        "Instant Prize",
+        "Free Spins",
+        "Random Features",
+        "Symbol Collection",
+        "Wild",
+        "Scatter",
+        "Multiplier"
+      ],
+      "image": "/slots/img/the-goonies-cash-inferno-blueprint-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/the-goonies-cash-inferno-blueprint-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/the-goonies-cash-inferno-blueprint-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "millionaire-megapots-big-time-gaming",
+      "name": "Millionaire Megapots",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": "91,000x",
+      "grid": "6x2-7",
+      "hitFrequency": null,
+      "releaseDate": "2026-07-02",
+      "rating": 7,
+      "payType": "megaways",
+      "isNew": false,
+      "themes": [
+        "Game Show",
+        "Gems",
+        "Luxury"
+      ],
+      "features": [
+        "Megaways",
+        "Tumble",
+        "Hold And Win",
+        "Jackpot",
+        "Multiplier",
+        "Free Spins",
+        "Buy Bonus",
+        "Gamble"
+      ],
+      "image": "/slots/img/millionaire-megapots-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/millionaire-megapots-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/millionaire-megapots-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "alien-fruits-3-bgaming",
+      "name": "Alien Fruits 3",
+      "provider": "BGaming",
+      "providerSlug": "bgaming",
+      "rtp": 97,
+      "volatility": "medium-high",
+      "maxWin": "10,000x",
+      "grid": "7x7",
+      "hitFrequency": 2.97,
+      "releaseDate": "2026-07-01",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Aliens",
+        "Fruit",
+        "Space"
+      ],
+      "features": [
+        "Cluster Pays",
+        "Tumble",
+        "Multiplier",
+        "Wild",
+        "Random Wilds",
+        "Big Symbols",
+        "Buy Bonus",
+        "Ante Bet"
+      ],
+      "image": "/slots/img/alien-fruits-3-bgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/alien-fruits-3-bgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/alien-fruits-3-bgaming",
       "demoUrl": null
     }
   ]
