@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "source": "slotsreach",
-  "total": 6706,
+  "total": 6708,
   "thumbs": {
     "downloaded": 5,
     "failed": 0,
@@ -27,8 +27,8 @@
         "Animals"
       ],
       "features": [
-        "Wild",
         "Multiplier",
+        "Wild",
         "Respins",
         "Sticky Symbols"
       ],
@@ -57,10 +57,10 @@
         "Mythology"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
         "Scatter Pays",
         "Retrigger"
@@ -90,11 +90,11 @@
         "Food"
       ],
       "features": [
-        "Tumble",
         "Free Spins",
-        "Multiplier",
-        "Ante Bet",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Ante Bet",
         "Scatter Pays",
         "Retrigger"
       ],
@@ -123,11 +123,11 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Sticky Wilds",
-        "Multiplier",
-        "Buy Bonus"
+        "Sticky Wilds"
       ],
       "image": "/slots/img/dead-or-alive-2-netent.webp",
       "screenshot": null,
@@ -154,13 +154,13 @@
         "Gods"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
         "Free Spins",
-        "Cash Collect",
-        "Multiplier",
         "Buy Bonus",
-        "Wild"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cash Collect",
+        "Scatter Pays"
       ],
       "image": "/slots/img/epic-ze-zeus-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/epic-ze-zeus-hacksaw-gaming/gameplay-1.webp",
@@ -185,12 +185,12 @@
         "Western"
       ],
       "features": [
-        "Tumble",
+        "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Buy Bonus"
+        "Tumble"
       ],
       "image": "/slots/img/dead-by-noon-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dead-by-noon-hacksaw-gaming/gameplay-1.webp",
@@ -217,13 +217,13 @@
         "Dark"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/rage-of-egypt-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rage-of-egypt-hacksaw-gaming/gameplay-1.webp",
@@ -249,13 +249,13 @@
         "Gold"
       ],
       "features": [
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Random Wilds",
+        "Multiplier",
         "Wild",
         "Scatter",
+        "Expanding Wilds",
+        "Random Wilds",
         "Retrigger"
       ],
       "image": "/slots/img/iron-sight-hacksaw-gaming.webp",
@@ -283,14 +283,14 @@
         "Urban"
       ],
       "features": [
-        "Wild",
-        "Scatter",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Sticky Wilds",
-        "Random Features",
-        "Respins"
+        "Respins",
+        "Random Features"
       ],
       "image": "/slots/img/nitro-nights-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/nitro-nights-hacksaw-gaming/gameplay-1.webp",
@@ -317,13 +317,13 @@
         "Fortune"
       ],
       "features": [
-        "Wheel Bonus",
-        "Jackpot",
         "Free Spins",
         "Buy Bonus",
-        "Scatter",
-        "Wild",
         "Multiplier",
+        "Wild",
+        "Scatter",
+        "Jackpot",
+        "Wheel Bonus",
         "Retrigger"
       ],
       "image": "/slots/img/rise-of-fortuna-hacksaw-gaming.webp",
@@ -350,14 +350,14 @@
         "Dark"
       ],
       "features": [
-        "Cash Collect",
-        "Multiplier",
-        "Jackpot",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Ante Bet",
-        "Sticky Symbols",
-        "Wild"
+        "Cash Collect",
+        "Jackpot",
+        "Sticky Symbols"
       ],
       "image": "/slots/img/secret-order-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/secret-order-hacksaw-gaming/gameplay-1.webp",
@@ -384,14 +384,14 @@
         "Treasure"
       ],
       "features": [
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Instant Prize",
         "Cash Collect",
-        "Multiplier",
         "Gamble",
-        "Buy Bonus",
-        "Random Features"
+        "Random Features",
+        "Instant Prize"
       ],
       "image": "/slots/img/le-digger-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-digger-hacksaw-gaming/gameplay-1.webp",
@@ -453,14 +453,14 @@
         "Royal"
       ],
       "features": [
-        "Wild",
-        "Cash Collect",
-        "Level Up",
-        "Jackpot",
-        "Bonus Game",
-        "Scatter",
         "Multiplier",
+        "Wild",
+        "Scatter",
+        "Cash Collect",
         "Symbol Collection",
+        "Jackpot",
+        "Level Up",
+        "Bonus Game",
         "Random Features"
       ],
       "image": "/slots/img/game-of-thrones-blueprint-gaming.webp",
@@ -488,13 +488,13 @@
         "Treasure"
       ],
       "features": [
-        "Tumble",
-        "Expanding Grid",
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Expanding Grid",
         "Big Symbols"
       ],
       "image": "/slots/img/gonzos-quest-2-return-to-el-dorado-netent.webp",
@@ -522,13 +522,13 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
-        "Cash Collect",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Level Up",
-        "Sticky Symbols"
+        "Multiplier",
+        "Wild",
+        "Cash Collect",
+        "Sticky Symbols",
+        "Level Up"
       ],
       "image": "/slots/img/marlin-masters-the-big-haul-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/marlin-masters-the-big-haul-gameplay.webp",
@@ -589,14 +589,14 @@
         "Adventure"
       ],
       "features": [
-        "Expanding Grid",
-        "Tumble",
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Free Spins",
         "Buy Bonus",
-        "Gamble"
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Gamble",
+        "Expanding Grid"
       ],
       "image": "/slots/img/fire-in-the-hole-3-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fire-in-the-hole-3-nolimit-city/gameplay-1.webp",
@@ -623,11 +623,11 @@
         "Punk"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Sticky Wilds",
         "Win Both Ways"
       ],
@@ -656,14 +656,14 @@
         "Dark"
       ],
       "features": [
-        "Expanding Grid",
-        "Buy Bonus",
         "Free Spins",
-        "Sticky Wilds",
-        "Wild",
+        "Buy Bonus",
         "Multiplier",
+        "Wild",
         "Scatter",
-        "Symbol Transformation"
+        "Sticky Wilds",
+        "Symbol Transformation",
+        "Expanding Grid"
       ],
       "image": "/slots/img/mental-2-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mental-2-nolimit-city/gameplay-1.webp",
@@ -689,12 +689,12 @@
         "Aviation"
       ],
       "features": [
-        "Cluster Pays",
         "Free Spins",
-        "Scatter",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
         "Tumble",
+        "Cluster Pays",
         "Expanding Grid"
       ],
       "image": "/slots/img/pearl-harbor-nolimit-city.webp",
@@ -722,14 +722,14 @@
         "Martial Arts"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
-        "Bonus Game",
-        "Hold And Win"
+        "Tumble",
+        "Cluster Pays",
+        "Hold And Win",
+        "Bonus Game"
       ],
       "image": "/slots/img/shaolin-master-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/shaolin-master-hacksaw-gaming/gameplay-1.webp",
@@ -756,14 +756,14 @@
         "Fantasy"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
-        "Sticky Symbols",
-        "Respins",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Ante Bet",
+        "Respins",
+        "Sticky Symbols"
       ],
       "image": "/slots/img/rise-of-ymir-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/rise-of-ymir-hacksaw-gaming-gameplay.webp",
@@ -789,12 +789,12 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Scatter",
         "Buy Bonus",
         "Multiplier",
-        "Level Up",
-        "Symbol Collection"
+        "Wild",
+        "Scatter",
+        "Symbol Collection",
+        "Level Up"
       ],
       "image": "/slots/img/big-bass-boom-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/big-bass-boom-pragmatic-play/gameplay-1.webp",
@@ -821,14 +821,14 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Respins",
-        "Hold And Win",
-        "Bonus Game",
         "Symbol Collection",
-        "Scatter"
+        "Hold And Win",
+        "Bonus Game"
       ],
       "image": "/slots/img/le-pharaoh-hacksaw-gaming.webp",
       "screenshot": null,
@@ -888,11 +888,11 @@
       ],
       "features": [
         "Free Spins",
-        "Multiplier",
-        "Tumble",
-        "Ante Bet",
         "Buy Bonus",
-        "Scatter"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet"
       ],
       "image": "/slots/img/sweet-bonanza-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/sweet-bonanza-1000-gameplay.webp",
@@ -918,10 +918,10 @@
         "Warriors"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Expanding Wilds",
         "Bonus Game"
       ],
@@ -950,14 +950,14 @@
         "Gold"
       ],
       "features": [
-        "Expanding Grid",
-        "Tumble",
-        "Buy Bonus",
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Free Spins",
-        "Ante Bet"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Expanding Grid"
       ],
       "image": "/slots/img/fire-in-the-hole-2-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fire-in-the-hole-2-nolimit-city/gameplay-1.webp",
@@ -984,14 +984,14 @@
         "Post Apocalyptic"
       ],
       "features": [
-        "Scatter Pays",
-        "Respins",
-        "Hold And Win",
-        "Multiplier",
         "Buy Bonus",
-        "Expanding Grid",
+        "Multiplier",
+        "Respins",
+        "Symbol Transformation",
         "Sticky Symbols",
-        "Symbol Transformation"
+        "Hold And Win",
+        "Scatter Pays",
+        "Expanding Grid"
       ],
       "image": "/slots/img/money-train-4-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/money-train-4-gameplay.webp",
@@ -1018,10 +1018,10 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Tumble",
         "Cluster Pays",
-        "Buy Bonus",
         "Cash Collect",
         "Symbol Transformation"
       ],
@@ -1052,10 +1052,10 @@
       "features": [
         "Free Spins",
         "Buy Bonus",
-        "Scatter",
-        "Expanding Grid",
-        "Cash Collect",
         "Multiplier",
+        "Scatter",
+        "Cash Collect",
+        "Expanding Grid",
         "Stacked Symbols"
       ],
       "image": "/slots/img/mayan-stackways-hacksaw-gaming.webp",
@@ -1083,13 +1083,13 @@
         "Party"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/slushie-party-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/slushie-party-pragmatic-play/gameplay-1.webp",
@@ -1121,11 +1121,11 @@
       "features": [
         "Free Spins",
         "Buy Bonus",
-        "Expanding Grid",
+        "Tumble",
+        "Cash Collect",
         "Symbol Collection",
         "Symbol Transformation",
-        "Cash Collect",
-        "Tumble"
+        "Expanding Grid"
       ],
       "image": "/slots/img/pirots-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pirots-elk-studios/gameplay-1.webp",
@@ -1152,13 +1152,13 @@
         "Western"
       ],
       "features": [
-        "Respins",
+        "Free Spins",
         "Buy Bonus",
-        "Scatter",
         "Wild",
-        "Expanding Grid",
+        "Scatter",
+        "Respins",
         "Symbol Collection",
-        "Free Spins"
+        "Expanding Grid"
       ],
       "image": "/slots/img/money-train-3-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/money-train-3-relax-gaming/gameplay-1.webp",
@@ -1185,13 +1185,13 @@
         "Gothic"
       ],
       "features": [
-        "Ways",
         "Free Spins",
-        "Scatter",
-        "Multiplier",
         "Buy Bonus",
-        "xWays",
-        "xNudge"
+        "Multiplier",
+        "Scatter",
+        "Ways",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/mental-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/mental-nolimit-city-gameplay.webp",
@@ -1221,14 +1221,14 @@
       "features": [
         "Free Spins",
         "Buy Bonus",
-        "Hold And Win",
-        "Sticky Symbols",
-        "Respins",
-        "Expanding Wilds",
         "Multiplier",
-        "Symbol Collection",
-        "Level Up",
+        "Expanding Wilds",
         "Ante Bet",
+        "Respins",
+        "Symbol Collection",
+        "Sticky Symbols",
+        "Level Up",
+        "Hold And Win",
         "Volatility Switch"
       ],
       "image": "/slots/img/money-train-5-relax-gaming.webp",
@@ -1256,13 +1256,13 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Random Wilds",
         "Scatter",
         "Respins",
-        "Progressive Free Spins",
-        "Buy Bonus"
+        "Random Wilds",
+        "Progressive Free Spins"
       ],
       "image": "/slots/img/minted-mike-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/minted-mike-hacksaw-gaming/gameplay-1.webp",
@@ -1289,14 +1289,14 @@
         "Jungle"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
-        "Cash Collect",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Cash Collect"
       ],
       "image": "/slots/img/arizona-james-and-the-lost-relics-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/arizona-james-and-the-lost-relics-hacksaw-gaming/gameplay-1.webp",
@@ -1325,20 +1325,20 @@
         "Gold"
       ],
       "features": [
-        "Cluster Pays",
         "Free Spins",
         "Buy Bonus",
-        "Tumble",
         "Multiplier",
-        "Cash Collect",
-        "Instant Prize",
-        "Gamble",
-        "Level Up",
-        "Retrigger",
-        "Booster",
-        "Symbol Transformation",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
+        "Cash Collect",
+        "Gamble",
+        "Symbol Transformation",
+        "Level Up",
+        "Instant Prize",
+        "Retrigger",
+        "Booster"
       ],
       "image": "/slots/img/le-outlaw-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-outlaw-hacksaw-gaming/gameplay-1-20261031.webp",
@@ -1393,14 +1393,14 @@
         "Sci Fi"
       ],
       "features": [
+        "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Sticky Wilds",
-        "Multiplier",
         "Tumble",
-        "Jackpot",
-        "Symbol Collection"
+        "Sticky Wilds",
+        "Symbol Collection",
+        "Jackpot"
       ],
       "image": "/slots/img/reactoonz-blitzways-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/reactoonz-blitzways-play-n-go/gameplay-1.webp",
@@ -1426,12 +1426,12 @@
         "Cartoon"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
+        "Free Spins",
         "Multiplier",
         "Wild",
-        "Free Spins",
+        "Tumble",
         "Ante Bet",
+        "Scatter Pays",
         "Random Features"
       ],
       "image": "/slots/img/shark-feast-playn-go.webp",
@@ -1459,13 +1459,13 @@
         "Cartoon"
       ],
       "features": [
-        "Megaways",
         "Free Spins",
+        "Megaways",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Sticky Wilds",
         "Scatter",
-        "Buy Bonus",
+        "Sticky Wilds",
         "Ante Bet"
       ],
       "image": "/slots/img/the-dog-house-megaways-1000-pragmatic-play.webp",
@@ -1493,14 +1493,14 @@
         "Luxury"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Multiplier",
-        "Expanding Grid",
-        "Random Features",
-        "Bonus Game",
         "Free Spins",
-        "Buy Bonus"
+        "Megaways",
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Bonus Game",
+        "Expanding Grid",
+        "Random Features"
       ],
       "image": "/slots/img/monopoly-deluxe-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monopoly-deluxe-big-time-gaming/gameplay-1.webp",
@@ -1527,14 +1527,14 @@
         "Gems"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
-        "Expanding Grid",
-        "Hold And Win",
-        "Jackpot",
+        "Buy Bonus",
         "Multiplier",
         "Cash Collect",
-        "Free Spins",
-        "Buy Bonus"
+        "Jackpot",
+        "Hold And Win",
+        "Expanding Grid"
       ],
       "image": "/slots/img/white-rabbit-2-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/white-rabbit-2-big-time-gaming/gameplay-1.webp",
@@ -1561,11 +1561,11 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Expanding Wilds",
         "Expanding Symbols"
       ],
@@ -1594,13 +1594,13 @@
         "Horror"
       ],
       "features": [
-        "Expanding Wilds",
-        "Wild",
-        "Scatter",
-        "Multiplier",
-        "Respins",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Expanding Wilds",
+        "Respins",
         "Bonus Game"
       ],
       "image": "/slots/img/death-becomes-you-hacksaw-gaming.webp",
@@ -1628,14 +1628,14 @@
         "Nature"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Expanding Grid",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Transformation",
         "Hold And Win",
-        "Buy Bonus",
-        "Symbol Transformation"
+        "Expanding Grid"
       ],
       "image": "/slots/img/quackers-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/quackers-elk-studios/gameplay-1.webp",
@@ -1662,12 +1662,12 @@
         "Magic"
       ],
       "features": [
-        "Cluster Pays",
-        "Wild",
-        "Scatter",
         "Free Spins",
         "Buy Bonus",
         "Multiplier",
+        "Wild",
+        "Scatter",
+        "Cluster Pays",
         "Symbol Collection",
         "Symbol Transformation"
       ],
@@ -1695,10 +1695,10 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
         "Symbol Transformation"
       ],
@@ -1726,13 +1726,13 @@
         "Animals"
       ],
       "features": [
-        "Expanding Grid",
-        "Roaming Wilds",
-        "Sticky Wilds",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Buy Bonus",
+        "Sticky Wilds",
         "Respins",
+        "Roaming Wilds",
+        "Expanding Grid",
         "Volatility Switch"
       ],
       "image": "/slots/img/wild-toro-3-elk-studios.webp",
@@ -1758,12 +1758,12 @@
         "Candy"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Scatter"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/sugar-twist-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sugar-twist-1000-pragmatic-play/gameplay-1.webp",
@@ -1790,9 +1790,9 @@
         "Dark"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
+        "Multiplier",
+        "Wild",
         "Cash Collect",
         "Random Features"
       ],
@@ -1820,14 +1820,14 @@
         "Fruit"
       ],
       "features": [
-        "Tumble",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Scatter",
-        "Buy Bonus",
+        "Tumble",
         "Ante Bet",
-        "Hyper Play",
-        "Retrigger"
+        "Retrigger",
+        "Hyper Play"
       ],
       "image": "/slots/img/sweet-bonanza-2500-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sweet-bonanza-2500-pragmatic-play/gameplay-1.webp",
@@ -1854,13 +1854,13 @@
         "Greek"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Scatter",
-        "Multiplier",
         "Buy Bonus",
-        "Symbol Collection",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Respins",
+        "Symbol Collection",
         "Jackpot"
       ],
       "image": "/slots/img/marlin-masters-atlantis-hacksaw-gaming.webp",
@@ -1888,14 +1888,14 @@
         "Mythology"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Scatter Pays"
       ],
       "image": "/slots/img/gates-of-heaven-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/gates-of-heaven-1000-pragmatic-play/gameplay-1.webp",
@@ -1921,13 +1921,13 @@
         "Luxury"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Wild",
+        "Scatter",
+        "Respins",
         "Sticky Symbols",
-        "Instant Prize",
-        "Respins"
+        "Instant Prize"
       ],
       "image": "/slots/img/power-of-ten-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/power-of-ten-hacksaw-gaming/gameplay-1.webp",
@@ -1953,14 +1953,14 @@
         "Crime"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Expanding Wilds",
-        "Free Spins",
-        "Multiplier",
-        "Buy Bonus",
+        "Respins",
         "Gamble",
-        "Level Up",
-        "Respins"
+        "Level Up"
       ],
       "image": "/slots/img/epic-bullets-and-bounty-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/epic-bullets-and-bounty-gameplay.webp",
@@ -1989,13 +1989,13 @@
         "Warriors"
       ],
       "features": [
-        "Wild",
-        "Tumble",
-        "Expanding Grid",
         "Buy Bonus",
-        "Bonus Game",
+        "Wild",
         "Scatter",
+        "Tumble",
         "Symbol Transformation",
+        "Bonus Game",
+        "Expanding Grid",
         "Split Symbols"
       ],
       "image": "/slots/img/bushido-gold-elk-studios.webp",
@@ -2025,12 +2025,12 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Cluster Pays",
         "Tumble",
-        "Buy Bonus",
+        "Cluster Pays",
         "Symbol Collection"
       ],
       "image": "/slots/img/dusk-princess-hacksaw-gaming.webp",
@@ -2058,15 +2058,15 @@
         "Horror"
       ],
       "features": [
-        "Scatter Pays",
         "Free Spins",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Cash Collect",
         "Ante Bet",
-        "Instant Prize",
-        "Level Up"
+        "Cash Collect",
+        "Level Up",
+        "Scatter Pays",
+        "Instant Prize"
       ],
       "image": "/slots/img/treats-of-terror-ii-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/treats-of-terror-2-play-n-go/gameplay-1.webp",
@@ -2163,15 +2163,15 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Random Wilds",
         "Expanding Wilds",
-        "Buy Bonus",
         "Ante Bet",
         "Respins",
-        "Symbol Collection"
+        "Symbol Collection",
+        "Random Wilds"
       ],
       "image": "/slots/img/big-black-cock-wicked-games.webp",
       "screenshot": null,
@@ -2197,15 +2197,15 @@
         "Heist"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
+        "Respins",
         "Cash Collect",
-        "Multiplier",
         "Jackpot",
-        "Level Up",
-        "Respins"
+        "Level Up"
       ],
       "image": "/slots/img/cop-the-lot-megaways-even-more-swag-blueprint-gaming.webp",
       "screenshot": null,
@@ -2232,13 +2232,13 @@
         "Animals"
       ],
       "features": [
-        "Wild",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
-        "Cluster Pays",
+        "Wild",
         "Tumble",
-        "Symbol Collection",
-        "Buy Bonus"
+        "Cluster Pays",
+        "Symbol Collection"
       ],
       "image": "/slots/img/le-fisherman-hacksaw-gaming.webp",
       "screenshot": null,
@@ -2299,13 +2299,13 @@
         "Western"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
-        "Expanding Symbols",
-        "Symbol Transformation",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Symbol Transformation",
+        "Expanding Symbols",
+        "Scatter Pays",
         "Retrigger"
       ],
       "image": "/slots/img/duck-hunters-happy-hour-nolimit-city.webp",
@@ -2333,15 +2333,15 @@
         "Lucky"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
         "Free Spins",
-        "Scatter",
-        "Wild",
         "Buy Bonus",
         "Multiplier",
-        "Symbol Transformation",
-        "Symbol Collection"
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Collection",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/lucky-ferret-onlyplay.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/lucky-ferret-gameplay.webp",
@@ -2367,13 +2367,13 @@
         "Mythology"
       ],
       "features": [
-        "Tumble",
-        "Wild",
-        "Multiplier",
-        "Expanding Grid",
-        "Mystery Symbol",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Mystery Symbol",
+        "Expanding Grid"
       ],
       "image": "/slots/img/cygnus-6-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cygnus-6-elk-studios/gameplay-1.webp",
@@ -2399,11 +2399,11 @@
         "Music"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Ante Bet",
         "Jackpot"
       ],
@@ -2433,13 +2433,13 @@
         "Fortune"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
         "Ante Bet",
-        "Wild"
+        "Cluster Pays"
       ],
       "image": "/slots/img/fortune-of-olympus-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fortune-of-olympus-pragmatic-play/gameplay-1.webp",
@@ -2466,14 +2466,14 @@
         "Urban"
       ],
       "features": [
-        "Expanding Wilds",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
-        "Pick Bonus",
         "Wild",
         "Scatter",
-        "Mystery Symbol"
+        "Expanding Wilds",
+        "Ante Bet",
+        "Mystery Symbol",
+        "Pick Bonus"
       ],
       "image": "/slots/img/iron-bank-2-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/iron-bank-2-relax-gaming/gameplay-1.webp",
@@ -2498,11 +2498,11 @@
         "Fishing"
       ],
       "features": [
-        "Wild",
         "Free Spins",
         "Buy Bonus",
-        "Scatter",
         "Multiplier",
+        "Wild",
+        "Scatter",
         "Ante Bet",
         "Cash Collect"
       ],
@@ -2531,13 +2531,13 @@
         "Gods"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
-        "Jackpot"
+        "Jackpot",
+        "Scatter Pays"
       ],
       "image": "/slots/img/gates-of-gatot-kaca-super-scatter-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/gates-of-gatot-kaca-super-scatter-pragmatic-play/gameplay-1.webp",
@@ -2563,13 +2563,13 @@
         "Winter"
       ],
       "features": [
-        "Cluster Pays",
-        "Wild",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Symbol Collection",
+        "Multiplier",
+        "Wild",
         "Tumble",
+        "Cluster Pays",
+        "Symbol Collection",
         "Jackpot",
         "Bonus Game"
       ],
@@ -2598,12 +2598,12 @@
         "Warriors"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
-        "Respins",
         "Multiplier",
+        "Wild",
+        "Scatter",
+        "Respins",
         "Cash Collect",
         "Instant Prize"
       ],
@@ -2632,15 +2632,15 @@
         "Warriors"
       ],
       "features": [
-        "Sticky Wilds",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
-        "Expanding Grid",
-        "Pick Bonus",
         "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Sticky Wilds",
+        "Ante Bet",
+        "Expanding Grid",
+        "Pick Bonus"
       ],
       "image": "/slots/img/snake-arena-2-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/snake-arena-2-relax-gaming/gameplay-1.webp",
@@ -2666,15 +2666,15 @@
         "Adventure"
       ],
       "features": [
-        "Cluster Pays",
-        "Wild",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Symbol Collection",
+        "Multiplier",
+        "Wild",
         "Tumble",
-        "Bonus Game",
-        "Gamble"
+        "Cluster Pays",
+        "Gamble",
+        "Symbol Collection",
+        "Bonus Game"
       ],
       "image": "/slots/img/le-cowboy-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-cowboy-hacksaw-gaming/gameplay-1.webp",
@@ -2701,15 +2701,15 @@
         "Gems"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
-        "Jackpot",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Jackpot"
       ],
       "image": "/slots/img/treasure-tumble-dream-drop-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/treasure-tumble-dream-drop-relax-gaming/gameplay-1.webp",
@@ -2735,14 +2735,14 @@
         "Crime"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
         "Wild",
         "Scatter",
-        "Sticky Wilds",
         "Expanding Wilds",
-        "Expanding Symbols",
+        "Sticky Wilds",
         "Respins",
-        "Free Spins",
-        "Buy Bonus"
+        "Expanding Symbols"
       ],
       "image": "/slots/img/bangkok-hilton-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/bangkok-hilton-nolimit-city/gameplay-1.webp",
@@ -2769,12 +2769,12 @@
         "Gems"
       ],
       "features": [
-        "Cluster Pays",
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Sticky Wilds",
+        "Cluster Pays",
         "Symbol Transformation"
       ],
       "image": "/slots/img/sun-princess-hacksaw-gaming.webp",
@@ -2801,15 +2801,15 @@
         "Nature"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
-        "Tumble",
+        "Buy Bonus",
         "Multiplier",
-        "Mystery Symbol",
         "Wild",
         "Scatter",
-        "Free Spins",
+        "Tumble",
         "Gamble",
-        "Buy Bonus"
+        "Mystery Symbol"
       ],
       "image": "/slots/img/wolf-legend-gold-megaways-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/wolf-legend-gold-megaways-blueprint-gaming/gameplay-1.webp",
@@ -2836,12 +2836,12 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Random Features",
-        "Symbol Transformation"
+        "Multiplier",
+        "Wild",
+        "Symbol Transformation",
+        "Random Features"
       ],
       "image": "/slots/img/chaos-crew-3-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/chaos-crew-3-gameplay.webp",
@@ -2868,13 +2868,13 @@
         "Underwater"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Ante Bet",
-        "Scatter"
+        "Scatter Pays"
       ],
       "image": "/slots/img/rise-of-atlantis-legacy-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rise-of-atlantis-legacy-blueprint-gaming/gameplay-1.webp",
@@ -2901,14 +2901,14 @@
         "Urban"
       ],
       "features": [
-        "Wild",
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Expanding Wilds",
         "Respins",
-        "Level Up",
-        "Symbol Collection"
+        "Symbol Collection",
+        "Level Up"
       ],
       "image": "/slots/img/miami-mayhem-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/miami-mayhem-gameplay.webp",
@@ -2935,10 +2935,10 @@
         "Dark"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Expanding Wilds",
         "Gamble",
         "Level Up"
@@ -2970,11 +2970,11 @@
         "Free Spins",
         "Wild",
         "Scatter",
-        "Jackpot",
-        "Symbol Collection",
-        "Pick Bonus",
+        "Ante Bet",
         "Respins",
-        "Ante Bet"
+        "Symbol Collection",
+        "Jackpot",
+        "Pick Bonus"
       ],
       "image": "/slots/img/fishin-frenzy-the-big-catch-3-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/fishin-frenzy-the-big-catch-3-blueprint-gaming-gameplay.webp",
@@ -3001,13 +3001,13 @@
         "Fruit"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Scatter Pays",
         "Instant Prize"
       ],
       "image": "/slots/img/sweet-bonanza-super-scatter-pragmatic-play.webp",
@@ -3035,13 +3035,13 @@
         "Gold"
       ],
       "features": [
-        "Megaways",
-        "Cash Collect",
-        "Hold And Win",
-        "Jackpot",
         "Free Spins",
+        "Megaways",
         "Wild",
         "Scatter",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win",
         "Wheel Bonus"
       ],
       "image": "/slots/img/majestic-fury-megaways-unleashed-blueprint-gaming.webp",
@@ -3072,12 +3072,12 @@
         "Cartoon"
       ],
       "features": [
-        "Symbol Collection",
-        "Expanding Grid",
         "Free Spins",
         "Buy Bonus",
-        "Random Features",
-        "Multiplier"
+        "Multiplier",
+        "Symbol Collection",
+        "Expanding Grid",
+        "Random Features"
       ],
       "image": "/slots/img/pirots-4-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pirots-4-elk-studios/gameplay-1.webp",
@@ -3104,11 +3104,11 @@
         "Nature"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Expanding Wilds",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Expanding Wilds",
         "Respins",
         "Sticky Symbols"
       ],
@@ -3137,14 +3137,14 @@
         "War"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Big Symbols",
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Symbol Transformation"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Transformation",
+        "Big Symbols"
       ],
       "image": "/slots/img/tsar-wars-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/tsar-wars-nolimit-city/gameplay-1.webp",
@@ -3171,10 +3171,10 @@
         "Dark"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Respins",
         "Sticky Symbols"
       ],
@@ -3203,10 +3203,10 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Match Three",
         "Random Features"
       ],
@@ -3235,12 +3235,12 @@
         "Urban"
       ],
       "features": [
-        "Wild",
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Expanding Wilds",
         "Wheel Bonus"
       ],
       "image": "/slots/img/spinman-hacksaw-gaming.webp",
@@ -3267,12 +3267,12 @@
         "Monsters"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
+        "Cluster Pays",
         "Gamble",
         "Random Features"
       ],
@@ -3301,14 +3301,14 @@
         "Treasure"
       ],
       "features": [
-        "Megaways",
-        "Cash Collect",
-        "Wild",
-        "Multiplier",
-        "Scatter",
-        "Hold And Win",
         "Free Spins",
+        "Megaways",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Cash Collect",
         "Jackpot",
+        "Hold And Win",
         "Random Features"
       ],
       "image": "/slots/img/the-goonies-megaways-quest-for-riches-blueprint-gaming.webp",
@@ -3336,12 +3336,12 @@
         "Dark"
       ],
       "features": [
-        "Tumble",
+        "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Free Spins",
         "Scatter",
-        "Buy Bonus"
+        "Tumble"
       ],
       "image": "/slots/img/pray-for-three-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pray-for-three-hacksaw-gaming/gameplay-1.webp",
@@ -3370,17 +3370,17 @@
         "Witches"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Mystery Symbol",
+        "Tumble",
         "Cash Collect",
         "Symbol Transformation",
-        "Bonus Game"
+        "Bonus Game",
+        "Mystery Symbol"
       ],
       "image": "/slots/img/witchs-candy-quest-megaways-gameart.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/witchs-candy-quest-megaways-gameart/gameplay-1.webp",
@@ -3407,53 +3407,19 @@
         "Cartoon"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
+        "Tumble",
+        "Cluster Pays",
         "Symbol Collection",
-        "Bonus Game",
-        "Buy Bonus",
         "Symbol Transformation",
+        "Bonus Game",
         "Big Symbols"
       ],
       "image": "/slots/img/zaplab-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/zaplab-elk-studios/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/zaplab-elk-studios",
-      "demoUrl": null
-    },
-    {
-      "slug": "big-bass-bonanza-1000-pragmatic-play",
-      "name": "Big Bass Bonanza 1000",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.51,
-      "volatility": "very-high",
-      "maxWin": "20,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2025-04-24",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fishing",
-        "Nature"
-      ],
-      "features": [
-        "Free Spins",
-        "Wild",
-        "Scatter",
-        "Buy Bonus",
-        "Ante Bet",
-        "Multiplier",
-        "Progressive Free Spins",
-        "Instant Prize",
-        "Cash Collect"
-      ],
-      "image": "/slots/img/big-bass-bonanza-1000-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/big-bass-bonanza-1000-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/big-bass-bonanza-1000-pragmatic-play",
       "demoUrl": null
     },
     {
@@ -3476,13 +3442,13 @@
         "Warriors"
       ],
       "features": [
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
-        "Instant Prize",
+        "Multiplier",
+        "Scatter",
         "Cash Collect",
-        "Sticky Symbols"
+        "Sticky Symbols",
+        "Instant Prize"
       ],
       "image": "/slots/img/reign-of-rome-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/reign-of-rome-hacksaw-gaming/gameplay-1.webp",
@@ -3509,11 +3475,11 @@
         "Martial Arts"
       ],
       "features": [
-        "Wild",
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Expanding Wilds",
         "Respins",
         "Level Up"
       ],
@@ -3542,13 +3508,13 @@
         "Magic"
       ],
       "features": [
+        "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Expanding Grid",
-        "Free Spins",
         "Jackpot",
         "Wheel Bonus",
+        "Expanding Grid",
         "Random Features"
       ],
       "image": "/slots/img/the-wizard-of-oz-munchkinland-light-wonder.webp",
@@ -3576,12 +3542,12 @@
         "Horror"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Expanding Wilds",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Expanding Wilds",
         "Ante Bet"
       ],
       "image": "/slots/img/life-and-death-hacksaw-gaming.webp",
@@ -3608,12 +3574,12 @@
         "Sci Fi"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
         "Level Up"
       ],
       "image": "/slots/img/orbitfall-elk-studios.webp",
@@ -3640,12 +3606,12 @@
         "Fantasy"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/oxygen-2-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/oxygen-2-elk-studios/gameplay-1.webp",
@@ -3672,13 +3638,13 @@
         "Treasure"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
-        "Tumble",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Free Spins",
-        "Buy Bonus",
+        "Tumble",
         "Ante Bet",
         "Respins",
         "Level Up"
@@ -3708,13 +3674,13 @@
         "Candy"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Retrigger"
       ],
       "image": "/slots/img/fruit-party-dice-pragmatic-play.webp",
@@ -3744,8 +3710,8 @@
         "Free Spins",
         "Wild",
         "Scatter",
-        "Symbol Collection",
-        "Ante Bet"
+        "Ante Bet",
+        "Symbol Collection"
       ],
       "image": "/slots/img/fishin-frenzy-the-big-catch-2-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/fishin-frenzy-the-big-catch-2-blueprint-gaming-gameplay.webp",
@@ -3773,11 +3739,11 @@
         "Devil"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Gamble",
         "Symbol Transformation"
       ],
@@ -3806,13 +3772,13 @@
         "Nature"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
+        "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/duck-hunters-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/duck-hunters-nolimit-city/gameplay-1.webp",
@@ -3839,12 +3805,12 @@
         "Adventure"
       ],
       "features": [
-        "Wild",
         "Free Spins",
         "Buy Bonus",
-        "Cash Collect",
         "Multiplier",
+        "Wild",
         "Scatter",
+        "Cash Collect",
         "Level Up"
       ],
       "image": "/slots/img/marlin-masters-hacksaw-gaming.webp",
@@ -3871,15 +3837,15 @@
         "Crime"
       ],
       "features": [
-        "Ways",
         "Free Spins",
         "Buy Bonus",
         "Multiplier",
+        "Wild",
         "Scatter",
         "Respins",
         "Level Up",
         "Stacked Wilds",
-        "Wild"
+        "Ways"
       ],
       "image": "/slots/img/tombstone-slaughter-el-gordos-revenge-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/tombstone-slaughter-nolimit-city/gameplay-1.webp",
@@ -3906,12 +3872,12 @@
         "Mythology"
       ],
       "features": [
-        "Wild",
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
+        "Expanding Wilds",
         "Respins",
         "Gamble"
       ],
@@ -3941,13 +3907,13 @@
       ],
       "features": [
         "Free Spins",
-        "Hold And Win",
+        "Buy Bonus",
         "Multiplier",
         "Scatter",
-        "Sticky Symbols",
+        "Ante Bet",
         "Cash Collect",
-        "Buy Bonus",
-        "Ante Bet"
+        "Sticky Symbols",
+        "Hold And Win"
       ],
       "image": "/slots/img/le-viking-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/le-viking-hacksaw-gaming-gameplay.webp",
@@ -3975,11 +3941,11 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
         "Tumble",
-        "Buy Bonus",
         "Cluster Pays"
       ],
       "image": "/slots/img/aztec-smash-pragmatic-play.webp",
@@ -4006,11 +3972,11 @@
         "Dark"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Symbol Transformation",
         "Bonus Game"
       ],
@@ -4039,14 +4005,14 @@
       ],
       "features": [
         "Free Spins",
+        "Megaways",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
         "Tumble",
         "Ante Bet",
-        "Buy Bonus",
-        "Symbol Collection",
-        "Megaways"
+        "Symbol Collection"
       ],
       "image": "/slots/img/money-stacks-megaways-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/vswaysbblitz-pragmatic-play/gameplay-1.webp",
@@ -4074,8 +4040,8 @@
       ],
       "features": [
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
         "Random Features",
         "Instant Prize",
         "Retrigger"
@@ -4105,10 +4071,10 @@
         "Food"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Hold And Win",
         "Pick Bonus"
       ],
@@ -4137,14 +4103,14 @@
         "Adventure"
       ],
       "features": [
+        "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Expanding Grid",
-        "Multiplier",
+        "Symbol Collection",
         "Jackpot",
-        "Random Features",
-        "Symbol Collection"
+        "Expanding Grid",
+        "Random Features"
       ],
       "image": "/slots/img/the-wizard-of-oz-follow-the-yellow-brick-road-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-wizard-of-oz-follow-the-yellow-brick-road-light-and-wonder/gameplay-1.webp",
@@ -4170,10 +4136,10 @@
         "Animals"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Sticky Wilds",
         "Random Wilds",
         "Bonus Game"
@@ -4202,12 +4168,12 @@
         "Mahjong"
       ],
       "features": [
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Symbol Transformation",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/mahjong-wins-3-black-scatter-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mahjong-wins-3-black-scatter-pragmatic-play/gameplay-1.webp",
@@ -4234,9 +4200,9 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Expanding Wilds",
         "Random Wilds",
         "Bonus Game"
@@ -4265,14 +4231,14 @@
         "Food"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Free Spins",
+        "Tumble",
         "Ante Bet",
-        "Buy Bonus"
+        "Cluster Pays"
       ],
       "image": "/slots/img/hot-sake-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/vs20hotsake-pragmatic-play/gameplay-1.webp",
@@ -4299,13 +4265,13 @@
         "Comedy"
       ],
       "features": [
-        "xWays",
         "Free Spins",
-        "Sticky Wilds",
-        "Expanding Grid",
-        "Scatter",
         "Wild",
-        "Ante Bet"
+        "Scatter",
+        "Sticky Wilds",
+        "Ante Bet",
+        "Expanding Grid",
+        "xWays"
       ],
       "image": "/slots/img/karen-maneater-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/karen-maneater-nolimit-city-gameplay.webp",
@@ -4332,14 +4298,14 @@
         "Medieval"
       ],
       "features": [
-        "Expanding Grid",
-        "Tumble",
-        "Sticky Wilds",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier"
+        "Tumble",
+        "Sticky Wilds",
+        "Expanding Grid"
       ],
       "image": "/slots/img/blood-shadow-2-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/blood-shadow-2-nolimit-city/gameplay-1.webp",
@@ -4365,11 +4331,11 @@
         "Mexican"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
+        "Free Spins",
         "Buy Bonus",
-        "Expanding Symbols",
-        "Free Spins"
+        "Tumble",
+        "Cluster Pays",
+        "Expanding Symbols"
       ],
       "image": "/slots/img/the-border-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/the-border-nolimit-city-gameplay.webp",
@@ -4397,11 +4363,11 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Cluster Pays",
-        "Tumble",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
         "Level Up",
         "Retrigger"
       ],
@@ -4429,14 +4395,14 @@
         "Nature"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
-        "Multiplier",
+        "Megaways",
         "Buy Bonus",
-        "Mystery Symbol",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Mystery Symbol"
       ],
       "image": "/slots/img/wolf-legend-spin-boost-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/wolf-legend-spin-boost-blueprint-gaming/gameplay-1.webp",
@@ -4464,14 +4430,14 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
         "Tumble",
-        "Multiplier",
-        "Cluster Pays",
+        "Sticky Wilds",
         "Ante Bet",
-        "Buy Bonus",
-        "Sticky Wilds"
+        "Cluster Pays"
       ],
       "image": "/slots/img/cappadocia-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cappadocia-pragmatic-play/gameplay-1.webp",
@@ -4498,13 +4464,13 @@
         "Monsters"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Symbol Transformation"
       ],
       "image": "/slots/img/octo-attack-hacksaw-gaming.webp",
@@ -4532,13 +4498,13 @@
         "Dark"
       ],
       "features": [
-        "Expanding Grid",
         "Free Spins",
         "Buy Bonus",
-        "Wild",
         "Multiplier",
+        "Wild",
         "Scatter",
         "Symbol Transformation",
+        "Expanding Grid",
         "Jumping Wilds"
       ],
       "image": "/slots/img/san-quentin-2-death-row-nolimit-city.webp",
@@ -4565,11 +4531,11 @@
         "Fantasy"
       ],
       "features": [
-        "Tumble",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
-        "Scatter Pays",
-        "Buy Bonus"
+        "Tumble",
+        "Scatter Pays"
       ],
       "image": "/slots/img/good-luck-spell-evoplay.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/good-luck-spell-evoplay/gameplay-1.webp",
@@ -4596,11 +4562,11 @@
         "Comedy"
       ],
       "features": [
-        "Multiplier",
-        "Sticky Symbols",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Respins",
+        "Sticky Symbols",
         "Instant Prize"
       ],
       "image": "/slots/img/donny-dough-hacksaw-gaming.webp",
@@ -4628,13 +4594,13 @@
         "Crime"
       ],
       "features": [
-        "xNudge",
-        "Ways",
         "Free Spins",
         "Buy Bonus",
-        "xWays",
+        "Respins",
         "Split Symbols",
-        "Respins"
+        "Ways",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/serial-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/serial-nolimit-city-gameplay.webp",
@@ -4661,14 +4627,14 @@
         "Animals"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
-        "Random Wilds",
-        "Big Symbols",
         "Buy Bonus",
-        "Level Up"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
+        "Random Wilds",
+        "Level Up",
+        "Big Symbols"
       ],
       "image": "/slots/img/bow-of-artemis-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/bow-of-artemis-pragmatic-play/gameplay-1.webp",
@@ -4696,11 +4662,11 @@
       ],
       "features": [
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Bonus Game",
+        "Multiplier",
+        "Scatter",
         "Gamble",
-        "Scatter"
+        "Bonus Game"
       ],
       "image": "/slots/img/sixsixsix-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sixsixsix-hacksaw-gaming/gameplay-1.webp",
@@ -4728,14 +4694,14 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
         "Tumble",
-        "Multiplier",
-        "Expanding Grid",
         "Ante Bet",
-        "Buy Bonus",
-        "Jackpot"
+        "Jackpot",
+        "Expanding Grid"
       ],
       "image": "/slots/img/cyber-heist-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/vs20cbrhstx-pragmatic-play/gameplay-1.webp",
@@ -4764,11 +4730,11 @@
         "Cartoon"
       ],
       "features": [
-        "Symbol Collection",
-        "Cluster Pays",
-        "Expanding Grid",
         "Free Spins",
         "Buy Bonus",
+        "Cluster Pays",
+        "Symbol Collection",
+        "Expanding Grid",
         "Random Features"
       ],
       "image": "/slots/img/pirots-3-elk-studios.webp",
@@ -4798,12 +4764,12 @@
       "features": [
         "Free Spins",
         "Buy Bonus",
-        "Tumble",
-        "Symbol Collection",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Gamble"
+        "Tumble",
+        "Gamble",
+        "Symbol Collection"
       ],
       "image": "/slots/img/beheaded-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/beheaded-nolimit-city/gameplay-1.webp",
@@ -4829,13 +4795,13 @@
         "Mahjong"
       ],
       "features": [
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Symbol Transformation",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/mahjong-wins-2-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mahjong-wins-2-pragmatic-play/gameplay-1.webp",
@@ -4862,15 +4828,15 @@
         "Post Apocalyptic"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Tumble",
-        "Free Spins",
-        "Multiplier",
-        "Buy Bonus",
-        "Expanding Grid",
+        "Respins",
         "Win Both Ways",
         "Bonus Game",
-        "Respins"
+        "Expanding Grid"
       ],
       "image": "/slots/img/nitropolis-5-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/nitropolis-5-elk-studios/gameplay-1.webp",
@@ -4896,14 +4862,14 @@
         "Fantasy"
       ],
       "features": [
-        "Scatter",
         "Free Spins",
-        "Mystery Symbol",
-        "Bonus Game",
+        "Multiplier",
         "Wild",
-        "Expanding Grid",
+        "Scatter",
         "Expanding Wilds",
-        "Multiplier"
+        "Bonus Game",
+        "Mystery Symbol",
+        "Expanding Grid"
       ],
       "image": "/slots/img/willy-wonka-pure-imagination-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/willy-wonka-pure-imagination-light-and-wonder/gameplay-1.webp",
@@ -4933,14 +4899,14 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Buy Bonus",
+        "Sticky Wilds",
         "Respins",
-        "Expanding Grid",
         "Symbol Collection",
-        "Sticky Wilds"
+        "Expanding Grid"
       ],
       "image": "/slots/img/pug-thugs-of-nitropolis-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pug-thugs-of-nitropolis-elk-studios/gameplay-1.webp",
@@ -4967,12 +4933,12 @@
         "Martial Arts"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
-        "Cluster Pays",
-        "Scatter",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/monkey-king-rush-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/monkey-king-rush-pragmatic-play/gameplay-1.webp",
@@ -4998,12 +4964,12 @@
         "Animals"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Tumble",
-        "Multiplier",
-        "Sticky Wilds",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Sticky Wilds",
         "Mystery Symbol",
         "Expanding Grid"
       ],
@@ -5031,12 +4997,12 @@
         "Mythology"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Sticky Wilds",
-        "Respins",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Sticky Wilds",
+        "Respins"
       ],
       "image": "/slots/img/divine-drop-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/divine-drop-hacksaw-gaming/gameplay-1.webp",
@@ -5063,15 +5029,15 @@
         "Farm"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Cash Collect",
         "Free Spins",
-        "Multiplier",
+        "Megaways",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
         "Respins",
-        "Instant Prize",
-        "Wild"
+        "Cash Collect",
+        "Instant Prize"
       ],
       "image": "/slots/img/barnyard-megahays-megaways-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/barnyard-megahays-megaways-pragmatic-play/gameplay-1.webp",
@@ -5097,12 +5063,12 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Scatter",
-        "Sticky Wilds",
-        "Expanding Wilds",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Expanding Wilds",
+        "Sticky Wilds",
         "Respins"
       ],
       "image": "/slots/img/tombstone-no-mercy-nolimit-city.webp",
@@ -5129,14 +5095,14 @@
         "Puzzle"
       ],
       "features": [
-        "Ways",
-        "Wild",
-        "Scatter",
         "Free Spins",
         "Buy Bonus",
-        "Gamble",
         "Multiplier",
-        "Random Features"
+        "Wild",
+        "Scatter",
+        "Gamble",
+        "Random Features",
+        "Ways"
       ],
       "image": "/slots/img/brick-snake-2000-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/brick-snake-2000-nolimit-city/gameplay-1.webp",
@@ -5163,10 +5129,10 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
         "Wild",
         "Scatter",
-        "Expanding Symbols",
-        "Buy Bonus"
+        "Expanding Symbols"
       ],
       "image": "/slots/img/dawn-of-kings-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dawn-of-kings-hacksaw-gaming/gameplay-1.webp",
@@ -5194,13 +5160,13 @@
         "Cats"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
         "Wild",
         "Tumble",
-        "Expanding Grid",
-        "Free Spins",
         "Hold And Win",
-        "Big Symbols",
-        "Buy Bonus"
+        "Expanding Grid",
+        "Big Symbols"
       ],
       "image": "/slots/img/gritty-kitty-of-nitropolis-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/gritty-kitty-of-nitropolis-elk-studios/gameplay-1.webp",
@@ -5227,14 +5193,14 @@
         "Dystopian"
       ],
       "features": [
-        "Hold And Win",
-        "Expanding Grid",
-        "Instant Prize",
-        "Cash Collect",
-        "Sticky Symbols",
+        "Buy Bonus",
         "Multiplier",
         "Respins",
-        "Buy Bonus"
+        "Cash Collect",
+        "Sticky Symbols",
+        "Hold And Win",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/money-cart-4-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/money-cart-4-relax-gaming/gameplay-1.webp",
@@ -5262,10 +5228,10 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Random Features",
         "Retrigger"
       ],
@@ -5294,15 +5260,15 @@
         "Comedy"
       ],
       "features": [
-        "Ways",
-        "Expanding Grid",
         "Free Spins",
-        "Sticky Wilds",
         "Multiplier",
-        "Wheel Bonus",
+        "Sticky Wilds",
         "Gamble",
+        "Wheel Bonus",
+        "Expanding Grid",
+        "Pick Bonus",
         "Random Features",
-        "Pick Bonus"
+        "Ways"
       ],
       "image": "/slots/img/invaders-takeover-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/invaders-takeover-light-wonder/gameplay-1.webp",
@@ -5327,13 +5293,13 @@
         "Western"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Bonus Game",
+        "Multiplier",
+        "Wild",
         "Sticky Wilds",
-        "Random Wilds"
+        "Random Wilds",
+        "Bonus Game"
       ],
       "image": "/slots/img/2-wild-2-die-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/2-wild-2-die-hacksaw-gaming/gameplay-1.webp",
@@ -5360,12 +5326,12 @@
         "Crypto"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Jackpot"
       ],
       "image": "/slots/img/ftn-rush-pragmatic-play.webp",
@@ -5393,14 +5359,14 @@
         "Urban"
       ],
       "features": [
-        "Ways",
-        "Tumble",
-        "Win Both Ways",
-        "Buy Bonus",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
+        "Tumble",
         "Sticky Wilds",
-        "Symbol Transformation"
+        "Win Both Ways",
+        "Symbol Transformation",
+        "Ways"
       ],
       "image": "/slots/img/the-cage-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/the-cage-nolimit-city-gameplay.webp",
@@ -5427,14 +5393,14 @@
         "Gold"
       ],
       "features": [
-        "Megaways",
-        "Cash Collect",
-        "Jackpot",
-        "Multiplier",
         "Free Spins",
-        "Tumble",
+        "Megaways",
+        "Multiplier",
         "Wild",
-        "Ante Bet"
+        "Tumble",
+        "Ante Bet",
+        "Cash Collect",
+        "Jackpot"
       ],
       "image": "/slots/img/leprechauns-luck-cash-collect-megaways-playtech.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/leprechauns-luck-cash-collect-megaways-playtech/gameplay-1.webp",
@@ -5461,14 +5427,14 @@
         "Luxury"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Hold And Win",
-        "Jackpot",
-        "Multiplier",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
-        "Gamble"
+        "Multiplier",
+        "Tumble",
+        "Gamble",
+        "Jackpot",
+        "Hold And Win"
       ],
       "image": "/slots/img/who-wants-to-be-a-millionaire-megapays-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/who-wants-to-be-a-millionaire-megapays-big-time-gaming/gameplay-1.webp",
@@ -5495,12 +5461,12 @@
         "Gods"
       ],
       "features": [
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Scatter Pays",
+        "Multiplier",
         "Tumble",
-        "Ante Bet"
+        "Ante Bet",
+        "Scatter Pays"
       ],
       "image": "/slots/img/gates-of-olympus-1000-pragmatic-play.webp",
       "screenshot": null,
@@ -5527,14 +5493,14 @@
         "Winter"
       ],
       "features": [
-        "Expanding Grid",
-        "xNudge",
+        "Free Spins",
         "Buy Bonus",
         "Ante Bet",
-        "xWays",
-        "Split Symbols",
         "Expanding Symbols",
-        "Free Spins"
+        "Expanding Grid",
+        "Split Symbols",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/jingle-balls-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/jingle-balls-nolimit-city-gameplay.webp",
@@ -5562,15 +5528,15 @@
         "Festival"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Hold And Win",
         "Free Spins",
-        "Multiplier",
-        "Mystery Symbol",
+        "Megaways",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
-        "Respins"
+        "Respins",
+        "Hold And Win",
+        "Mystery Symbol"
       ],
       "image": "/slots/img/floating-dragon-new-year-festival-ultra-megaways-hold-spin-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/floating-dragon-new-year-festival-ultra-megaways-pragmatic-play/gameplay-1.webp",
@@ -5597,11 +5563,11 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Tumble",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
         "Symbol Collection"
       ],
       "image": "/slots/img/dark-summoning-hacksaw-gaming.webp",
@@ -5629,13 +5595,13 @@
         "Asian"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Tumble",
         "Free Spins",
         "Buy Bonus",
-        "Symbol Collection",
-        "Sticky Wilds"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Sticky Wilds",
+        "Symbol Collection"
       ],
       "image": "/slots/img/eye-of-the-panda-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/eye-of-the-panda-hacksaw-gaming/gameplay-1.webp",
@@ -5662,11 +5628,11 @@
         "Fantasy"
       ],
       "features": [
-        "Tumble",
-        "Scatter",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Ante Bet"
       ],
       "image": "/slots/img/starlight-princess-1000-pragmatic-play.webp",
@@ -5693,14 +5659,14 @@
         "Adventure"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Buy Bonus",
-        "Bonus Game",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Transformation",
         "Level Up",
-        "Symbol Transformation"
+        "Bonus Game"
       ],
       "image": "/slots/img/gemine-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/gemine/gameplay-1.webp",
@@ -5727,9 +5693,9 @@
         "Food"
       ],
       "features": [
+        "Free Spins",
         "Wild",
         "Scatter",
-        "Free Spins",
         "Expanding Grid",
         "Synced Reels"
       ],
@@ -5758,12 +5724,12 @@
         "Crime"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
-        "Scatter",
         "Buy Bonus",
-        "Bonus Game",
-        "Symbol Collection"
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Symbol Collection",
+        "Bonus Game"
       ],
       "image": "/slots/img/chaos-crew-2-hacksaw-gaming.webp",
       "screenshot": null,
@@ -5792,11 +5758,11 @@
       "features": [
         "Free Spins",
         "Wild",
-        "Jackpot",
         "Scatter",
-        "Instant Prize",
         "Symbol Collection",
-        "Level Up"
+        "Jackpot",
+        "Level Up",
+        "Instant Prize"
       ],
       "image": "/slots/img/dead-mans-trail-dream-drop-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dead-mans-trail-dream-drop-relax-gaming/gameplay-1.webp",
@@ -5823,11 +5789,11 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Expanding Symbols",
         "Buy Bonus",
-        "Symbol Collection"
+        "Multiplier",
+        "Wild",
+        "Symbol Collection",
+        "Expanding Symbols"
       ],
       "image": "/slots/img/densho-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/densho-hacksaw-gaming/gameplay-1.webp",
@@ -5854,16 +5820,16 @@
         "Nature"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
-        "Hold And Win",
-        "Cash Collect",
+        "Megaways",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Mystery Symbol",
-        "Multiplier"
+        "Tumble",
+        "Cash Collect",
+        "Hold And Win",
+        "Mystery Symbol"
       ],
       "image": "/slots/img/big-bass-hold-spinner-megaways-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/big-bass-hold-and-spinner-megaways-pragmatic-play/gameplay-1.webp",
@@ -5890,11 +5856,11 @@
         "Cartoon"
       ],
       "features": [
-        "Wild",
         "Free Spins",
         "Buy Bonus",
-        "Symbol Transformation",
-        "Tumble"
+        "Wild",
+        "Tumble",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/dropem-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/drop-em-gameplay.webp",
@@ -5920,14 +5886,14 @@
         "Mexican"
       ],
       "features": [
-        "xNudge",
-        "Respins",
-        "Sticky Wilds",
         "Free Spins",
         "Buy Bonus",
+        "Scatter",
+        "Sticky Wilds",
         "Ante Bet",
+        "Respins",
         "Ways",
-        "Scatter"
+        "xNudge"
       ],
       "image": "/slots/img/bounty-hunters-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/bounty-hunters-nolimit-city-gameplay.webp",
@@ -5953,14 +5919,14 @@
         "Treasure"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Jackpot",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
+        "Jackpot"
       ],
       "image": "/slots/img/cluster-tumble-dream-drop-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cluster-tumble-dream-drop-relax-gaming/gameplay-1.webp",
@@ -5987,10 +5953,10 @@
         "Nature"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
         "Mystery Symbol",
         "Wheel Bonus"
@@ -6019,13 +5985,13 @@
         "Fantasy"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/sugar-twist-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sugar-twist-pragmatic-play/gameplay-1.webp",
@@ -6051,13 +6017,13 @@
         "Dark"
       ],
       "features": [
-        "Ways",
-        "xWays",
-        "Split Symbols",
-        "xNudge",
+        "Free Spins",
         "Wild",
         "Scatter",
-        "Free Spins"
+        "Split Symbols",
+        "Ways",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/disturbed-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/disturbed-nolimit-city-gameplay.webp",
@@ -6085,11 +6051,11 @@
         "Dark"
       ],
       "features": [
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Cluster Pays",
-        "Tumble"
+        "Multiplier",
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/fear-the-dark-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fear-the-dark-hacksaw-gaming/gameplay-1.webp",
@@ -6116,13 +6082,13 @@
         "Money"
       ],
       "features": [
+        "Buy Bonus",
+        "Respins",
+        "Cash Collect",
+        "Sticky Symbols",
         "Scatter Pays",
         "Expanding Grid",
-        "Respins",
-        "Instant Prize",
-        "Buy Bonus",
-        "Cash Collect",
-        "Sticky Symbols"
+        "Instant Prize"
       ],
       "image": "/slots/img/money-cart-3-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/money-cart-3-relax-gaming/gameplay-1.webp",
@@ -6149,12 +6115,12 @@
         "Nature"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Scatter",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays"
       ],
       "image": "/slots/img/fruits-of-the-amazon-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fruits-of-the-amazon-pragmatic-play/gameplay-1.webp",
@@ -6181,17 +6147,17 @@
         "Cartoon"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Tumble",
         "Expanding Wilds",
-        "Multiplier",
-        "Mystery Symbol",
-        "Free Spins",
-        "Buy Bonus",
-        "Retrigger",
         "Gamble",
-        "Wild",
-        "Scatter"
+        "Mystery Symbol",
+        "Retrigger"
       ],
       "image": "/slots/img/money-farm-megaways-gameart.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/money-farm-megaways-gameart/gameplay-1.webp",
@@ -6217,14 +6183,14 @@
         "Adventure"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Wild",
         "Free Spins",
         "Buy Bonus",
-        "Symbol Transformation",
-        "Expanding Wilds"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Expanding Wilds",
+        "Cluster Pays",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/katmandu-x-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/katmandu-x-elk-studios/gameplay-1.webp",
@@ -6251,11 +6217,11 @@
         "Beach"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Symbol Transformation"
       ],
       "image": "/slots/img/keep-em-cool-hacksaw-gaming.webp",
@@ -6284,13 +6250,13 @@
         "Pigs"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
-        "Symbol Transformation",
-        "Cash Collect"
+        "Cash Collect",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/magic-piggy-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/magic-piggy-hacksaw-gaming/gameplay-1.webp",
@@ -6317,19 +6283,19 @@
         "Adventure"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Symbol Collection",
-        "Mystery Symbol",
         "Free Spins",
-        "Respins",
-        "Bonus Game",
-        "Multiplier",
+        "Megaways",
         "Buy Bonus",
-        "Retrigger",
-        "Gamble",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Tumble",
+        "Respins",
+        "Gamble",
+        "Symbol Collection",
+        "Bonus Game",
+        "Mystery Symbol",
+        "Retrigger"
       ],
       "image": "/slots/img/pirates-pearl-megaways-gameart.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pirates-pearl-megaways-gameart/gameplay-1.webp",
@@ -6356,12 +6322,12 @@
         "Animals"
       ],
       "features": [
-        "Wild",
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Scatter"
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Expanding Wilds"
       ],
       "image": "/slots/img/rip-city-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rip-city-hacksaw-gaming/gameplay-1.webp",
@@ -6387,14 +6353,14 @@
         "Dark"
       ],
       "features": [
-        "Ways",
-        "Tumble",
-        "Buy Bonus",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
+        "Tumble",
+        "Expanding Wilds",
         "Expanding Grid",
-        "Jumping Wilds",
-        "Expanding Wilds"
+        "Ways",
+        "Jumping Wilds"
       ],
       "image": "/slots/img/kiss-my-chainsaw-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/kiss-my-chainsaw-nolimit-city-gameplay.webp",
@@ -6420,12 +6386,12 @@
         "Post Apocalyptic"
       ],
       "features": [
-        "Wild",
         "Free Spins",
         "Buy Bonus",
+        "Wild",
         "Respins",
-        "Symbol Transformation",
-        "Symbol Collection"
+        "Symbol Collection",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/rotten-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rotten-hacksaw-gaming/gameplay-1.webp",
@@ -6452,10 +6418,10 @@
       ],
       "features": [
         "Free Spins",
-        "Multiplier",
-        "Tumble",
-        "Scatter",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
         "Ante Bet",
         "Jackpot"
       ],
@@ -6485,11 +6451,11 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
-        "Multiplier",
-        "Cluster Pays",
-        "Tumble",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Cluster Pays",
         "Symbol Collection",
         "Symbol Transformation"
       ],
@@ -6518,9 +6484,9 @@
         "Dark"
       ],
       "features": [
-        "xWays",
+        "Buy Bonus",
         "Tumble",
-        "Buy Bonus"
+        "xWays"
       ],
       "image": "/slots/img/dead-canary-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/dead-canary-nolimit-city-gameplay.webp",
@@ -6547,10 +6513,10 @@
         "Dogs"
       ],
       "features": [
-        "Wild",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
         "Sticky Wilds",
         "Bonus Game"
@@ -6580,10 +6546,10 @@
         "Gems"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
         "Buy Bonus",
         "Multiplier",
+        "Tumble",
+        "Cluster Pays",
         "Symbol Collection",
         "Random Wilds",
         "Level Up",
@@ -6614,11 +6580,11 @@
         "Fantasy"
       ],
       "features": [
-        "Expanding Grid",
+        "Buy Bonus",
+        "Multiplier",
         "Tumble",
         "Sticky Symbols",
-        "Buy Bonus",
-        "Multiplier"
+        "Expanding Grid"
       ],
       "image": "/slots/img/misery-mining-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/misery-mining-nolimit-city-gameplay.webp",
@@ -6645,13 +6611,13 @@
         "Crime"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
-        "Symbol Collection",
-        "Respins"
+        "Respins",
+        "Symbol Collection"
       ],
       "image": "/slots/img/outlaws-inc-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/outlaws-inc-hacksaw-gaming/gameplay-1.webp",
@@ -6677,15 +6643,15 @@
         "Gold"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
+        "Megaways",
+        "Buy Bonus",
         "Multiplier",
-        "Expanding Wilds",
-        "Sticky Wilds",
         "Wild",
         "Scatter",
-        "Buy Bonus",
+        "Tumble",
+        "Expanding Wilds",
+        "Sticky Wilds",
         "Ante Bet",
         "Instant Prize"
       ],
@@ -6714,10 +6680,10 @@
         "Crime"
       ],
       "features": [
-        "xWays",
-        "xNudge",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/east-coast-vs-west-coast-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/east-coast-vs-west-coast-nolimit-city-gameplay.webp",
@@ -6744,13 +6710,13 @@
         "Mythology"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Bonus Game"
       ],
       "image": "/slots/img/hand-of-anubis-hacksaw-gaming.webp",
@@ -6779,9 +6745,9 @@
       ],
       "features": [
         "Buy Bonus",
-        "Expanding Grid",
-        "Respins",
         "Tumble",
+        "Respins",
+        "Expanding Grid",
         "Ways"
       ],
       "image": "/slots/img/evil-goblins-xbomb-nolimit-city.webp",
@@ -6809,14 +6775,14 @@
         "Gods"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
-        "Hold And Win",
-        "Respins",
-        "Expanding Wilds",
+        "Buy Bonus",
         "Multiplier",
         "Scatter",
-        "Free Spins",
-        "Buy Bonus"
+        "Expanding Wilds",
+        "Respins",
+        "Hold And Win"
       ],
       "image": "/slots/img/apollo-pays-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/apollo-pays-big-time-gaming/gameplay-1.webp",
@@ -6842,15 +6808,15 @@
         "Nature"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Buy Bonus",
-        "Symbol Transformation",
-        "Respins"
+        "Tumble",
+        "Respins",
+        "Cluster Pays",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/king-carrot-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/king-carrot-hacksaw-gaming/gameplay-1.webp",
@@ -6878,11 +6844,11 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
         "Wild",
         "Scatter",
-        "Buy Bonus",
-        "Ante Bet",
-        "Expanding Wilds"
+        "Expanding Wilds",
+        "Ante Bet"
       ],
       "image": "/slots/img/book-of-the-fallen-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/book-of-the-fallen-pragmatic-play/gameplay-1.webp",
@@ -6908,12 +6874,12 @@
         "Dark"
       ],
       "features": [
-        "Wild",
         "Free Spins",
-        "Multiplier",
-        "Sticky Wilds",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Scatter",
+        "Sticky Wilds",
         "Symbol Collection"
       ],
       "image": "/slots/img/wanted-dead-or-a-wild-hacksaw-gaming.webp",
@@ -6940,12 +6906,12 @@
         "Cartoon"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
+        "Tumble",
+        "Cluster Pays",
         "Random Features"
       ],
       "image": "/slots/img/rocket-reels-hacksaw-gaming.webp",
@@ -6973,14 +6939,14 @@
         "Zombies"
       ],
       "features": [
-        "xWays",
         "Free Spins",
         "Buy Bonus",
-        "Sticky Wilds",
         "Multiplier",
+        "Scatter",
+        "Sticky Wilds",
         "Expanding Grid",
         "Ways",
-        "Scatter"
+        "xWays"
       ],
       "image": "/slots/img/infectious-5-xways-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/infectious-5-xways-nolimit-city-gameplay.webp",
@@ -7007,14 +6973,14 @@
         "Tv Movie"
       ],
       "features": [
-        "xWays",
-        "xNudge",
         "Free Spins",
         "Buy Bonus",
-        "Expanding Grid",
+        "Wild",
         "Sticky Wilds",
         "Mystery Symbol",
-        "Wild"
+        "Expanding Grid",
+        "xNudge",
+        "xWays"
       ],
       "image": "/slots/img/das-xboot-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/das-xboot-nolimit-city-gameplay.webp",
@@ -7040,9 +7006,9 @@
         "Fantasy"
       ],
       "features": [
-        "Tumble",
         "Multiplier",
         "Wild",
+        "Tumble",
         "Cluster Pays",
         "Symbol Collection"
       ],
@@ -7070,11 +7036,11 @@
         "Fantasy"
       ],
       "features": [
-        "Cluster Pays",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Tumble",
+        "Cluster Pays",
         "Mystery Symbol"
       ],
       "image": "/slots/img/stackem-hacksaw-gaming.webp",
@@ -7102,10 +7068,10 @@
         "Post Apocalyptic"
       ],
       "features": [
-        "Wild",
-        "Respins",
         "Free Spins",
         "Buy Bonus",
+        "Wild",
+        "Respins",
         "Win Both Ways"
       ],
       "image": "/slots/img/nitropolis-2-elk-studios.webp",
@@ -7133,12 +7099,12 @@
         "Fantasy"
       ],
       "features": [
-        "Hold And Win",
         "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
-        "Respins"
+        "Respins",
+        "Hold And Win"
       ],
       "image": "/slots/img/floating-dragon-hold-and-spin-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/floating-dragon-pragmatic-play/gameplay-1.webp",
@@ -7165,14 +7131,14 @@
         "Urban"
       ],
       "features": [
-        "xWays",
-        "Split Symbols",
-        "Jumping Wilds",
-        "Mystery Symbol",
         "Buy Bonus",
-        "Ways",
+        "Wild",
         "Scatter",
-        "Wild"
+        "Mystery Symbol",
+        "Split Symbols",
+        "Ways",
+        "Jumping Wilds",
+        "xWays"
       ],
       "image": "/slots/img/san-quentin-xways-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/san-quentin-nolimit-city-gameplay.webp",
@@ -7200,10 +7166,10 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
+        "Buy Bonus",
         "Multiplier",
-        "Cluster Pays",
-        "Buy Bonus"
+        "Wild",
+        "Cluster Pays"
       ],
       "image": "/slots/img/forest-fortune-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/forest-fortune-gameplay.webp",
@@ -7230,15 +7196,15 @@
         "Historical"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Multiplier",
         "Tumble",
-        "Buy Bonus",
-        "Wheel Bonus",
-        "Bonus Game"
+        "Bonus Game",
+        "Wheel Bonus"
       ],
       "image": "/slots/img/montezuma-megaways-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/montezuma-megaways-light-wonder/gameplay-1.webp",
@@ -7265,14 +7231,14 @@
         "Gold"
       ],
       "features": [
-        "Tumble",
-        "Expanding Grid",
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Multiplier",
-        "Buy Bonus",
+        "Tumble",
         "Symbol Transformation",
+        "Expanding Grid",
         "Big Symbols"
       ],
       "image": "/slots/img/katmandu-gold-elk-studios.webp",
@@ -7300,14 +7266,14 @@
         "Magic"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Expanding Grid",
+        "Free Spins",
         "Multiplier",
         "Wild",
         "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Mystery Symbol",
-        "Free Spins"
+        "Expanding Grid"
       ],
       "image": "/slots/img/the-demon-code-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-demon-code-light-and-wonder/gameplay-1.webp",
@@ -7333,13 +7299,13 @@
         "Cartoon"
       ],
       "features": [
-        "Megaways",
         "Free Spins",
-        "Multiplier",
-        "Sticky Wilds",
-        "Random Wilds",
+        "Megaways",
         "Buy Bonus",
-        "Wild"
+        "Multiplier",
+        "Wild",
+        "Sticky Wilds",
+        "Random Wilds"
       ],
       "image": "/slots/img/the-dog-house-megaways-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-dog-house-megaways-pragmatic-play/gameplay-1.webp",
@@ -7365,13 +7331,13 @@
         "Animals"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
-        "Multiplier",
+        "Megaways",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Scatter",
+        "Tumble",
+        "Ante Bet",
         "Retrigger"
       ],
       "image": "/slots/img/great-rhino-megaways-pragmatic-play.webp",
@@ -7399,11 +7365,11 @@
       ],
       "features": [
         "Free Spins",
-        "Multiplier",
-        "Tumble",
-        "Ante Bet",
         "Buy Bonus",
-        "Scatter"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet"
       ],
       "image": "/slots/img/sweet-bonanza-xmas-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/sweet-bonanza-xmas-gameplay.webp",
@@ -7429,10 +7395,10 @@
       ],
       "features": [
         "Free Spins",
-        "Sticky Wilds",
-        "Expanding Wilds",
+        "Buy Bonus",
         "Multiplier",
-        "Buy Bonus"
+        "Expanding Wilds",
+        "Sticky Wilds"
       ],
       "image": "/slots/img/deadwood-xnudge-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/deadwood-nolimit-city-gameplay.webp",
@@ -7459,9 +7425,9 @@
         "Gold"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
         "Multiplier",
-        "Free Spins",
         "Wild",
         "Scatter",
         "Pick Bonus",
@@ -7492,13 +7458,13 @@
         "Fortune"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
+        "Tumble",
         "Symbol Transformation"
       ],
       "image": "/slots/img/rainbow-riches-megaways-buy-pass-light-wonder.webp",
@@ -7526,13 +7492,13 @@
         "Gems"
       ],
       "features": [
-        "Megaways",
-        "Expanding Grid",
-        "Wild",
-        "Stacked Wilds",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
-        "Scatter"
+        "Wild",
+        "Scatter",
+        "Expanding Grid",
+        "Stacked Wilds"
       ],
       "image": "/slots/img/white-rabbit-megaways-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/white-rabbit-megaways-big-time-gaming/gameplay-1.webp",
@@ -7562,11 +7528,11 @@
       ],
       "features": [
         "Free Spins",
-        "Wild",
         "Multiplier",
+        "Wild",
         "Tumble",
-        "Symbol Transformation",
-        "Symbol Collection"
+        "Symbol Collection",
+        "Symbol Transformation"
       ],
       "image": "/slots/img/moon-princess-playn-go.webp",
       "screenshot": null,
@@ -7593,17 +7559,17 @@
         "Fantasy"
       ],
       "features": [
-        "Lines",
+        "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Retrigger",
-        "Multiplier",
         "Sticky Wilds",
-        "Random Features",
-        "Pick Bonus",
         "Bonus Game",
-        "Stacked Symbols"
+        "Pick Bonus",
+        "Stacked Symbols",
+        "Random Features",
+        "Retrigger",
+        "Lines"
       ],
       "image": "/slots/img/the-wizard-of-oz-road-to-emerald-city-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-wizard-of-oz-road-to-emerald-city-light-wonder/gameplay-1.webp",
@@ -7630,14 +7596,14 @@
         "Gems"
       ],
       "features": [
+        "Free Spins",
         "Megaways",
-        "Tumble",
+        "Buy Bonus",
         "Multiplier",
-        "Expanding Wilds",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Buy Bonus"
+        "Tumble",
+        "Expanding Wilds"
       ],
       "image": "/slots/img/bonanza-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/bonanza-big-time-gaming/gameplay-1.webp",
@@ -7664,8 +7630,8 @@
         "Classic"
       ],
       "features": [
-        "Expanding Wilds",
         "Wild",
+        "Expanding Wilds",
         "Respins",
         "Win Both Ways"
       ],
@@ -7695,9 +7661,9 @@
       ],
       "features": [
         "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier",
         "Tumble"
       ],
       "image": "/slots/img/gonzos-quest-netent.webp",
@@ -7725,53 +7691,18 @@
       ],
       "features": [
         "Free Spins",
-        "Respins",
-        "Hold And Win",
-        "Cash Collect",
-        "Multiplier",
-        "Sticky Symbols",
-        "Retrigger",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Ante Bet",
+        "Respins",
+        "Cash Collect",
+        "Sticky Symbols",
+        "Hold And Win",
+        "Retrigger"
       ],
       "image": "/slots/img/the-collector-betsoft.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-collector-betsoft/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/the-collector-betsoft",
-      "demoUrl": null
-    },
-    {
-      "slug": "nuclear-tumble-relax-gaming",
-      "name": "Nuclear Tumble",
-      "provider": "Relax Gaming",
-      "providerSlug": "relax-gaming",
-      "rtp": 96.1,
-      "volatility": "medium-high",
-      "maxWin": "5,000x",
-      "grid": "6x6",
-      "hitFrequency": null,
-      "releaseDate": "2026-10-29",
-      "rating": 7,
-      "payType": "ways",
-      "isNew": true,
-      "themes": [
-        "Post Apocalyptic",
-        "Animals",
-        "Food"
-      ],
-      "features": [
-        "Tumble",
-        "Ways",
-        "Free Spins",
-        "Cash Collect",
-        "Ante Bet",
-        "Gamble",
-        "Retrigger",
-        "Symbol Collection",
-        "Wild"
-      ],
-      "image": "/slots/img/nuclear-tumble-relax-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/nuclear-tumble-relax-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/nuclear-tumble-relax-gaming",
       "demoUrl": null
     },
     {
@@ -7794,14 +7725,14 @@
         "Winter"
       ],
       "features": [
-        "Hold And Win",
-        "Expanding Grid",
-        "Symbol Transformation",
         "Free Spins",
-        "Instant Prize",
         "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Symbol Transformation",
+        "Hold And Win",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/beasts-of-fire-inferno-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/beasts-of-fire-inferno-playn-go/gameplay-1.webp",
@@ -7827,15 +7758,15 @@
         "Urban"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Random Wilds",
-        "Symbol Collection",
-        "Hold And Win",
         "Free Spins",
-        "Retrigger",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Collection",
+        "Random Wilds",
+        "Hold And Win",
+        "Retrigger"
       ],
       "image": "/slots/img/propaganda-2-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/propaganda-2-elk-studios/gameplay-1.webp",
@@ -7862,15 +7793,15 @@
         "Dark"
       ],
       "features": [
-        "Ways",
         "Free Spins",
-        "Multiplier",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Expanding Wilds",
         "Sticky Wilds",
+        "Ante Bet",
         "Symbol Transformation",
-        "Retrigger"
+        "Retrigger",
+        "Ways"
       ],
       "image": "/slots/img/rat-royale-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rat-royale-pragmatic-play/gameplay-1.webp",
@@ -7896,15 +7827,15 @@
         "Candy"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Roaming Wilds",
-        "Sticky Wilds",
         "Free Spins",
-        "Retrigger",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Tumble",
+        "Sticky Wilds",
+        "Ante Bet",
+        "Cluster Pays",
+        "Roaming Wilds",
+        "Retrigger"
       ],
       "image": "/slots/img/greedy-pumpking-thunderkick.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/greedy-pumpking-thunderkick/gameplay-4.webp",
@@ -7931,13 +7862,13 @@
       ],
       "features": [
         "Free Spins",
-        "Expanding Wilds",
-        "Roaming Wilds",
+        "Buy Bonus",
         "Multiplier",
+        "Expanding Wilds",
+        "Ante Bet",
         "Respins",
         "Symbol Collection",
-        "Buy Bonus",
-        "Ante Bet"
+        "Roaming Wilds"
       ],
       "image": "/slots/img/dont-die-wicked-games.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dont-die-wicked-games/gameplay-1-20261024.webp",
@@ -7967,12 +7898,12 @@
         "Free Spins",
         "Buy Bonus",
         "Multiplier",
-        "Ways",
-        "Expanding Grid",
         "Symbol Collection",
         "Random Wilds",
+        "Expanding Grid",
         "Stacked Wilds",
-        "Retrigger"
+        "Retrigger",
+        "Ways"
       ],
       "image": "/slots/img/moonlight-romance-twilight-microgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/moonlight-romance-twilight-microgaming/gameplay-3.webp",
@@ -7998,14 +7929,14 @@
         "Treasure"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
-        "Symbol Transformation",
         "Free Spins",
-        "Scatter",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Symbol Transformation",
+        "Scatter Pays"
       ],
       "image": "/slots/img/dead-mans-broadside-backseat-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dead-mans-broadside-backseat-gaming/gameplay-1.webp",
@@ -8034,16 +7965,16 @@
         "Dark"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Scatter",
-        "Retrigger",
-        "Ante Bet",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
         "Level Up",
-        "Mystery Symbol"
+        "Mystery Symbol",
+        "Retrigger"
       ],
       "image": "/slots/img/bjorn-thunderkick.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/bjorn-thunderkick/gameplay-1.webp",
@@ -8069,13 +8000,13 @@
         "Asian"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Retrigger",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Retrigger"
       ],
       "image": "/slots/img/sari-sari-shop-riddec-games.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sari-sari-shop-riddec-games/gameplay-1.webp",
@@ -8103,13 +8034,13 @@
         "Dark"
       ],
       "features": [
-        "Cluster Pays",
-        "Multiplier",
-        "Respins",
-        "Big Symbols",
         "Free Spins",
         "Buy Bonus",
-        "Scatter"
+        "Multiplier",
+        "Scatter",
+        "Respins",
+        "Cluster Pays",
+        "Big Symbols"
       ],
       "image": "/slots/img/demonic-dolls-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/demonic-dolls-hacksaw-gaming/gameplay-1-20261029.webp",
@@ -8136,12 +8067,12 @@
         "Animals"
       ],
       "features": [
-        "Cash Collect",
-        "Symbol Collection",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Ante Bet",
-        "Multiplier"
+        "Cash Collect",
+        "Symbol Collection"
       ],
       "image": "/slots/img/deep-sea-frenzy-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/deep-sea-frenzy-pragmatic-play/gameplay-1-20261027.webp",
@@ -8168,12 +8099,12 @@
         "Gods"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
+        "Scatter Pays",
         "Retrigger"
       ],
       "image": "/slots/img/power-of-hercules-bonanza-10-000-booming-games.webp",
@@ -8201,14 +8132,14 @@
         "Cartoon"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Symbol Transformation",
-        "Instant Prize",
-        "Cash Collect",
         "Free Spins",
-        "Buy Bonus"
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Cluster Pays",
+        "Cash Collect",
+        "Symbol Transformation",
+        "Instant Prize"
       ],
       "image": "/slots/img/le-vampire-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-vampire-hacksaw-gaming/gameplay-1.webp",
@@ -8234,13 +8165,13 @@
         "Gothic"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
-        "Ante Bet",
-        "Scatter"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet"
       ],
       "image": "/slots/img/forever-split-megaways-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/forever-split-megaways-pragmatic-play/gameplay-1-20261028.webp",
@@ -8266,15 +8197,15 @@
         "Asian"
       ],
       "features": [
-        "Lines",
-        "Multiplier",
-        "Expanding Wilds",
-        "Symbol Collection",
         "Free Spins",
-        "Bonus Game",
         "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Expanding Wilds",
         "Ante Bet",
-        "Scatter"
+        "Symbol Collection",
+        "Bonus Game",
+        "Lines"
       ],
       "image": "/slots/img/moon-dynasty-backseat-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/moon-dynasty-backseat-gaming/gameplay-1.webp",
@@ -8301,12 +8232,12 @@
         "Gods"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
-        "Scatter Pays",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
+        "Scatter Pays",
         "Retrigger"
       ],
       "image": "/slots/img/gates-of-olympus-2500-pragmatic-play.webp",
@@ -8334,14 +8265,14 @@
         "Money"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Hold And Win",
-        "Symbol Collection",
-        "Instant Prize",
+        "Multiplier",
         "Wild",
+        "Tumble",
+        "Cluster Pays",
+        "Symbol Collection",
         "Random Wilds",
-        "Multiplier"
+        "Hold And Win",
+        "Instant Prize"
       ],
       "image": "/slots/img/chunky-carlos-money-mania-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/chunky-carlos-money-mania-play-n-go/gameplay-1.webp",
@@ -8368,16 +8299,16 @@
         "Cartoon"
       ],
       "features": [
-        "Symbol Collection",
-        "Cluster Pays",
-        "Expanding Grid",
-        "Level Up",
-        "Symbol Transformation",
-        "Exploding Symbols",
-        "Bonus Game",
         "Buy Bonus",
+        "Wild",
+        "Cluster Pays",
         "Cash Collect",
-        "Wild"
+        "Symbol Collection",
+        "Symbol Transformation",
+        "Level Up",
+        "Bonus Game",
+        "Expanding Grid",
+        "Exploding Symbols"
       ],
       "image": "/slots/img/concrete-cowboys-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/concrete-cowboys-elk-studios/gameplay-1-20261030.webp",
@@ -8403,13 +8334,13 @@
         "Gems"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
         "Tumble",
+        "Ante Bet",
         "Symbol Transformation",
         "Scatter Pays",
-        "Free Spins",
-        "Multiplier",
-        "Buy Bonus",
-        "Ante Bet",
         "Retrigger"
       ],
       "image": "/slots/img/bonanza-billion-merge-up-bgaming.webp",
@@ -8437,14 +8368,14 @@
         "Gold"
       ],
       "features": [
-        "Hold And Win",
-        "Expanding Grid",
-        "Instant Prize",
-        "Multiplier",
-        "Ante Bet",
         "Free Spins",
+        "Multiplier",
+        "Wild",
+        "Ante Bet",
+        "Hold And Win",
         "Wheel Bonus",
-        "Wild"
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/lawn-n-complete-disorder-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/lawn-n-complete-disorder-play-n-go/gameplay-1.webp",
@@ -8470,13 +8401,13 @@
         "Food"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
         "Retrigger"
       ],
       "image": "/slots/img/tasty-rush-sweet-spots-booming-games.webp",
@@ -8504,14 +8435,14 @@
         "Dark"
       ],
       "features": [
-        "Cluster Pays",
-        "Respins",
-        "Level Up",
-        "Instant Prize",
-        "Cash Collect",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet"
+        "Ante Bet",
+        "Respins",
+        "Cluster Pays",
+        "Cash Collect",
+        "Level Up",
+        "Instant Prize"
       ],
       "image": "/slots/img/coven-rising-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/coven-rising-pragmatic-play/gameplay-1.webp",
@@ -8538,13 +8469,13 @@
         "Nightlife"
       ],
       "features": [
-        "Hold And Win",
-        "Expanding Grid",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
-        "Sticky Wilds",
         "Multiplier",
+        "Sticky Wilds",
+        "Ante Bet",
+        "Hold And Win",
+        "Expanding Grid",
         "Instant Prize"
       ],
       "image": "/slots/img/hamsterdam-wicked-games.webp",
@@ -8573,14 +8504,14 @@
         "Fortune"
       ],
       "features": [
-        "Hold And Win",
-        "Respins",
-        "Jackpot",
+        "Buy Bonus",
         "Multiplier",
         "Expanding Wilds",
+        "Ante Bet",
+        "Respins",
         "Symbol Collection",
-        "Buy Bonus",
-        "Ante Bet"
+        "Jackpot",
+        "Hold And Win"
       ],
       "image": "/slots/img/pots-of-power-dragons-blessing-avatarux.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pots-of-power-dragons-blessing-avatarux/gameplay-1-20261024.webp",
@@ -8607,14 +8538,14 @@
         "Fantasy"
       ],
       "features": [
-        "Ways",
-        "Expanding Grid",
-        "Symbol Collection",
-        "Ante Bet",
-        "Multiplier",
         "Free Spins",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Ante Bet",
+        "Symbol Collection",
+        "Expanding Grid",
+        "Ways"
       ],
       "image": "/slots/img/triple-beasts-of-fortune-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/triple-beasts-of-fortune-play-n-go/gameplay-1.webp",
@@ -8641,14 +8572,14 @@
         "Gold"
       ],
       "features": [
-        "Expanding Grid",
-        "Hold And Win",
-        "Instant Prize",
-        "Jackpot",
+        "Buy Bonus",
         "Multiplier",
         "Cash Collect",
+        "Jackpot",
+        "Hold And Win",
         "Mystery Symbol",
-        "Buy Bonus"
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/3-super-volcanoes-evoplay.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/3-super-volcanoes-evoplay/gameplay-1.webp",
@@ -8676,13 +8607,13 @@
         "Tropical"
       ],
       "features": [
-        "Hold And Win",
-        "Respins",
         "Buy Bonus",
-        "Symbol Collection",
-        "Cash Collect",
         "Multiplier",
+        "Respins",
+        "Cash Collect",
+        "Symbol Collection",
         "Jackpot",
+        "Hold And Win",
         "Random Features"
       ],
       "image": "/slots/img/3-fisher-cats-amigo-gaming.webp",
@@ -8710,13 +8641,13 @@
         "Native American"
       ],
       "features": [
-        "Expanding Grid",
-        "Symbol Transformation",
-        "Symbol Collection",
-        "Multiplier",
-        "Wild",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Symbol Collection",
+        "Symbol Transformation",
+        "Expanding Grid",
         "Retrigger"
       ],
       "image": "/slots/img/grizzly-stampede-elk-studios.webp",
@@ -8744,14 +8675,14 @@
         "Fantasy"
       ],
       "features": [
-        "Expanding Grid",
-        "Cash Collect",
-        "Instant Prize",
-        "Jackpot",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Buy Bonus",
-        "Ante Bet"
+        "Ante Bet",
+        "Cash Collect",
+        "Jackpot",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/dragon-guardians-3-pots-peter-sons.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dragon-guardians-3-pots-peter-sons/gameplay-1.webp",
@@ -8780,55 +8711,22 @@
         "Lucky"
       ],
       "features": [
-        "Cluster Pays",
         "Free Spins",
         "Buy Bonus",
-        "Tumble",
         "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
         "Cash Collect",
+        "Level Up",
         "Instant Prize",
         "Retrigger",
-        "Level Up",
-        "Booster",
-        "Wild",
-        "Scatter"
+        "Booster"
       ],
       "image": "/slots/img/dragons-pub-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dragons-pub-hacksaw-gaming/gameplay-1-20261028.webp",
       "sourceUrl": "https://slotsreach.com/games/dragons-pub-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "whale-rush-microgaming",
-      "name": "Whale Rush",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96.04,
-      "volatility": "very-high",
-      "maxWin": "10,000x",
-      "grid": "7x7",
-      "hitFrequency": null,
-      "releaseDate": "2026-08-26",
-      "rating": 7,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Underwater",
-        "Animals"
-      ],
-      "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Multiplier",
-        "Free Spins",
-        "Buy Bonus",
-        "Ante Bet",
-        "Retrigger",
-        "Scatter"
-      ],
-      "image": "/slots/img/whale-rush-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/whale-rush-microgaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/whale-rush-microgaming",
       "demoUrl": null
     },
     {
@@ -8865,40 +8763,6 @@
       "demoUrl": null
     },
     {
-      "slug": "ne-zha-triple-powers-microgaming",
-      "name": "Ne Zha Triple Powers",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96.24,
-      "volatility": "very-high",
-      "maxWin": "10,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2026-08-26",
-      "rating": 7,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Chinese",
-        "Mythology",
-        "Gods"
-      ],
-      "features": [
-        "Ways",
-        "Free Spins",
-        "Buy Bonus",
-        "Symbol Collection",
-        "Random Wilds",
-        "Expanding Wilds",
-        "Multiplier",
-        "Retrigger"
-      ],
-      "image": "/slots/img/ne-zha-triple-powers-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/ne-zha-triple-powers-microgaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/ne-zha-triple-powers-microgaming",
-      "demoUrl": null
-    },
-    {
       "slug": "viking-runecraft-1000-playn-go",
       "name": "Viking Runecraft 1000",
       "provider": "Play'n GO",
@@ -8918,11 +8782,11 @@
         "Gods"
       ],
       "features": [
-        "Tumble",
-        "Scatter Pays",
+        "Free Spins",
         "Multiplier",
         "Scatter",
-        "Free Spins",
+        "Tumble",
+        "Scatter Pays",
         "Retrigger"
       ],
       "image": "/slots/img/viking-runecraft-1000-playn-go.webp",
@@ -8952,11 +8816,11 @@
       "features": [
         "Free Spins",
         "Buy Bonus",
-        "Jackpot",
         "Multiplier",
         "Cash Collect",
-        "Sticky Symbols",
         "Symbol Collection",
+        "Jackpot",
+        "Sticky Symbols",
         "Random Wilds"
       ],
       "image": "/slots/img/tipping-point-drop-zone-relax-gaming.webp",
@@ -8989,8 +8853,8 @@
         "Free Spins",
         "Buy Bonus",
         "Multiplier",
-        "Gamble",
         "Scatter",
+        "Gamble",
         "Bonus Game"
       ],
       "image": "/slots/img/spicy-sixsixsix-hacksaw-gaming.webp",
@@ -9017,14 +8881,14 @@
         "Gothic"
       ],
       "features": [
-        "Ways",
-        "Expanding Grid",
-        "Cash Collect",
-        "Instant Prize",
         "Free Spins",
         "Multiplier",
+        "Wild",
         "Scatter",
-        "Wild"
+        "Cash Collect",
+        "Expanding Grid",
+        "Instant Prize",
+        "Ways"
       ],
       "image": "/slots/img/cursed-moon-power-collection-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cursed-moon-power-collection-play-n-go/gameplay-1.webp",
@@ -9051,14 +8915,14 @@
         "Treasure"
       ],
       "features": [
-        "Expanding Grid",
-        "Hold And Win",
-        "Wild",
-        "Multiplier",
-        "Instant Prize",
-        "Jackpot",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Ante Bet",
+        "Jackpot",
+        "Hold And Win",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/depths-of-fortune-2-avatarux.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/depths-of-fortune-2-avatarux/gameplay-1.webp",
@@ -9085,14 +8949,14 @@
         "Classic"
       ],
       "features": [
-        "Hold And Win",
-        "Expanding Grid",
-        "Wheel Bonus",
-        "Jackpot",
-        "Instant Prize",
-        "Multiplier",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Ante Bet",
+        "Jackpot",
+        "Hold And Win",
+        "Wheel Bonus",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/4-supercharged-clovers-super-wheel-playson.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/4-supercharged-clovers-super-wheel-playson/gameplay-1.webp",
@@ -9120,14 +8984,14 @@
         "Dark"
       ],
       "features": [
-        "Lines",
         "Free Spins",
         "Buy Bonus",
         "Scatter",
         "Respins",
-        "Symbol Transformation",
         "Symbol Collection",
-        "Retrigger"
+        "Symbol Transformation",
+        "Retrigger",
+        "Lines"
       ],
       "image": "/slots/img/decay-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/decay-hacksaw-gaming/gameplay-1-20261029.webp",
@@ -9155,12 +9019,12 @@
         "Treasure"
       ],
       "features": [
-        "Hold And Win",
-        "Respins",
         "Free Spins",
-        "Expanding Wilds",
-        "Jackpot",
         "Scatter",
+        "Expanding Wilds",
+        "Respins",
+        "Jackpot",
+        "Hold And Win",
         "Mega Fire Blaze"
       ],
       "image": "/slots/img/mega-fire-blaze-coyol-diosa-de-la-luna-playtech.webp",
@@ -9188,14 +9052,14 @@
         "Sci Fi"
       ],
       "features": [
-        "Expanding Wilds",
-        "Multiplier",
         "Free Spins",
-        "Hold And Win",
         "Buy Bonus",
-        "Symbol Transformation",
+        "Multiplier",
+        "Scatter",
+        "Expanding Wilds",
         "Cash Collect",
-        "Scatter"
+        "Symbol Transformation",
+        "Hold And Win"
       ],
       "image": "/slots/img/agroculture-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/agroculture-relax-gaming/gameplay-1.webp",
@@ -9221,14 +9085,14 @@
         "Crime"
       ],
       "features": [
-        "Wheel Bonus",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Gamble",
+        "Multiplier",
+        "Scatter",
         "Ante Bet",
-        "Retrigger",
-        "Scatter"
+        "Gamble",
+        "Wheel Bonus",
+        "Retrigger"
       ],
       "image": "/slots/img/cash-crooks-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cash-crooks-hacksaw-gaming/gameplay-1.webp",
@@ -9255,14 +9119,14 @@
         "Food"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Wild",
-        "Multiplier",
         "Free Spins",
-        "Mystery Symbol",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Mystery Symbol",
+        "Scatter Pays"
       ],
       "image": "/slots/img/diner-dogs-wicked-games.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/diner-dogs-wicked-games/gameplay-1.webp",
@@ -9289,14 +9153,14 @@
         "Disco"
       ],
       "features": [
-        "Symbol Collection",
-        "Sticky Symbols",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Ante Bet",
+        "Symbol Collection",
+        "Sticky Symbols"
       ],
       "image": "/slots/img/miss-cherry-wild-frames-bgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/miss-cherry-wild-frames-bgaming/gameplay-1.webp",
@@ -9323,14 +9187,14 @@
       ],
       "features": [
         "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Ante Bet",
         "Respins",
         "Sticky Symbols",
-        "Multiplier",
         "Random Wilds",
-        "Buy Bonus",
-        "Ante Bet",
-        "Ways",
-        "Scatter"
+        "Ways"
       ],
       "image": "/slots/img/judgemental-netent.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/judgemental-netent/gameplay-6.webp",
@@ -9357,14 +9221,14 @@
         "Animals"
       ],
       "features": [
-        "Cash Collect",
-        "Scatter Pays",
         "Free Spins",
+        "Multiplier",
         "Wild",
         "Scatter",
+        "Cash Collect",
         "Jackpot",
-        "Multiplier",
-        "Sticky Symbols"
+        "Sticky Symbols",
+        "Scatter Pays"
       ],
       "image": "/slots/img/holy-moo-extreme-power-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/holy-moo-extreme-power-playn-go/gameplay-1.webp",
@@ -9391,14 +9255,14 @@
         "Money"
       ],
       "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
         "Cash Collect",
         "Jackpot",
-        "Free Spins",
-        "Multiplier",
-        "Expanding Grid",
-        "Buy Bonus",
-        "Wild",
-        "Scatter"
+        "Expanding Grid"
       ],
       "image": "/slots/img/super-serge-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/super-serge-pragmatic-play/gameplay-1.webp",
@@ -9425,12 +9289,12 @@
         "Underwater"
       ],
       "features": [
-        "Tumble",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
+        "Multiplier",
         "Wild",
         "Scatter",
+        "Tumble",
         "Gamble"
       ],
       "image": "/slots/img/poseidon-the-deep-king-mascot-gaming.webp",
@@ -9458,14 +9322,14 @@
         "Horror"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
-        "Multiplier",
         "Free Spins",
-        "Retrigger",
-        "Scatter",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Scatter Pays",
+        "Retrigger"
       ],
       "image": "/slots/img/zombie-dawgs-backseat-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/zombie-dawgs-backseat-gaming/gameplay-1.webp",
@@ -9493,13 +9357,13 @@
         "Gems"
       ],
       "features": [
-        "Tumble",
-        "Cluster Pays",
         "Free Spins",
-        "Cash Collect",
-        "Multiplier",
         "Buy Bonus",
+        "Multiplier",
+        "Tumble",
         "Ante Bet",
+        "Cluster Pays",
+        "Cash Collect",
         "Gamble",
         "Retrigger"
       ],
@@ -9527,52 +9391,18 @@
         "Money"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Cash Collect",
         "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays",
+        "Cash Collect"
       ],
       "image": "/slots/img/the-governor-betsoft.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-governor-betsoft/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/the-governor-betsoft",
-      "demoUrl": null
-    },
-    {
-      "slug": "mithai-madness-10000x-microgaming",
-      "name": "Mithai Madness 10000x",
-      "provider": "Microgaming",
-      "providerSlug": "microgaming",
-      "rtp": 96.2,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2026-07-29",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Indian",
-        "Candy",
-        "Food"
-      ],
-      "features": [
-        "Hold And Win",
-        "Respins",
-        "Jackpot",
-        "Buy Bonus",
-        "Multiplier",
-        "Cash Collect",
-        "Symbol Collection",
-        "Expanding Grid"
-      ],
-      "image": "/slots/img/mithai-madness-10000x-microgaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/mithai-madness-10000x-microgaming/gameplay-5.webp",
-      "sourceUrl": "https://slotsreach.com/games/mithai-madness-10000x-microgaming",
       "demoUrl": null
     },
     {
@@ -9595,14 +9425,14 @@
         "Animals"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Instant Prize",
-        "Cash Collect",
+        "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Free Spins",
-        "Buy Bonus"
+        "Tumble",
+        "Cluster Pays",
+        "Cash Collect",
+        "Instant Prize"
       ],
       "image": "/slots/img/le-bruno-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-bruno-hacksaw-gaming/gameplay-1.webp",
@@ -9629,13 +9459,13 @@
         "Lucky"
       ],
       "features": [
-        "Scatter Pays",
-        "Tumble",
+        "Free Spins",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
         "Scatter",
-        "Free Spins",
-        "Buy Bonus",
+        "Tumble",
+        "Scatter Pays",
         "Instant Prize"
       ],
       "image": "/slots/img/le-prechaun-hacksaw-gaming.webp",
@@ -9662,14 +9492,14 @@
         "Cartoon"
       ],
       "features": [
-        "Hold And Win",
         "Free Spins",
-        "Wheel Bonus",
-        "Multiplier",
         "Buy Bonus",
-        "Ante Bet",
+        "Multiplier",
         "Wild",
-        "Scatter"
+        "Scatter",
+        "Ante Bet",
+        "Hold And Win",
+        "Wheel Bonus"
       ],
       "image": "/slots/img/enriched-wicked-games.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/enriched-wicked-games/gameplay-1.webp",
@@ -9695,14 +9525,14 @@
         "Steampunk"
       ],
       "features": [
-        "Cash Collect",
-        "Instant Prize",
         "Free Spins",
-        "Expanding Grid",
         "Buy Bonus",
         "Wild",
         "Scatter",
-        "Jackpot"
+        "Cash Collect",
+        "Jackpot",
+        "Expanding Grid",
+        "Instant Prize"
       ],
       "image": "/slots/img/the-robbery-betsoft.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-robbery-betsoft/gameplay-1.webp",
@@ -9728,14 +9558,14 @@
         "Trains"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
-        "Cash Collect",
-        "Multiplier",
-        "Wild",
         "Free Spins",
         "Buy Bonus",
-        "Ante Bet"
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Cash Collect"
       ],
       "image": "/slots/img/train-heist-johnny-cash-bgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/train-heist-johnny-cash-bgaming/gameplay-1.webp",
@@ -9762,12 +9592,12 @@
         "Luxury"
       ],
       "features": [
-        "Bonus Game",
-        "Multiplier",
         "Free Spins",
         "Buy Bonus",
-        "Random Features",
-        "Wild"
+        "Multiplier",
+        "Wild",
+        "Bonus Game",
+        "Random Features"
       ],
       "image": "/slots/img/monopoly-rush-hour-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monopoly-rush-hour-big-time-gaming/gameplay-1.webp",
@@ -9795,12 +9625,12 @@
       ],
       "features": [
         "Free Spins",
-        "Cash Collect",
-        "Multiplier",
         "Buy Bonus",
-        "Ante Bet",
-        "Scatter",
+        "Multiplier",
         "Wild",
+        "Scatter",
+        "Ante Bet",
+        "Cash Collect",
         "Instant Prize"
       ],
       "image": "/slots/img/big-bass-blast-pragmatic-play.webp",
@@ -9828,14 +9658,14 @@
         "Luxury"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Hold And Win",
-        "Jackpot",
-        "Multiplier",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
-        "Cash Collect"
+        "Multiplier",
+        "Tumble",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win"
       ],
       "image": "/slots/img/monopoly-megapots-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monopoly-megapots-big-time-gaming/gameplay-1.webp",
@@ -9861,14 +9691,14 @@
         "Luxury"
       ],
       "features": [
-        "Hold And Win",
-        "Cash Collect",
-        "Multiplier",
         "Free Spins",
-        "Wild",
         "Buy Bonus",
+        "Multiplier",
+        "Wild",
         "Ante Bet",
-        "Respins"
+        "Respins",
+        "Cash Collect",
+        "Hold And Win"
       ],
       "image": "/slots/img/the-gem-master-betsoft.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-gem-master-betsoft/gameplay-1.webp",
@@ -9893,15 +9723,15 @@
         "Fruit"
       ],
       "features": [
-        "Respins",
         "Free Spins",
-        "Multiplier",
-        "Expanding Grid",
-        "Sticky Wilds",
-        "Retrigger",
         "Buy Bonus",
+        "Multiplier",
+        "Sticky Wilds",
         "Ante Bet",
-        "Symbol Transformation"
+        "Respins",
+        "Symbol Transformation",
+        "Expanding Grid",
+        "Retrigger"
       ],
       "image": "/slots/img/fruit-shop-grand-re-opening-netent.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fruit-shop-grand-re-opening-netent/gameplay-1.webp",
@@ -9928,14 +9758,14 @@
         "Treasure"
       ],
       "features": [
-        "Cash Collect",
-        "Instant Prize",
         "Free Spins",
-        "Random Features",
-        "Symbol Collection",
+        "Multiplier",
         "Wild",
         "Scatter",
-        "Multiplier"
+        "Cash Collect",
+        "Symbol Collection",
+        "Random Features",
+        "Instant Prize"
       ],
       "image": "/slots/img/the-goonies-cash-inferno-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-goonies-cash-inferno-blueprint-gaming/gameplay-1.webp",
@@ -9962,14 +9792,14 @@
         "Luxury"
       ],
       "features": [
-        "Megaways",
-        "Tumble",
-        "Hold And Win",
-        "Jackpot",
-        "Multiplier",
         "Free Spins",
+        "Megaways",
         "Buy Bonus",
-        "Gamble"
+        "Multiplier",
+        "Tumble",
+        "Gamble",
+        "Jackpot",
+        "Hold And Win"
       ],
       "image": "/slots/img/millionaire-megapots-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/millionaire-megapots-big-time-gaming/gameplay-1.webp",
@@ -9996,18 +9826,185 @@
         "Space"
       ],
       "features": [
-        "Cluster Pays",
-        "Tumble",
+        "Buy Bonus",
         "Multiplier",
         "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
         "Random Wilds",
-        "Big Symbols",
-        "Buy Bonus",
-        "Ante Bet"
+        "Big Symbols"
       ],
       "image": "/slots/img/alien-fruits-3-bgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/alien-fruits-3-bgaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/alien-fruits-3-bgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "triple-launch-fortune-wild-playn-go",
+      "name": "Triple Launch Fortune Wild",
+      "provider": "Play'n GO",
+      "providerSlug": "playn-go",
+      "rtp": 96.24,
+      "volatility": "high",
+      "maxWin": "8,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-30",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Space",
+        "Sci Fi"
+      ],
+      "features": [
+        "Free Spins",
+        "Multiplier",
+        "Wild",
+        "Expanding Wilds",
+        "Roaming Wilds",
+        "Random Features",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/triple-launch-fortune-wild-playn-go.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/triple-launch-fortune-wild-play-n-go/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/triple-launch-fortune-wild-playn-go",
+      "demoUrl": null
+    },
+    {
+      "slug": "3-blazing-buffalos-hold-win-octoplay",
+      "name": "3 Blazing Buffalos: Hold & Win",
+      "provider": "Octoplay",
+      "providerSlug": "octoplay",
+      "rtp": 95.74,
+      "volatility": "high",
+      "maxWin": "5,530x",
+      "grid": "5x3-6x6",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-29",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Buffalo",
+        "Animals"
+      ],
+      "features": [
+        "Wild",
+        "Ante Bet",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win",
+        "Expanding Grid",
+        "Big Symbols",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/3-blazing-buffalos-hold-win-octoplay.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/3-blazing-buffalos-hold-win-octoplay/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/3-blazing-buffalos-hold-win-octoplay",
+      "demoUrl": null
+    },
+    {
+      "slug": "mini-mafia-megaways-pragmatic-play",
+      "name": "Mini Mafia Megaways",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.55,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "6x2-7",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-29",
+      "rating": 7,
+      "payType": "megaways",
+      "isNew": false,
+      "themes": [
+        "Crime",
+        "Comedy"
+      ],
+      "features": [
+        "Free Spins",
+        "Megaways",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Gamble"
+      ],
+      "image": "/slots/img/mini-mafia-megaways-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/mini-mafia-megaways-pragmatic-play/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/mini-mafia-megaways-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "wolfs-moon-3-zillion-games",
+      "name": "Wolf's Moon 3",
+      "provider": "Zillion Games",
+      "providerSlug": "zillion-games",
+      "rtp": 95.2,
+      "volatility": "high",
+      "maxWin": "1,000x",
+      "grid": "5x3",
+      "hitFrequency": 50.76,
+      "releaseDate": "2026-06-26",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Nature"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Scatter",
+        "Jackpot",
+        "Roaming Wilds",
+        "Random Wilds",
+        "Hold And Win",
+        "Wheel Bonus"
+      ],
+      "image": "/slots/img/wolfs-moon-3-zillion-games.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/wolfs-moon-3-zillion-games/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/wolfs-moon-3-zillion-games",
+      "demoUrl": null
+    },
+    {
+      "slug": "gnawn-gold-playn-go",
+      "name": "Gnaw'n Gold",
+      "provider": "Play'n GO",
+      "providerSlug": "playn-go",
+      "rtp": 96.24,
+      "volatility": "high",
+      "maxWin": "40,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-25",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Nature",
+        "Gold"
+      ],
+      "features": [
+        "Free Spins",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Sticky Wilds",
+        "Symbol Collection",
+        "Jackpot",
+        "Random Wilds",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/gnawn-gold-playn-go.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/gnawn-gold-play-n-go/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/gnawn-gold-playn-go",
       "demoUrl": null
     }
   ]
