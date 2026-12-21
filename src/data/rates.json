@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cbrDate": "2026-12-19",
   "usd": 83.4458,
   "eur": 89.3788,
-  "usdt": 83.47,
-  "btc": 3868844,
+  "usdt": 83.11,
+  "btc": 3740560,
   "sources": [
     "ЦБ РФ (cbr-xml-daily.ru)",
     "CoinGecko",
     "BestChange"
   ],
   "bestchange": {
-    "rubPerUsdt": 89.39,
-    "exchanger": "Atom-Exchange",
-    "from": "Карта банка и СБП RUB",
-    "minSum": 3000,
-    "medianSmall": 93.33,
-    "bestAny": 87.12,
-    "offersSmall": 179,
-    "offersAll": 1043,
+    "rubPerUsdt": 87.87,
+    "exchanger": "X-Pay",
+    "from": "Т-Банк RUB",
+    "minSum": 1200,
+    "medianSmall": 90.39,
+    "bestAny": 87.02,
+    "offersSmall": 182,
+    "offersAll": 1094,
     "maxMinSum": 3000,
-    "checkedAt": "2026-12-20T10:59Z",
+    "checkedAt": "2026-12-21T13:23Z",
     "url": "https://www.bestchange.ru/"
   }
 }
