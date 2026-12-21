@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-20",
+  "fetchedAt": "2026-12-21",
   "source": "slotsreach",
-  "total": 6708,
+  "total": 6712,
   "thumbs": {
-    "downloaded": 5,
+    "downloaded": 3,
     "failed": 0,
     "errors": {}
   },
@@ -1374,40 +1374,6 @@
       "demoUrl": null
     },
     {
-      "slug": "reactoonz-blitzways-playn-go",
-      "name": "Reactoonz Blitzways",
-      "provider": "Play'n GO",
-      "providerSlug": "playn-go",
-      "rtp": 96.2,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "6x5",
-      "hitFrequency": 28.25,
-      "releaseDate": "2026-07-23",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Aliens",
-        "Space",
-        "Sci Fi"
-      ],
-      "features": [
-        "Free Spins",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Tumble",
-        "Sticky Wilds",
-        "Symbol Collection",
-        "Jackpot"
-      ],
-      "image": "/slots/img/reactoonz-blitzways-playn-go.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/reactoonz-blitzways-play-n-go/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/reactoonz-blitzways-playn-go",
-      "demoUrl": null
-    },
-    {
       "slug": "shark-feast-playn-go",
       "name": "Shark Feast",
       "provider": "Play'n GO",
@@ -1965,42 +1931,6 @@
       "image": "/slots/img/epic-bullets-and-bounty-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/epic-bullets-and-bounty-gameplay.webp",
       "sourceUrl": "https://slotsreach.com/games/epic-bullets-and-bounty-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "bushido-gold-elk-studios",
-      "name": "Bushido Gold",
-      "provider": "ELK Studios",
-      "providerSlug": "elk-studios",
-      "rtp": 94,
-      "volatility": "high",
-      "maxWin": "25,000x",
-      "grid": "6x4",
-      "hitFrequency": 20.9,
-      "releaseDate": "2026-03-24",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Japanese",
-        "Adventure",
-        "Samurai",
-        "Gold",
-        "Warriors"
-      ],
-      "features": [
-        "Buy Bonus",
-        "Wild",
-        "Scatter",
-        "Tumble",
-        "Symbol Transformation",
-        "Bonus Game",
-        "Expanding Grid",
-        "Split Symbols"
-      ],
-      "image": "/slots/img/bushido-gold-elk-studios.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/bushido-gold-elk-studios/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/bushido-gold-elk-studios",
       "demoUrl": null
     },
     {
@@ -5442,38 +5372,6 @@
       "demoUrl": null
     },
     {
-      "slug": "gates-of-olympus-1000-pragmatic-play",
-      "name": "Gates of Olympus 1000",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.5,
-      "volatility": "very-high",
-      "maxWin": "15,000x",
-      "grid": "6x5",
-      "hitFrequency": 28.41,
-      "releaseDate": "2023-12-14",
-      "rating": 8,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Greek",
-        "Mythology",
-        "Gods"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Tumble",
-        "Ante Bet",
-        "Scatter Pays"
-      ],
-      "image": "/slots/img/gates-of-olympus-1000-pragmatic-play.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/gates-of-olympus-1000-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "jingle-balls-nolimit-city",
       "name": "Jingle Balls",
       "provider": "Nolimit City",
@@ -7821,7 +7719,7 @@
       "releaseDate": "2026-10-21",
       "rating": 7,
       "payType": "cluster",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Halloween",
         "Candy"
@@ -10005,6 +9903,104 @@
       "image": "/slots/img/gnawn-gold-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/gnawn-gold-play-n-go/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/gnawn-gold-playn-go",
+      "demoUrl": null
+    },
+    {
+      "slug": "hell-butcher-pragmatic-play",
+      "name": "Hell Butcher",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.55,
+      "volatility": "medium",
+      "maxWin": "20,000x",
+      "grid": "6x6",
+      "hitFrequency": 28.33,
+      "releaseDate": "2026-06-25",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Horror",
+        "Dark",
+        "Monsters"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Retrigger"
+      ],
+      "image": "/slots/img/hell-butcher-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/hell-butcher-pragmatic-play/gameplay-1-20261023.webp",
+      "sourceUrl": "https://slotsreach.com/games/hell-butcher-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "greedy-alice-2-bigger-bites-peter-sons",
+      "name": "Greedy Alice 2: Bigger Bites",
+      "provider": "Peter & Sons",
+      "providerSlug": "peter-sons",
+      "rtp": 96.1,
+      "volatility": "high",
+      "maxWin": "20,000x",
+      "grid": "5x6",
+      "hitFrequency": 30.42,
+      "releaseDate": "2026-06-25",
+      "rating": 7,
+      "payType": "scatter-pays",
+      "isNew": false,
+      "themes": [
+        "Fantasy",
+        "Dark"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Ante Bet",
+        "Mystery Symbol",
+        "Scatter Pays"
+      ],
+      "image": "/slots/img/greedy-alice-2-bigger-bites-peter-sons.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/greedy-alice-2-bigger-bites-peter-sons/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/greedy-alice-2-bigger-bites-peter-sons",
+      "demoUrl": null
+    },
+    {
+      "slug": "le-sortudo-hacksaw-gaming",
+      "name": "Le Sortudo",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 95.29,
+      "volatility": "very-high",
+      "maxWin": "10,000x",
+      "grid": "3x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-25",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Brazilian",
+        "Irish",
+        "Cartoon"
+      ],
+      "features": [
+        "Buy Bonus",
+        "Multiplier",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/le-sortudo-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/le-sortudo-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/le-sortudo-hacksaw-gaming",
       "demoUrl": null
     }
   ]
