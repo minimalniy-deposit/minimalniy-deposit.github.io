@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "source": "slotsreach",
-  "total": 6712,
+  "total": 6718,
   "thumbs": {
-    "downloaded": 3,
+    "downloaded": 9,
     "failed": 0,
     "errors": {}
   },
@@ -433,42 +433,6 @@
       "demoUrl": null
     },
     {
-      "slug": "game-of-thrones-blueprint-gaming",
-      "name": "Game of Thrones",
-      "provider": "Blueprint Gaming",
-      "providerSlug": "blueprint-gaming",
-      "rtp": 94,
-      "volatility": "high",
-      "maxWin": "17,000x",
-      "grid": "6x4",
-      "hitFrequency": null,
-      "releaseDate": "2026-03-26",
-      "rating": 9,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Tv Movie",
-        "Fantasy",
-        "Medieval",
-        "Royal"
-      ],
-      "features": [
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Cash Collect",
-        "Symbol Collection",
-        "Jackpot",
-        "Level Up",
-        "Bonus Game",
-        "Random Features"
-      ],
-      "image": "/slots/img/game-of-thrones-blueprint-gaming.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/game-of-thrones-blueprint-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "gonzos-quest-2-return-to-el-dorado-netent",
       "name": "Gonzo's Quest 2: Return to El Dorado",
       "provider": "NetEnt",
@@ -869,37 +833,6 @@
       "demoUrl": null
     },
     {
-      "slug": "sweet-bonanza-1000-pragmatic-play",
-      "name": "Sweet Bonanza 1000",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.53,
-      "volatility": "very-high",
-      "maxWin": "25,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2024-06-03",
-      "rating": 9,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Candy",
-        "Fantasy"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Ante Bet"
-      ],
-      "image": "/slots/img/sweet-bonanza-1000-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/sweet-bonanza-1000-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/sweet-bonanza-1000-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "slayers-inc-hacksaw-gaming",
       "name": "Slayers Inc",
       "provider": "Hacksaw Gaming",
@@ -996,38 +929,6 @@
       "image": "/slots/img/money-train-4-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/money-train-4-gameplay.webp",
       "sourceUrl": "https://slotsreach.com/games/money-train-4-relax-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "le-bandit-hacksaw-gaming",
-      "name": "Le Bandit",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.34,
-      "volatility": "medium",
-      "maxWin": "10,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2023-08-24",
-      "rating": 9,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Heist",
-        "Animals"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Tumble",
-        "Cluster Pays",
-        "Cash Collect",
-        "Symbol Transformation"
-      ],
-      "image": "/slots/img/le-bandit-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/le-bandit-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-bandit-hacksaw-gaming",
       "demoUrl": null
     },
     {
@@ -2411,37 +2312,6 @@
       "demoUrl": null
     },
     {
-      "slug": "big-bass-splash-1000-pragmatic-play",
-      "name": "Big Bass Splash 1000",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.52,
-      "volatility": "very-high",
-      "maxWin": "25,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2025-12-08",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fishing"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Ante Bet",
-        "Cash Collect"
-      ],
-      "image": "/slots/img/big-bass-splash-1000-pragmatic-play.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/big-bass-splash-1000-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "gates-of-gatot-kaca-super-scatter-pragmatic-play",
       "name": "Gates of Gatot Kaca Super Scatter",
       "provider": "Pragmatic Play",
@@ -2876,39 +2746,6 @@
       "image": "/slots/img/bullets-and-bounty-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/bullets-and-bounty-gameplay.webp",
       "sourceUrl": "https://slotsreach.com/games/bullets-and-bounty-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "fishin-frenzy-the-big-catch-3-blueprint-gaming",
-      "name": "Fishin' Frenzy The Big Catch 3",
-      "provider": "Blueprint Gaming",
-      "providerSlug": "blueprint-gaming",
-      "rtp": 95,
-      "volatility": "high",
-      "maxWin": "10,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2025-07-31",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fishing",
-        "Sea"
-      ],
-      "features": [
-        "Free Spins",
-        "Wild",
-        "Scatter",
-        "Ante Bet",
-        "Respins",
-        "Symbol Collection",
-        "Jackpot",
-        "Pick Bonus"
-      ],
-      "image": "/slots/img/fishin-frenzy-the-big-catch-3-blueprint-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/fishin-frenzy-the-big-catch-3-blueprint-gaming-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/fishin-frenzy-the-big-catch-3-blueprint-gaming",
       "demoUrl": null
     },
     {
@@ -6754,38 +6591,6 @@
       "demoUrl": null
     },
     {
-      "slug": "wanted-dead-or-a-wild-hacksaw-gaming",
-      "name": "Wanted Dead or a Wild",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.38,
-      "volatility": "very-high",
-      "maxWin": "12,500x",
-      "grid": "5x5",
-      "hitFrequency": 19.36,
-      "releaseDate": "2021-09-29",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Western",
-        "Dark"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Sticky Wilds",
-        "Symbol Collection"
-      ],
-      "image": "/slots/img/wanted-dead-or-a-wild-hacksaw-gaming.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/wanted-dead-or-a-wild-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "rocket-reels-hacksaw-gaming",
       "name": "Rocket Reels",
       "provider": "Hacksaw Gaming",
@@ -7179,38 +6984,6 @@
       "demoUrl": null
     },
     {
-      "slug": "the-dog-house-megaways-pragmatic-play",
-      "name": "The Dog House Megaways",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.55,
-      "volatility": "high",
-      "maxWin": "12,305x",
-      "grid": "6x2-7",
-      "hitFrequency": null,
-      "releaseDate": "2020-08-13",
-      "rating": 8,
-      "payType": "megaways",
-      "isNew": false,
-      "themes": [
-        "Animals",
-        "Cartoon"
-      ],
-      "features": [
-        "Free Spins",
-        "Megaways",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Sticky Wilds",
-        "Random Wilds"
-      ],
-      "image": "/slots/img/the-dog-house-megaways-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/the-dog-house-megaways-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/the-dog-house-megaways-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "great-rhino-megaways-pragmatic-play",
       "name": "Great Rhino Megaways",
       "provider": "Pragmatic Play",
@@ -7337,40 +7110,6 @@
       "demoUrl": null
     },
     {
-      "slug": "rainbow-riches-megaways-buy-pass-light-wonder",
-      "name": "Rainbow Riches Megaways Buy Pass",
-      "provider": "Light & Wonder",
-      "providerSlug": "light-wonder",
-      "rtp": 96,
-      "volatility": "very-high",
-      "maxWin": "12,500x",
-      "grid": "6x2-7",
-      "hitFrequency": null,
-      "releaseDate": "2019-07-23",
-      "rating": 8,
-      "payType": "megaways",
-      "isNew": false,
-      "themes": [
-        "Irish",
-        "Lucky",
-        "Fortune"
-      ],
-      "features": [
-        "Free Spins",
-        "Megaways",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Tumble",
-        "Symbol Transformation"
-      ],
-      "image": "/slots/img/rainbow-riches-megaways-buy-pass-light-wonder.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/rainbow-riches-megaways-buy-pass-light-and-wonder/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/rainbow-riches-megaways-buy-pass-light-wonder",
-      "demoUrl": null
-    },
-    {
       "slug": "white-rabbit-megaways-big-time-gaming",
       "name": "White Rabbit Megaways",
       "provider": "Big Time Gaming",
@@ -7401,40 +7140,6 @@
       "image": "/slots/img/white-rabbit-megaways-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/white-rabbit-megaways-big-time-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/white-rabbit-megaways-big-time-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "moon-princess-playn-go",
-      "name": "Moon Princess",
-      "provider": "Play'n GO",
-      "providerSlug": "playn-go",
-      "rtp": 96.5,
-      "volatility": "high",
-      "maxWin": "5,000x",
-      "grid": "5x5",
-      "hitFrequency": null,
-      "releaseDate": "2017-07-27",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Anime",
-        "Fantasy",
-        "Japanese",
-        "Asian",
-        "Gods"
-      ],
-      "features": [
-        "Free Spins",
-        "Multiplier",
-        "Wild",
-        "Tumble",
-        "Symbol Collection",
-        "Symbol Transformation"
-      ],
-      "image": "/slots/img/moon-princess-playn-go.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/moon-princess-playn-go",
       "demoUrl": null
     },
     {
@@ -7650,7 +7355,7 @@
       "releaseDate": "2026-10-22",
       "rating": 7,
       "payType": "cluster",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Dystopian",
         "Urban"
@@ -7684,7 +7389,7 @@
       "releaseDate": "2026-10-22",
       "rating": 7,
       "payType": "ways",
-      "isNew": true,
+      "isNew": false,
       "themes": [
         "Animals",
         "Royal",
@@ -10001,6 +9706,308 @@
       "image": "/slots/img/le-sortudo-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-sortudo-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/le-sortudo-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "monster-quest-big-time-gaming",
+      "name": "Monster Quest",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.49,
+      "volatility": "high",
+      "maxWin": "99,900x",
+      "grid": "6x2-7",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-24",
+      "rating": 7,
+      "payType": "megaways",
+      "isNew": false,
+      "themes": [
+        "Fantasy",
+        "Dragons",
+        "Medieval"
+      ],
+      "features": [
+        "Free Spins",
+        "Megaways",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win"
+      ],
+      "image": "/slots/img/monster-quest-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/monster-quest-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/monster-quest-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "frenzy-clusters-bgaming",
+      "name": "Frenzy Clusters",
+      "provider": "BGaming",
+      "providerSlug": "bgaming",
+      "rtp": 97.11,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "7x7",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-23",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Fantasy",
+        "Cartoon",
+        "Magic"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays"
+      ],
+      "image": "/slots/img/frenzy-clusters-bgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/frenzy-clusters-bgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/frenzy-clusters-bgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "dandy-diamonds-hacksaw-gaming",
+      "name": "Dandy Diamonds",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 96.33,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "5x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-18",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Diamonds",
+        "Luxury",
+        "Neon"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Sticky Wilds",
+        "Respins",
+        "Expanding Symbols"
+      ],
+      "image": "/slots/img/dandy-diamonds-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/dandy-diamonds-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/dandy-diamonds-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "in-and-out-netent",
+      "name": "In and Out",
+      "provider": "NetEnt",
+      "providerSlug": "netent",
+      "rtp": 96.08,
+      "volatility": "high",
+      "maxWin": "12,086x",
+      "grid": "6x5",
+      "hitFrequency": 24.97,
+      "releaseDate": "2026-06-18",
+      "rating": 7,
+      "payType": "scatter-pays",
+      "isNew": false,
+      "themes": [
+        "Heist",
+        "Crime",
+        "Diamonds"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Ante Bet",
+        "Hold And Win",
+        "Scatter Pays",
+        "Expanding Grid",
+        "Retrigger",
+        "Exploding Symbols"
+      ],
+      "image": "/slots/img/in-and-out-netent.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/in-and-out-netent/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/in-and-out-netent",
+      "demoUrl": null
+    },
+    {
+      "slug": "kong-even-bigger-balls-blueprint-gaming",
+      "name": "Kong Even Bigger Balls",
+      "provider": "Blueprint Gaming",
+      "providerSlug": "blueprint-gaming",
+      "rtp": 95,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "6x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-18",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Sports",
+        "Jungle"
+      ],
+      "features": [
+        "Free Spins",
+        "Multiplier",
+        "Cash Collect",
+        "Symbol Collection",
+        "Jackpot",
+        "Wheel Bonus",
+        "Pick Bonus",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/kong-even-bigger-balls-blueprint-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/kong-even-bigger-balls-blueprint-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/kong-even-bigger-balls-blueprint-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "meerkat-mayhem-blueprint-gaming",
+      "name": "Meerkat Mayhem",
+      "provider": "Blueprint Gaming",
+      "providerSlug": "blueprint-gaming",
+      "rtp": 93,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "6x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-17",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "African",
+        "Treasure"
+      ],
+      "features": [
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Cash Collect",
+        "Jackpot",
+        "Hold And Win",
+        "Mystery Symbol",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/meerkat-mayhem-blueprint-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/meerkat-mayhem-blueprint-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/meerkat-mayhem-blueprint-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "burgers-big-time-gaming",
+      "name": "Burgers",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.41,
+      "volatility": "high",
+      "maxWin": "102,840x",
+      "grid": "4x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-17",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Food",
+        "Cartoon"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Gamble"
+      ],
+      "image": "/slots/img/burgers-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/burgers-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/burgers-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "dusty-duel-bgaming",
+      "name": "Dusty Duel",
+      "provider": "BGaming",
+      "providerSlug": "bgaming",
+      "rtp": 97,
+      "volatility": "medium-high",
+      "maxWin": "5,000x",
+      "grid": "6x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-15",
+      "rating": 7,
+      "payType": "scatter-pays",
+      "isNew": false,
+      "themes": [
+        "Western"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Expanding Wilds",
+        "Ante Bet",
+        "Scatter Pays"
+      ],
+      "image": "/slots/img/dusty-duel-bgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/dusty-duel-bgaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/dusty-duel-bgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "cash-strike-power-force-5-megaways-blueprint-gaming",
+      "name": "Cash Strike Power Force 5 Megaways",
+      "provider": "Blueprint Gaming",
+      "providerSlug": "blueprint-gaming",
+      "rtp": 94,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "5x1-5",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-11",
+      "rating": 7,
+      "payType": "megaways",
+      "isNew": false,
+      "themes": [
+        "Fruit",
+        "Money",
+        "Vegas"
+      ],
+      "features": [
+        "Free Spins",
+        "Megaways",
+        "Multiplier",
+        "Ante Bet",
+        "Respins",
+        "Cash Collect",
+        "Jackpot",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/cash-strike-power-force-5-megaways-blueprint-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/cash-strike-power-force-5-megaways-blueprint-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/cash-strike-power-force-5-megaways-blueprint-gaming",
       "demoUrl": null
     }
   ]
