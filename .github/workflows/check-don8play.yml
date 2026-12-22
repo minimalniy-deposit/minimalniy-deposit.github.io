@@ -1,0 +1,93 @@
+name: Check Don8Play site dependency
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-don8play.yml']
+
+# Check the public origin used for source links and redirects. No checkout,
+# secrets or repository writes. Never follow a redirect or visit a partner.
+permissions: {}
+jobs:
+  origin:
+    if: github.repository == 'minimalniy-deposit/minimalniy-deposit.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Test six public resources
+        id: probe
+        shell: bash
+        run: |
+          python3 -IB - <<'PY'
+          import concurrent.futures
+          import http.client
+          import os
+          import re
+          import socket
+          import ssl
+
+          ORIGIN = '138.16.162.102'
+          ROOT = 'don8play.ru'
+          ITEMS = [
+              (ROOT, '/', 'Don8Play'),
+              (ROOT, '/articles/', 'Статьи'),
+              (ROOT, '/forum/', 'Форум Don8Play'),
+              ('games.' + ROOT, '/blackhole/', 'Чёрная дыра'),
+              ('games.' + ROOT, '/storm-watch/', 'Штормовой дозор'),
+              ('static.' + ROOT, '/assets/img/apple-touch-icon.png', None),
+          ]
+          TLS = ssl.create_default_context()
+
+          class Origin(http.client.HTTPSConnection):
+              def connect(self):
+                  with socket.create_connection((ORIGIN, 443), timeout=5) as raw:
+                      self.sock = TLS.wrap_socket(raw, server_hostname=self.host)
+
+          def check(item):
+              host, path, title = item
+              conn = Origin(host, timeout=5, context=TLS)
+              try:
+                  conn.request('GET', path, headers={'User-Agent':'Pages-Dependency-Check/1', 'Accept-Encoding':'identity'})
+                  r = conn.getresponse()
+                  if r.status != 200:
+                      return 'http-' + str(r.status)
+                  body = r.read(2097153)
+                  if not body or len(body) > 2097152:
+                      return 'length'
+                  mime = r.headers.get_content_type()
+                  if title:
+                      match = re.search(rb'<title\b[^>]*>([^<]{1,2048})</title>', body, re.I)
+                      valid = (mime == 'text/html' and re.search(rb'<html\b', body, re.I)
+                               and match and title.casefold() in match[1].decode('utf-8').casefold())
+                  else:
+                      valid = (mime == 'image/png' and body.startswith(b'\x89PNG\r\n\x1a\n\0\0\0\rIHDR')
+                               and body.endswith(b'IEND\xaeB\x60\x82'))
+                  return 'ok' if valid else 'content'
+              except ssl.SSLError:
+                  return 'tls'
+              except TimeoutError:
+                  return 'timeout'
+              except (OSError, ValueError, http.client.HTTPException):
+                  return 'connection'
+              finally:
+                  conn.close()
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              results = list(pool.map(check, ITEMS))
+          for (_, path, _), result in zip(ITEMS, results):
+              print(path, result)
+          ok = results.count('ok')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              print('verdict=' + ('up' if ok == 6 else 'down' if ok == 0 else 'partial'), file=out)
+          PY
+      - name: Six passed
+        if: steps.probe.outputs.verdict == 'up'
+        run: echo "All checks passed"
+      - name: Some passed
+        if: steps.probe.outputs.verdict == 'partial'
+        run: echo "Partial result"
+      - name: None passed
+        if: steps.probe.outputs.verdict == 'down'
+        run: echo "No checks passed"
