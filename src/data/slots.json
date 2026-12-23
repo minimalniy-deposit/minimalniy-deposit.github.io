@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "source": "slotsreach",
-  "total": 6718,
+  "total": 6732,
   "thumbs": {
-    "downloaded": 9,
+    "downloaded": 5,
     "failed": 0,
     "errors": {}
   },
@@ -290,7 +290,8 @@
         "Scatter",
         "Sticky Wilds",
         "Respins",
-        "Random Features"
+        "Random Features",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/nitro-nights-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/nitro-nights-hacksaw-gaming/gameplay-1.webp",
@@ -766,40 +767,6 @@
       "demoUrl": null
     },
     {
-      "slug": "le-pharaoh-hacksaw-gaming",
-      "name": "Le Pharaoh",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.21,
-      "volatility": "medium",
-      "maxWin": "15,000x",
-      "grid": "6x5",
-      "hitFrequency": 29.21,
-      "releaseDate": "2024-09-26",
-      "rating": 9,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Egyptian",
-        "Adventure"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Respins",
-        "Symbol Collection",
-        "Hold And Win",
-        "Bonus Game"
-      ],
-      "image": "/slots/img/le-pharaoh-hacksaw-gaming.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/le-pharaoh-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "trolling-1000-pragmatic-play",
       "name": "Trolling 1000",
       "provider": "Pragmatic Play",
@@ -825,7 +792,8 @@
         "Scatter",
         "Tumble",
         "Cluster Pays",
-        "Jackpot"
+        "Jackpot",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/trolling-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/trolling-1000-pragmatic-play/gameplay-1.webp",
@@ -1034,39 +1002,6 @@
       "demoUrl": null
     },
     {
-      "slug": "money-train-3-relax-gaming",
-      "name": "Money Train 3",
-      "provider": "Relax Gaming",
-      "providerSlug": "relax-gaming",
-      "rtp": 96.1,
-      "volatility": "very-high",
-      "maxWin": "100,000x",
-      "grid": "5x4-5x6",
-      "hitFrequency": null,
-      "releaseDate": "2022-09-22",
-      "rating": 9,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Post Apocalyptic",
-        "Steampunk",
-        "Western"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Wild",
-        "Scatter",
-        "Respins",
-        "Symbol Collection",
-        "Expanding Grid"
-      ],
-      "image": "/slots/img/money-train-3-relax-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/money-train-3-relax-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/money-train-3-relax-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "mental-nolimit-city",
       "name": "Mental",
       "provider": "Nolimit City",
@@ -1238,8 +1173,7 @@
         "Symbol Transformation",
         "Level Up",
         "Instant Prize",
-        "Retrigger",
-        "Booster"
+        "Retrigger"
       ],
       "image": "/slots/img/le-outlaw-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-outlaw-hacksaw-gaming/gameplay-1-20261031.webp",
@@ -1630,7 +1564,8 @@
         "Multiplier",
         "Scatter",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/sugar-twist-1000-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sugar-twist-1000-pragmatic-play/gameplay-1.webp",
@@ -1693,8 +1628,7 @@
         "Scatter",
         "Tumble",
         "Ante Bet",
-        "Retrigger",
-        "Hyper Play"
+        "Retrigger"
       ],
       "image": "/slots/img/sweet-bonanza-2500-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sweet-bonanza-2500-pragmatic-play/gameplay-1.webp",
@@ -2044,39 +1978,6 @@
       "demoUrl": null
     },
     {
-      "slug": "le-fisherman-hacksaw-gaming",
-      "name": "Le Fisherman",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.33,
-      "volatility": "medium",
-      "maxWin": "15,000x",
-      "grid": "6x5",
-      "hitFrequency": 42,
-      "releaseDate": "2026-02-05",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Fishing",
-        "Nature",
-        "Animals"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Tumble",
-        "Cluster Pays",
-        "Symbol Collection"
-      ],
-      "image": "/slots/img/le-fisherman-hacksaw-gaming.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/le-fisherman-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "zeus-vs-hades-gods-of-war-250-pragmatic-play",
       "name": "Zeus vs Hades - Gods of War 250",
       "provider": "Pragmatic Play",
@@ -2137,7 +2038,8 @@
         "Symbol Transformation",
         "Expanding Symbols",
         "Scatter Pays",
-        "Retrigger"
+        "Retrigger",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/duck-hunters-happy-hour-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/duck-hunters-happy-hour-nolimit-city/gameplay-1.webp",
@@ -2445,40 +2347,6 @@
       "image": "/slots/img/snake-arena-2-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/snake-arena-2-relax-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/snake-arena-2-relax-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "le-cowboy-hacksaw-gaming",
-      "name": "Le Cowboy",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.28,
-      "volatility": "medium",
-      "maxWin": "25,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2025-11-06",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Western",
-        "Adventure"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Tumble",
-        "Cluster Pays",
-        "Gamble",
-        "Symbol Collection",
-        "Bonus Game"
-      ],
-      "image": "/slots/img/le-cowboy-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/le-cowboy-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-cowboy-hacksaw-gaming",
       "demoUrl": null
     },
     {
@@ -2974,7 +2842,6 @@
         "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Match Three",
         "Random Features"
       ],
       "image": "/slots/img/booze-bash-hacksaw-gaming.webp",
@@ -3041,7 +2908,8 @@
         "Ante Bet",
         "Cluster Pays",
         "Gamble",
-        "Random Features"
+        "Random Features",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/crazy-moji-rush-heronbyte.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/crazy-moji-rush-heronbyte-gameplay.webp",
@@ -3378,7 +3246,8 @@
         "Multiplier",
         "Wild",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/oxygen-2-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/oxygen-2-elk-studios/gameplay-1.webp",
@@ -3456,36 +3325,6 @@
       "demoUrl": null
     },
     {
-      "slug": "fishin-frenzy-the-big-catch-2-blueprint-gaming",
-      "name": "Fishin' Frenzy The Big Catch 2",
-      "provider": "Blueprint Gaming",
-      "providerSlug": "blueprint-gaming",
-      "rtp": 95,
-      "volatility": "medium-high",
-      "maxWin": "50,000x",
-      "grid": "5x3",
-      "hitFrequency": null,
-      "releaseDate": "2025-02-25",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Fishing",
-        "Sea"
-      ],
-      "features": [
-        "Free Spins",
-        "Wild",
-        "Scatter",
-        "Ante Bet",
-        "Symbol Collection"
-      ],
-      "image": "/slots/img/fishin-frenzy-the-big-catch-2-blueprint-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/fishin-frenzy-the-big-catch-2-blueprint-gaming-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/fishin-frenzy-the-big-catch-2-blueprint-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "hounds-of-hell-hacksaw-gaming",
       "name": "Hounds of Hell",
       "provider": "Hacksaw Gaming",
@@ -3545,7 +3384,8 @@
         "Wild",
         "Scatter",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/duck-hunters-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/duck-hunters-nolimit-city/gameplay-1.webp",
@@ -3680,7 +3520,8 @@
         "Ante Bet",
         "Cash Collect",
         "Sticky Symbols",
-        "Hold And Win"
+        "Hold And Win",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/le-viking-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/le-viking-hacksaw-gaming-gameplay.webp",
@@ -4271,8 +4112,8 @@
         "Wild",
         "Scatter",
         "Symbol Transformation",
-        "Expanding Grid",
-        "Jumping Wilds"
+        "Roaming Wilds",
+        "Expanding Grid"
       ],
       "image": "/slots/img/san-quentin-2-death-row-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/san-quentin-2-death-row-nolimit-city/gameplay-1.webp",
@@ -4705,7 +4546,8 @@
         "Multiplier",
         "Scatter",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/monkey-king-rush-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/monkey-king-rush-pragmatic-play/gameplay-1.webp",
@@ -5099,7 +4941,8 @@
         "Scatter",
         "Tumble",
         "Cluster Pays",
-        "Jackpot"
+        "Jackpot",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/ftn-rush-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/ftn-rush-pragmatic-play/gameplay-1.webp",
@@ -5726,7 +5569,8 @@
         "Wild",
         "Scatter",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/sugar-twist-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/sugar-twist-pragmatic-play/gameplay-1.webp",
@@ -5855,7 +5699,8 @@
         "Multiplier",
         "Scatter",
         "Tumble",
-        "Cluster Pays"
+        "Cluster Pays",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/fruits-of-the-amazon-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/fruits-of-the-amazon-pragmatic-play/gameplay-1.webp",
@@ -6093,9 +5938,9 @@
         "Multiplier",
         "Tumble",
         "Expanding Wilds",
+        "Roaming Wilds",
         "Expanding Grid",
-        "Ways",
-        "Jumping Wilds"
+        "Ways"
       ],
       "image": "/slots/img/kiss-my-chainsaw-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/kiss-my-chainsaw-nolimit-city-gameplay.webp",
@@ -6615,7 +6460,8 @@
         "Wild",
         "Tumble",
         "Cluster Pays",
-        "Random Features"
+        "Random Features",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/rocket-reels-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rocket-reels-hacksaw-gaming/gameplay-1.webp",
@@ -6837,10 +6683,10 @@
         "Buy Bonus",
         "Wild",
         "Scatter",
+        "Roaming Wilds",
         "Mystery Symbol",
         "Split Symbols",
         "Ways",
-        "Jumping Wilds",
         "xWays"
       ],
       "image": "/slots/img/san-quentin-xways-nolimit-city.webp",
@@ -7280,7 +7126,7 @@
       "provider": "Betsoft",
       "providerSlug": "betsoft",
       "rtp": 96,
-      "volatility": "very-high",
+      "volatility": null,
       "maxWin": "15,000x",
       "grid": "6x5",
       "hitFrequency": null,
@@ -8182,7 +8028,8 @@
         "Hold And Win",
         "Mystery Symbol",
         "Expanding Grid",
-        "Instant Prize"
+        "Instant Prize",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/3-super-volcanoes-evoplay.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/3-super-volcanoes-evoplay/gameplay-1.webp",
@@ -8324,8 +8171,7 @@
         "Cash Collect",
         "Level Up",
         "Instant Prize",
-        "Retrigger",
-        "Booster"
+        "Retrigger"
       ],
       "image": "/slots/img/dragons-pub-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dragons-pub-hacksaw-gaming/gameplay-1-20261028.webp",
@@ -8627,8 +8473,7 @@
         "Expanding Wilds",
         "Respins",
         "Jackpot",
-        "Hold And Win",
-        "Mega Fire Blaze"
+        "Hold And Win"
       ],
       "image": "/slots/img/mega-fire-blaze-coyol-diosa-de-la-luna-playtech.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mega-fire-blaze-coyol-diosa-de-la-luna-playtech/gameplay-1-20261028.webp",
@@ -8968,7 +8813,8 @@
         "Cluster Pays",
         "Cash Collect",
         "Gamble",
-        "Retrigger"
+        "Retrigger",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/jade-legends-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/jade-legends-pragmatic-play/gameplay-1.webp",
@@ -9069,7 +8915,8 @@
         "Scatter",
         "Tumble",
         "Scatter Pays",
-        "Instant Prize"
+        "Instant Prize",
+        "Multiplier Spots"
       ],
       "image": "/slots/img/le-prechaun-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-prechaun-hacksaw-gaming/gameplay-1.webp",
@@ -10008,6 +9855,181 @@
       "image": "/slots/img/cash-strike-power-force-5-megaways-blueprint-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cash-strike-power-force-5-megaways-blueprint-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/cash-strike-power-force-5-megaways-blueprint-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "castle-of-terror-ii-big-time-gaming",
+      "name": "Castle of Terror II",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.48,
+      "volatility": "high",
+      "maxWin": "20,160x",
+      "grid": "5x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-11",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Horror",
+        "Monsters",
+        "Gothic"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Respins",
+        "Random Wilds"
+      ],
+      "image": "/slots/img/castle-of-terror-ii-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/castle-of-terror-ii-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/castle-of-terror-ii-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "crystal-towers-big-time-gaming",
+      "name": "Crystal Towers",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.36,
+      "volatility": "high",
+      "maxWin": "90,050x",
+      "grid": null,
+      "hitFrequency": null,
+      "releaseDate": "2026-06-11",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Gems",
+        "Fantasy",
+        "Sky"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Expanding Grid"
+      ],
+      "image": "/slots/img/crystal-towers-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/crystal-towers-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/crystal-towers-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "star-clusters-ii-big-time-gaming",
+      "name": "Star Clusters II",
+      "provider": "Big Time Gaming",
+      "providerSlug": "big-time-gaming",
+      "rtp": 96.63,
+      "volatility": "high",
+      "maxWin": "34,500x",
+      "grid": "4x4-8x8",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-11",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Space",
+        "Gems",
+        "Gold"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Cluster Pays",
+        "Expanding Grid"
+      ],
+      "image": "/slots/img/star-clusters-ii-big-time-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/star-clusters-2-big-time-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/star-clusters-ii-big-time-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "bison-fire-charge-microgaming",
+      "name": "Bison Fire Charge",
+      "provider": "Microgaming",
+      "providerSlug": "microgaming",
+      "rtp": 96,
+      "volatility": "very-high",
+      "maxWin": "5,500x",
+      "grid": "6x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-10",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Buffalo",
+        "Animals",
+        "Fire"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Respins",
+        "Cash Collect",
+        "Symbol Collection",
+        "Jackpot",
+        "Hold And Win",
+        "Stacked Symbols",
+        "Retrigger",
+        "Ways"
+      ],
+      "image": "/slots/img/bison-fire-charge-microgaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/bison-fire-charge-microgaming/gameplay-1-20261027.webp",
+      "sourceUrl": "https://slotsreach.com/games/bison-fire-charge-microgaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "le-hooligan-hacksaw-gaming",
+      "name": "Le Hooligan",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 96.3,
+      "volatility": "very-high",
+      "maxWin": "10,000x",
+      "grid": "6x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-08",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Sports",
+        "Comedy",
+        "Urban"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Wild",
+        "Scatter",
+        "Cluster Pays",
+        "Cash Collect",
+        "Instant Prize",
+        "Retrigger",
+        "Progressive Free Spins"
+      ],
+      "image": "/slots/img/le-hooligan-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/le-hooligan-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/le-hooligan-hacksaw-gaming",
       "demoUrl": null
     }
   ]
