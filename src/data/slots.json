@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "source": "slotsreach",
-  "total": 6732,
+  "total": 6737,
   "thumbs": {
-    "downloaded": 5,
+    "downloaded": 3,
     "failed": 0,
     "errors": {}
   },
@@ -23,8 +23,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Chinese",
-        "Animals"
+        "Animals",
+        "Chinese"
       ],
       "features": [
         "Multiplier",
@@ -52,9 +52,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
+        "Mythology",
         "Greek",
-        "Gods",
-        "Mythology"
+        "Gods"
       ],
       "features": [
         "Free Spins",
@@ -85,9 +85,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Candy",
         "Fruit",
-        "Food"
+        "Food",
+        "Candy"
       ],
       "features": [
         "Free Spins",
@@ -118,8 +118,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Western",
-        "Adventure"
+        "Adventure",
+        "Western"
       ],
       "features": [
         "Free Spins",
@@ -149,8 +149,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods"
       ],
       "features": [
@@ -279,8 +279,8 @@
       "isNew": false,
       "themes": [
         "Cyberpunk",
-        "Race",
-        "Urban"
+        "Urban",
+        "Race"
       ],
       "features": [
         "Free Spins",
@@ -313,8 +313,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Fortune"
       ],
       "features": [
@@ -448,8 +448,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Aztec",
         "Adventure",
+        "Aztec",
         "Treasure"
       ],
       "features": [
@@ -515,9 +515,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Anime",
         "Fantasy",
-        "Gems"
+        "Gems",
+        "Anime"
       ],
       "features": [
         "Free Spins",
@@ -549,9 +549,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
+        "Adventure",
         "Mining",
-        "Winter",
-        "Adventure"
+        "Winter"
       ],
       "features": [
         "Free Spins",
@@ -583,9 +583,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Punk",
         "Urban",
-        "Cartoon",
-        "Punk"
+        "Cartoon"
       ],
       "features": [
         "Free Spins",
@@ -617,8 +617,8 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Gothic",
-        "Dark"
+        "Dark",
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -716,9 +716,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Norse",
         "Mythology",
-        "Fantasy"
+        "Fantasy",
+        "Norse"
       ],
       "features": [
         "Free Spins",
@@ -846,8 +846,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Mining",
         "Fantasy",
+        "Mining",
         "Gold"
       ],
       "features": [
@@ -980,12 +980,12 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Pirate",
-        "Underwater",
-        "Gems",
-        "Animals",
         "Adventure",
-        "Treasure"
+        "Animals",
+        "Gems",
+        "Pirate",
+        "Treasure",
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -1049,10 +1049,10 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Post Apocalyptic",
         "Western",
+        "Money",
         "Trains",
-        "Money"
+        "Post Apocalyptic"
       ],
       "features": [
         "Free Spins",
@@ -1121,8 +1121,8 @@
       "isNew": false,
       "themes": [
         "Adventure",
-        "Treasure",
-        "Jungle"
+        "Jungle",
+        "Treasure"
       ],
       "features": [
         "Free Spins",
@@ -1154,9 +1154,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
+        "Animals",
         "Western",
         "Cartoon",
-        "Animals",
         "Crime",
         "Gold"
       ],
@@ -1223,8 +1223,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Underwater",
-        "Cartoon"
+        "Cartoon",
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -1255,9 +1255,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Dogs",
         "Animals",
-        "Cartoon"
+        "Cartoon",
+        "Dogs"
       ],
       "features": [
         "Free Spins",
@@ -1289,9 +1289,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Board Game",
         "Money",
-        "Luxury"
+        "Luxury",
+        "Board Game"
       ],
       "features": [
         "Free Spins",
@@ -1323,9 +1323,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Fairytale",
         "Fantasy",
-        "Gems"
+        "Gems",
+        "Fairytale"
       ],
       "features": [
         "Free Spins",
@@ -1357,9 +1357,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Aliens",
         "Sci Fi",
-        "Cartoon"
+        "Cartoon",
+        "Aliens"
       ],
       "features": [
         "Free Spins",
@@ -1390,9 +1390,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Horror",
         "Dark",
-        "Gothic",
-        "Horror"
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -1425,8 +1425,8 @@
       "isNew": false,
       "themes": [
         "Animals",
-        "Summer",
-        "Nature"
+        "Nature",
+        "Summer"
       ],
       "features": [
         "Buy Bonus",
@@ -1492,8 +1492,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dinosaurs",
-        "Cartoon"
+        "Cartoon",
+        "Dinosaurs"
       ],
       "features": [
         "Free Spins",
@@ -1523,8 +1523,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Spanish",
-        "Animals"
+        "Animals",
+        "Spanish"
       ],
       "features": [
         "Buy Bonus",
@@ -1587,8 +1587,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Dark"
       ],
       "features": [
@@ -1601,38 +1601,6 @@
       "image": "/slots/img/dynasty-of-death-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/dynasty-of-death-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/dynasty-of-death-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "sweet-bonanza-2500-pragmatic-play",
-      "name": "Sweet Bonanza 2500",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.52,
-      "volatility": "high",
-      "maxWin": "25,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2026-04-30",
-      "rating": 8,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Candy",
-        "Fruit"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Ante Bet",
-        "Retrigger"
-      ],
-      "image": "/slots/img/sweet-bonanza-2500-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/sweet-bonanza-2500-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/sweet-bonanza-2500-pragmatic-play",
       "demoUrl": null
     },
     {
@@ -1650,9 +1618,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Greek",
         "Fishing",
-        "Underwater",
-        "Greek"
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -1684,9 +1652,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
+        "Mythology",
         "Greek",
-        "Gods",
-        "Mythology"
+        "Gods"
       ],
       "features": [
         "Free Spins",
@@ -1718,8 +1686,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Casino",
-        "Luxury"
+        "Luxury",
+        "Casino"
       ],
       "features": [
         "Free Spins",
@@ -1784,9 +1752,9 @@
       "isNew": false,
       "themes": [
         "Fantasy",
-        "Anime",
+        "Asian",
         "Japanese",
-        "Asian"
+        "Anime"
       ],
       "features": [
         "Free Spins",
@@ -1818,9 +1786,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Halloween",
         "Candy",
-        "Horror"
+        "Horror",
+        "Halloween"
       ],
       "features": [
         "Free Spins",
@@ -1992,8 +1960,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods",
         "Warriors"
       ],
@@ -2027,8 +1995,8 @@
       "isNew": false,
       "themes": [
         "Animals",
-        "Party",
-        "Western"
+        "Western",
+        "Party"
       ],
       "features": [
         "Free Spins",
@@ -2055,7 +2023,7 @@
       "volatility": "high",
       "maxWin": "25,610x",
       "grid": "6x5",
-      "hitFrequency": null,
+      "hitFrequency": 26.1,
       "releaseDate": "2026-01-08",
       "rating": 8,
       "payType": "cluster",
@@ -2096,8 +2064,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Space",
-        "Mythology"
+        "Mythology",
+        "Space"
       ],
       "features": [
         "Free Spins",
@@ -2160,8 +2128,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods",
         "Fortune"
       ],
@@ -2194,9 +2162,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Heist",
+        "Urban",
         "Crime",
-        "Urban"
+        "Heist"
       ],
       "features": [
         "Free Spins",
@@ -2228,8 +2196,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Asian",
         "Mythology",
+        "Asian",
         "Gods"
       ],
       "features": [
@@ -2295,8 +2263,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Warriors"
       ],
       "features": [
@@ -2329,8 +2297,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Sci Fi",
         "Cyberpunk",
+        "Sci Fi",
         "Warriors"
       ],
       "features": [
@@ -2364,9 +2332,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
+        "Gems",
         "Pirate",
-        "Treasure",
-        "Gems"
+        "Treasure"
       ],
       "features": [
         "Free Spins",
@@ -2432,9 +2400,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Anime",
         "Fantasy",
-        "Gems"
+        "Gems",
+        "Anime"
       ],
       "features": [
         "Free Spins",
@@ -2485,38 +2453,6 @@
       "demoUrl": null
     },
     {
-      "slug": "chaos-crew-3-hacksaw-gaming",
-      "name": "Chaos Crew 3",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.18,
-      "volatility": "very-high",
-      "maxWin": "30,000x",
-      "grid": "5x5",
-      "hitFrequency": null,
-      "releaseDate": "2025-09-25",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Urban",
-        "Punk",
-        "Cartoon"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Symbol Transformation",
-        "Random Features"
-      ],
-      "image": "/slots/img/chaos-crew-3-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/chaos-crew-3-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/chaos-crew-3-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "rise-of-atlantis-legacy-blueprint-gaming",
       "name": "Rise of Atlantis Legacy",
       "provider": "Blueprint Gaming",
@@ -2564,9 +2500,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Urban",
         "Crime",
-        "Neon",
-        "Urban"
+        "Neon"
       ],
       "features": [
         "Free Spins",
@@ -2599,8 +2535,8 @@
       "isNew": false,
       "themes": [
         "Western",
-        "Crime",
-        "Dark"
+        "Dark",
+        "Crime"
       ],
       "features": [
         "Free Spins",
@@ -2631,9 +2567,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Candy",
+        "Fruit",
         "Food",
-        "Fruit"
+        "Candy"
       ],
       "features": [
         "Free Spins",
@@ -2665,8 +2601,8 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "African",
         "Animals",
+        "African",
         "Gold"
       ],
       "features": [
@@ -2699,12 +2635,12 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Space",
-        "Sci Fi",
-        "Aliens",
         "Adventure",
         "Animals",
-        "Cartoon"
+        "Space",
+        "Sci Fi",
+        "Cartoon",
+        "Aliens"
       ],
       "features": [
         "Free Spins",
@@ -2734,8 +2670,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Anime",
         "Japanese",
+        "Anime",
         "Nature"
       ],
       "features": [
@@ -2768,8 +2704,8 @@
       "isNew": false,
       "themes": [
         "Sci Fi",
-        "Historical",
-        "War"
+        "War",
+        "Historical"
       ],
       "features": [
         "Free Spins",
@@ -2801,9 +2737,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Roman",
         "Mythology",
-        "Dark"
+        "Dark",
+        "Roman"
       ],
       "features": [
         "Free Spins",
@@ -2833,9 +2769,9 @@
       "payType": null,
       "isNew": false,
       "themes": [
-        "Nightlife",
+        "Cartoon",
         "Dark",
-        "Cartoon"
+        "Nightlife"
       ],
       "features": [
         "Free Spins",
@@ -2865,8 +2801,8 @@
       "isNew": false,
       "themes": [
         "Superhero",
-        "Cartoon",
-        "Urban"
+        "Urban",
+        "Cartoon"
       ],
       "features": [
         "Free Spins",
@@ -2931,9 +2867,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Tv Movie",
         "Pirate",
-        "Treasure"
+        "Treasure",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -2967,8 +2903,8 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Gothic",
-        "Dark"
+        "Dark",
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -2998,10 +2934,10 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Halloween",
-        "Candy",
         "Fantasy",
+        "Candy",
         "Horror",
+        "Halloween",
         "Witches"
       ],
       "features": [
@@ -3072,8 +3008,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Roman",
         "Historical",
+        "Roman",
         "Warriors"
       ],
       "features": [
@@ -3139,8 +3075,8 @@
       "isNew": false,
       "themes": [
         "Fantasy",
-        "Tv Movie",
-        "Magic"
+        "Magic",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -3172,9 +3108,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Gothic",
+        "Horror",
         "Dark",
-        "Horror"
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -3237,8 +3173,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Sea",
-        "Fantasy"
+        "Fantasy",
+        "Sea"
       ],
       "features": [
         "Free Spins",
@@ -3305,9 +3241,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Dice",
+        "Candy",
         "Party",
-        "Candy"
+        "Dice"
       ],
       "features": [
         "Free Spins",
@@ -3339,9 +3275,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Dark",
-        "Horror",
         "Mythology",
+        "Horror",
+        "Dark",
         "Devil"
       ],
       "features": [
@@ -3374,8 +3310,8 @@
       "isNew": false,
       "themes": [
         "Animals",
-        "Comedy",
-        "Nature"
+        "Nature",
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -3407,9 +3343,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Adventure",
         "Fishing",
-        "Underwater",
-        "Adventure"
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -3474,9 +3410,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dragons",
+        "Mythology",
         "Fantasy",
-        "Mythology"
+        "Dragons"
       ],
       "features": [
         "Free Spins",
@@ -3508,9 +3444,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Norse",
+        "Adventure",
         "Cartoon",
-        "Adventure"
+        "Norse"
       ],
       "features": [
         "Free Spins",
@@ -3543,9 +3479,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Aztec",
         "Adventure",
-        "Gems"
+        "Gems",
+        "Aztec"
       ],
       "features": [
         "Free Spins",
@@ -3642,9 +3578,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
+        "Space",
         "Sci Fi",
-        "Aliens",
-        "Space"
+        "Aliens"
       ],
       "features": [
         "Free Spins",
@@ -3674,9 +3610,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Food",
         "Crime",
-        "Comedy",
-        "Food"
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -3706,9 +3642,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Tv Movie",
+        "Adventure",
         "Fantasy",
-        "Adventure"
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -3740,8 +3676,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Christmas",
-        "Animals"
+        "Animals",
+        "Christmas"
       ],
       "features": [
         "Free Spins",
@@ -3803,8 +3739,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Western",
-        "Adventure"
+        "Adventure",
+        "Western"
       ],
       "features": [
         "Free Spins",
@@ -3835,8 +3771,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Japanese",
-        "Food"
+        "Food",
+        "Japanese"
       ],
       "features": [
         "Free Spins",
@@ -3901,9 +3837,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Gothic",
         "Horror",
-        "Medieval"
+        "Medieval",
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -4032,8 +3968,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Nature",
         "Adventure",
+        "Nature",
         "Turkish"
       ],
       "features": [
@@ -4101,9 +4037,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Crime",
         "Horror",
-        "Dark"
+        "Dark",
+        "Crime"
       ],
       "features": [
         "Free Spins",
@@ -4135,8 +4071,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Magic",
-        "Fantasy"
+        "Fantasy",
+        "Magic"
       ],
       "features": [
         "Free Spins",
@@ -4230,9 +4166,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Greek",
         "Adventure",
-        "Animals"
+        "Animals",
+        "Greek"
       ],
       "features": [
         "Buy Bonus",
@@ -4296,8 +4232,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Sci Fi",
         "Cyberpunk",
+        "Sci Fi",
         "Heist"
       ],
       "features": [
@@ -4331,10 +4267,10 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Western",
-        "Trains",
         "Adventure",
         "Animals",
+        "Western",
+        "Trains",
         "Cartoon"
       ],
       "features": [
@@ -4365,9 +4301,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Jungle",
+        "Horror",
         "Dark",
-        "Horror"
+        "Jungle"
       ],
       "features": [
         "Free Spins",
@@ -4466,8 +4402,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Tv Movie",
-        "Fantasy"
+        "Fantasy",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -4500,10 +4436,10 @@
       "isNew": false,
       "themes": [
         "Animals",
-        "Sci Fi",
         "Urban",
-        "Dogs",
-        "Post Apocalyptic"
+        "Sci Fi",
+        "Post Apocalyptic",
+        "Dogs"
       ],
       "features": [
         "Free Spins",
@@ -4536,8 +4472,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Chinese",
         "Mythology",
+        "Chinese",
         "Martial Arts"
       ],
       "features": [
@@ -4569,8 +4505,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Tropical",
-        "Animals"
+        "Animals",
+        "Tropical"
       ],
       "features": [
         "Free Spins",
@@ -4602,8 +4538,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Greek",
-        "Mythology"
+        "Mythology",
+        "Greek"
       ],
       "features": [
         "Free Spins",
@@ -4763,9 +4699,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Dystopian",
         "Animals",
         "Post Apocalyptic",
+        "Dystopian",
         "Cats"
       ],
       "features": [
@@ -4798,8 +4734,8 @@
       "isNew": false,
       "themes": [
         "Post Apocalyptic",
-        "Heist",
-        "Dystopian"
+        "Dystopian",
+        "Heist"
       ],
       "features": [
         "Buy Bonus",
@@ -4864,8 +4800,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Aliens",
         "Sci Fi",
+        "Aliens",
         "Comedy"
       ],
       "features": [
@@ -4930,8 +4866,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Candy",
         "Fantasy",
+        "Candy",
         "Crypto"
       ],
       "features": [
@@ -4964,9 +4900,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Boxing",
         "Sports",
-        "Urban"
+        "Urban",
+        "Boxing"
       ],
       "features": [
         "Free Spins",
@@ -4999,8 +4935,8 @@
       "isNew": false,
       "themes": [
         "Irish",
-        "Lucky",
-        "Gold"
+        "Gold",
+        "Lucky"
       ],
       "features": [
         "Free Spins",
@@ -5032,9 +4968,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Game Show",
         "Gems",
-        "Luxury"
+        "Luxury",
+        "Game Show"
       ],
       "features": [
         "Free Spins",
@@ -5100,10 +5036,10 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Dragons",
-        "Chinese",
         "Fantasy",
-        "Festival"
+        "Chinese",
+        "Festival",
+        "Dragons"
       ],
       "features": [
         "Free Spins",
@@ -5136,8 +5072,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dark",
-        "Horror"
+        "Horror",
+        "Dark"
       ],
       "features": [
         "Free Spins",
@@ -5168,9 +5104,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Asian",
         "Food",
-        "Urban",
-        "Asian"
+        "Urban"
       ],
       "features": [
         "Free Spins",
@@ -5201,9 +5137,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Anime",
+        "Fantasy",
         "Gems",
-        "Fantasy"
+        "Anime"
       ],
       "features": [
         "Free Spins",
@@ -5233,8 +5169,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Gems",
-        "Adventure"
+        "Adventure",
+        "Gems"
       ],
       "features": [
         "Buy Bonus",
@@ -5266,9 +5202,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Tv Movie",
         "Fantasy",
-        "Food"
+        "Food",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -5329,8 +5265,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Pirate",
         "Horror",
+        "Pirate",
         "Treasure"
       ],
       "features": [
@@ -5393,8 +5329,8 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Fishing",
         "Adventure",
+        "Fishing",
         "Nature"
       ],
       "features": [
@@ -5429,9 +5365,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Jungle",
         "Animals",
-        "Cartoon"
+        "Cartoon",
+        "Jungle"
       ],
       "features": [
         "Free Spins",
@@ -5526,9 +5462,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "African",
         "Animals",
-        "Nature"
+        "Nature",
+        "African"
       ],
       "features": [
         "Free Spins",
@@ -5559,8 +5495,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Candy",
-        "Fantasy"
+        "Fantasy",
+        "Candy"
       ],
       "features": [
         "Free Spins",
@@ -5625,9 +5561,9 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Halloween",
         "Cartoon",
-        "Dark"
+        "Dark",
+        "Halloween"
       ],
       "features": [
         "Free Spins",
@@ -5656,9 +5592,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Post Apocalyptic",
+        "Money",
         "Urban",
-        "Money"
+        "Post Apocalyptic"
       ],
       "features": [
         "Buy Bonus",
@@ -5689,9 +5625,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Jungle",
         "Fruit",
-        "Nature"
+        "Nature",
+        "Jungle"
       ],
       "features": [
         "Free Spins",
@@ -5722,9 +5658,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Farm",
         "Animals",
-        "Cartoon"
+        "Cartoon",
+        "Farm"
       ],
       "features": [
         "Free Spins",
@@ -5759,8 +5695,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Asian",
-        "Adventure"
+        "Adventure",
+        "Asian"
       ],
       "features": [
         "Free Spins",
@@ -5792,8 +5728,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Nature",
         "Food",
+        "Nature",
         "Beach"
       ],
       "features": [
@@ -5824,8 +5760,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Magic",
         "Animals",
+        "Magic",
         "Game Show",
         "Pigs"
       ],
@@ -5858,9 +5794,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
+        "Adventure",
         "Treasure",
-        "Underwater",
-        "Adventure"
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -5897,9 +5833,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Animals",
         "Urban",
-        "Cartoon",
-        "Animals"
+        "Cartoon"
       ],
       "features": [
         "Free Spins",
@@ -5979,38 +5915,6 @@
       "demoUrl": null
     },
     {
-      "slug": "sweet-fiesta-pragmatic-play",
-      "name": "Sweet Fiesta",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 98,
-      "volatility": "very-high",
-      "maxWin": "5,966x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2022-11-30",
-      "rating": 8,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Candy",
-        "Fruit"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Ante Bet",
-        "Jackpot"
-      ],
-      "image": "/slots/img/sweet-fiesta-pragmatic-play.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/sweet-fiesta-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "gronks-gems-hacksaw-gaming",
       "name": "Gronk's Gems",
       "provider": "Hacksaw Gaming",
@@ -6025,8 +5929,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Gems",
         "Fantasy",
+        "Gems",
         "Mining"
       ],
       "features": [
@@ -6059,9 +5963,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Mining",
         "Horror",
-        "Dark"
+        "Dark",
+        "Mining"
       ],
       "features": [
         "Buy Bonus",
@@ -6121,9 +6025,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
+        "Gems",
         "Space",
-        "Superhero",
-        "Gems"
+        "Superhero"
       ],
       "features": [
         "Buy Bonus",
@@ -6155,9 +6059,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
+        "Fantasy",
         "Mining",
-        "Fairytale",
-        "Fantasy"
+        "Fairytale"
       ],
       "features": [
         "Buy Bonus",
@@ -6186,8 +6090,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Urban",
         "Animals",
+        "Urban",
         "Crime"
       ],
       "features": [
@@ -6255,8 +6159,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Urban",
         "Music",
+        "Urban",
         "Crime"
       ],
       "features": [
@@ -6286,8 +6190,8 @@
       "isNew": false,
       "themes": [
         "Egyptian",
-        "Dark",
-        "Mythology"
+        "Mythology",
+        "Dark"
       ],
       "features": [
         "Free Spins",
@@ -6350,8 +6254,8 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods"
       ],
       "features": [
@@ -6518,8 +6422,8 @@
       "isNew": false,
       "themes": [
         "War",
-        "Underwater",
-        "Tv Movie"
+        "Tv Movie",
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -6551,8 +6455,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Magic",
-        "Fantasy"
+        "Fantasy",
+        "Magic"
       ],
       "features": [
         "Multiplier",
@@ -6581,8 +6485,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Animals",
-        "Fantasy"
+        "Fantasy",
+        "Animals"
       ],
       "features": [
         "Free Spins",
@@ -6643,9 +6547,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dragons",
+        "Fantasy",
         "Chinese",
-        "Fantasy"
+        "Dragons"
       ],
       "features": [
         "Free Spins",
@@ -6675,9 +6579,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Crime",
+        "Urban",
         "Dark",
-        "Urban"
+        "Crime"
       ],
       "features": [
         "Buy Bonus",
@@ -6709,8 +6613,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Nature",
         "Fantasy",
+        "Nature",
         "Fortune"
       ],
       "features": [
@@ -6740,8 +6644,8 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Adventure",
         "Mythology",
+        "Adventure",
         "Historical"
       ],
       "features": [
@@ -6810,8 +6714,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Dark",
         "Fantasy",
+        "Dark",
         "Magic"
       ],
       "features": [
@@ -6844,8 +6748,8 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "African",
-        "Animals"
+        "Animals",
+        "African"
       ],
       "features": [
         "Free Spins",
@@ -6877,8 +6781,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Christmas",
-        "Candy"
+        "Candy",
+        "Christmas"
       ],
       "features": [
         "Free Spins",
@@ -6938,8 +6842,8 @@
       "isNew": false,
       "themes": [
         "Asian",
-        "Fortune",
-        "Gold"
+        "Gold",
+        "Fortune"
       ],
       "features": [
         "Free Spins",
@@ -6970,9 +6874,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Fairytale",
         "Fantasy",
-        "Gems"
+        "Gems",
+        "Fairytale"
       ],
       "features": [
         "Free Spins",
@@ -7003,9 +6907,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Tv Movie",
         "Adventure",
-        "Fantasy"
+        "Fantasy",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -7040,9 +6944,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
+        "Gems",
         "Mining",
-        "Gold",
-        "Gems"
+        "Gold"
       ],
       "features": [
         "Free Spins",
@@ -7074,9 +6978,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Space",
         "Gems",
-        "Classic"
+        "Classic",
+        "Space"
       ],
       "features": [
         "Wild",
@@ -7203,8 +7107,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Dystopian",
-        "Urban"
+        "Urban",
+        "Dystopian"
       ],
       "features": [
         "Free Spins",
@@ -7238,8 +7142,8 @@
       "isNew": false,
       "themes": [
         "Animals",
-        "Royal",
-        "Dark"
+        "Dark",
+        "Royal"
       ],
       "features": [
         "Free Spins",
@@ -7272,8 +7176,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Halloween",
-        "Candy"
+        "Candy",
+        "Halloween"
       ],
       "features": [
         "Free Spins",
@@ -7306,8 +7210,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Comedy",
-        "Sci Fi"
+        "Sci Fi",
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -7407,11 +7311,11 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Norse",
-        "Vikings",
         "Mythology",
         "Fantasy",
-        "Dark"
+        "Dark",
+        "Norse",
+        "Vikings"
       ],
       "features": [
         "Free Spins",
@@ -7445,8 +7349,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Food",
-        "Asian"
+        "Asian",
+        "Food"
       ],
       "features": [
         "Free Spins",
@@ -7478,9 +7382,9 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Voodoo",
         "Cartoon",
-        "Dark"
+        "Dark",
+        "Voodoo"
       ],
       "features": [
         "Free Spins",
@@ -7511,9 +7415,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Underwater",
+        "Animals",
         "Treasure",
-        "Animals"
+        "Underwater"
       ],
       "features": [
         "Free Spins",
@@ -7543,8 +7447,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods"
       ],
       "features": [
@@ -7577,8 +7481,8 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Gothic",
-        "Cartoon"
+        "Cartoon",
+        "Gothic"
       ],
       "features": [
         "Free Spins",
@@ -7642,8 +7546,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Chinese",
-        "Asian"
+        "Asian",
+        "Chinese"
       ],
       "features": [
         "Free Spins",
@@ -7676,8 +7580,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Gods"
       ],
       "features": [
@@ -7709,9 +7613,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Crime",
+        "Money",
         "Cartoon",
-        "Money"
+        "Crime"
       ],
       "features": [
         "Multiplier",
@@ -7744,8 +7648,8 @@
       "isNew": false,
       "themes": [
         "Urban",
-        "Comedy",
-        "Cartoon"
+        "Cartoon",
+        "Comedy"
       ],
       "features": [
         "Buy Bonus",
@@ -7813,8 +7717,8 @@
       "isNew": false,
       "themes": [
         "Cartoon",
-        "Comedy",
-        "Gold"
+        "Gold",
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -7840,14 +7744,14 @@
       "volatility": "high",
       "maxWin": "5,000x",
       "grid": "7x7",
-      "hitFrequency": null,
+      "hitFrequency": 40.53,
       "releaseDate": "2026-09-17",
       "rating": 7,
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Candy",
-        "Food"
+        "Food",
+        "Candy"
       ],
       "features": [
         "Free Spins",
@@ -7879,9 +7783,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Witches",
+        "Dark",
         "Magic",
-        "Dark"
+        "Witches"
       ],
       "features": [
         "Free Spins",
@@ -7913,9 +7817,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dutch",
         "Animals",
-        "Nightlife"
+        "Nightlife",
+        "Dutch"
       ],
       "features": [
         "Free Spins",
@@ -7947,9 +7851,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dragons",
         "Chinese",
         "Gold",
+        "Dragons",
         "Fortune"
       ],
       "features": [
@@ -7982,9 +7886,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Western",
+        "Fantasy",
         "Animals",
-        "Fantasy"
+        "Western"
       ],
       "features": [
         "Free Spins",
@@ -8016,9 +7920,9 @@
       "payType": null,
       "isNew": false,
       "themes": [
-        "Volcano",
+        "Gold",
         "Fire",
-        "Gold"
+        "Volcano"
       ],
       "features": [
         "Buy Bonus",
@@ -8045,16 +7949,16 @@
       "volatility": "very-high",
       "maxWin": "21,000x",
       "grid": "5x3",
-      "hitFrequency": null,
+      "hitFrequency": 23.47,
       "releaseDate": "2026-09-02",
       "rating": 7,
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Cats",
         "Fishing",
+        "Tropical",
         "Underwater",
-        "Tropical"
+        "Cats"
       ],
       "features": [
         "Buy Bonus",
@@ -8120,9 +8024,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Dragons",
+        "Fantasy",
         "Medieval",
-        "Fantasy"
+        "Dragons"
       ],
       "features": [
         "Buy Bonus",
@@ -8154,10 +8058,10 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Dragons",
         "Fantasy",
         "Cartoon",
         "Nightlife",
+        "Dragons",
         "Lucky"
       ],
       "features": [
@@ -8193,11 +8097,11 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Urban",
-        "Zombies",
         "Punk",
+        "Urban",
         "Cartoon",
-        "Monsters"
+        "Monsters",
+        "Zombies"
       ],
       "features": [
         "Free Spins",
@@ -8226,8 +8130,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Norse",
         "Mythology",
+        "Norse",
         "Gods"
       ],
       "features": [
@@ -8258,9 +8162,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Money",
         "Game Show",
-        "Tv Movie",
-        "Money"
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -8292,10 +8196,10 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Devil",
         "Horror",
         "Cartoon",
         "Dark",
+        "Devil",
         "Fire"
       ],
       "features": [
@@ -8360,8 +8264,8 @@
       "isNew": false,
       "themes": [
         "Steampunk",
-        "Underwater",
-        "Treasure"
+        "Treasure",
+        "Underwater"
       ],
       "features": [
         "Buy Bonus",
@@ -8394,8 +8298,8 @@
       "isNew": false,
       "themes": [
         "Fruit",
-        "Irish",
-        "Classic"
+        "Classic",
+        "Irish"
       ],
       "features": [
         "Buy Bonus",
@@ -8427,10 +8331,10 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Zombies",
         "Horror",
+        "Dark",
         "Post Apocalyptic",
-        "Dark"
+        "Zombies"
       ],
       "features": [
         "Free Spins",
@@ -8495,9 +8399,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Aliens",
         "Animals",
-        "Sci Fi"
+        "Sci Fi",
+        "Aliens"
       ],
       "features": [
         "Free Spins",
@@ -8529,8 +8433,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Heist",
-        "Crime"
+        "Crime",
+        "Heist"
       ],
       "features": [
         "Free Spins",
@@ -8562,9 +8466,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
+        "Food",
         "Crime",
-        "Vegas",
-        "Food"
+        "Vegas"
       ],
       "features": [
         "Free Spins",
@@ -8630,8 +8534,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Tv Movie",
-        "Music"
+        "Music",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -8664,9 +8568,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
-        "Animals"
+        "Animals",
+        "Greek"
       ],
       "features": [
         "Free Spins",
@@ -8698,9 +8602,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
+        "Money",
         "Superhero",
-        "Urban",
-        "Money"
+        "Urban"
       ],
       "features": [
         "Free Spins",
@@ -8732,8 +8636,8 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Greek",
         "Mythology",
+        "Greek",
         "Underwater"
       ],
       "features": [
@@ -8765,9 +8669,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Zombies",
+        "Horror",
         "Dogs",
-        "Horror"
+        "Zombies"
       ],
       "features": [
         "Free Spins",
@@ -8799,10 +8703,10 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
+        "Gems",
         "Asian",
         "Chinese",
-        "Dragons",
-        "Gems"
+        "Dragons"
       ],
       "features": [
         "Free Spins",
@@ -8836,8 +8740,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Crime",
-        "Money"
+        "Money",
+        "Crime"
       ],
       "features": [
         "Free Spins",
@@ -8869,9 +8773,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "African",
         "Adventure",
-        "Animals"
+        "Animals",
+        "African"
       ],
       "features": [
         "Free Spins",
@@ -8903,8 +8807,8 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Irish",
         "Fantasy",
+        "Irish",
         "Lucky"
       ],
       "features": [
@@ -8938,8 +8842,8 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Comedy",
-        "Cartoon"
+        "Cartoon",
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -9037,9 +8941,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Board Game",
         "Money",
-        "Luxury"
+        "Luxury",
+        "Board Game"
       ],
       "features": [
         "Free Spins",
@@ -9069,9 +8973,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Animals",
         "Fishing",
-        "Nature",
-        "Animals"
+        "Nature"
       ],
       "features": [
         "Free Spins",
@@ -9103,9 +9007,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Board Game",
         "Money",
-        "Luxury"
+        "Luxury",
+        "Board Game"
       ],
       "features": [
         "Free Spins",
@@ -9203,9 +9107,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
-        "Tv Movie",
         "Adventure",
-        "Treasure"
+        "Treasure",
+        "Tv Movie"
       ],
       "features": [
         "Free Spins",
@@ -9237,9 +9141,9 @@
       "payType": "megaways",
       "isNew": false,
       "themes": [
-        "Game Show",
         "Gems",
-        "Luxury"
+        "Luxury",
+        "Game Show"
       ],
       "features": [
         "Free Spins",
@@ -9271,9 +9175,9 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Aliens",
         "Fruit",
-        "Space"
+        "Space",
+        "Aliens"
       ],
       "features": [
         "Buy Bonus",
@@ -9337,9 +9241,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
+        "Animals",
         "Western",
-        "Buffalo",
-        "Animals"
+        "Buffalo"
       ],
       "features": [
         "Wild",
@@ -9538,9 +9442,9 @@
       "payType": "lines",
       "isNew": false,
       "themes": [
-        "Brazilian",
         "Irish",
-        "Cartoon"
+        "Cartoon",
+        "Brazilian"
       ],
       "features": [
         "Buy Bonus",
@@ -9571,8 +9475,8 @@
       "isNew": false,
       "themes": [
         "Fantasy",
-        "Dragons",
-        "Medieval"
+        "Medieval",
+        "Dragons"
       ],
       "features": [
         "Free Spins",
@@ -9671,9 +9575,9 @@
       "payType": "scatter-pays",
       "isNew": false,
       "themes": [
-        "Heist",
+        "Diamonds",
         "Crime",
-        "Diamonds"
+        "Heist"
       ],
       "features": [
         "Free Spins",
@@ -9873,8 +9777,8 @@
       "isNew": false,
       "themes": [
         "Horror",
-        "Monsters",
-        "Gothic"
+        "Gothic",
+        "Monsters"
       ],
       "features": [
         "Free Spins",
@@ -9905,8 +9809,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Gems",
         "Fantasy",
+        "Gems",
         "Sky"
       ],
       "features": [
@@ -9939,8 +9843,8 @@
       "payType": "cluster",
       "isNew": false,
       "themes": [
-        "Space",
         "Gems",
+        "Space",
         "Gold"
       ],
       "features": [
@@ -9973,9 +9877,9 @@
       "payType": "ways",
       "isNew": false,
       "themes": [
+        "Animals",
         "Western",
         "Buffalo",
-        "Animals",
         "Fire"
       ],
       "features": [
@@ -10013,8 +9917,8 @@
       "isNew": false,
       "themes": [
         "Sports",
-        "Comedy",
-        "Urban"
+        "Urban",
+        "Comedy"
       ],
       "features": [
         "Free Spins",
@@ -10030,6 +9934,104 @@
       "image": "/slots/img/le-hooligan-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/le-hooligan-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/le-hooligan-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "marlin-masters-og-hacksaw-gaming",
+      "name": "Marlin Masters OG",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 96.25,
+      "volatility": "medium-high",
+      "maxWin": "7,500x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-05",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Fishing",
+        "Nature",
+        "Underwater"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Cash Collect",
+        "Instant Prize",
+        "Retrigger"
+      ],
+      "image": "/slots/img/marlin-masters-og-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/marlin-masters-og-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/marlin-masters-og-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "fishin-frenzy-the-big-match-blueprint-gaming",
+      "name": "Fishin' Frenzy: The Big Match",
+      "provider": "Blueprint Gaming",
+      "providerSlug": "blueprint-gaming",
+      "rtp": 95,
+      "volatility": "high",
+      "maxWin": "2,500x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-04",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Fishing",
+        "Sea"
+      ],
+      "features": [
+        "Free Spins",
+        "Wild",
+        "Scatter",
+        "Cash Collect",
+        "Symbol Collection",
+        "Level Up"
+      ],
+      "image": "/slots/img/fishin-frenzy-the-big-match-blueprint-gaming.webp",
+      "screenshot": null,
+      "sourceUrl": "https://slotsreach.com/games/fishin-frenzy-the-big-match-blueprint-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "world-class-kick-off-dream-drop-relax-gaming",
+      "name": "World Class Kick Off Dream Drop",
+      "provider": "Relax Gaming",
+      "providerSlug": "relax-gaming",
+      "rtp": 94,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "6x4-6x7",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-04",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Sports",
+        "Football"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Tumble",
+        "Jackpot",
+        "Expanding Grid"
+      ],
+      "image": "/slots/img/world-class-kick-off-dream-drop-relax-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/world-class-kick-off-dream-drop-relax-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/world-class-kick-off-dream-drop-relax-gaming",
       "demoUrl": null
     }
   ]
