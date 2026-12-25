@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "source": "slotsreach",
-  "total": 6737,
+  "total": 6739,
   "thumbs": {
-    "downloaded": 3,
+    "downloaded": 2,
     "failed": 0,
     "errors": {}
   },
@@ -693,7 +693,7 @@
         "Wild",
         "Tumble",
         "Cluster Pays",
-        "Hold And Win",
+        "Hold & Win",
         "Bonus Game"
       ],
       "image": "/slots/img/shaolin-master-hacksaw-gaming.webp",
@@ -890,7 +890,7 @@
         "Respins",
         "Symbol Transformation",
         "Sticky Symbols",
-        "Hold And Win",
+        "Hold & Win",
         "Scatter Pays",
         "Expanding Grid"
       ],
@@ -1025,7 +1025,6 @@
         "Buy Bonus",
         "Multiplier",
         "Scatter",
-        "Ways",
         "xNudge",
         "xWays"
       ],
@@ -1064,7 +1063,7 @@
         "Symbol Collection",
         "Sticky Symbols",
         "Level Up",
-        "Hold And Win",
+        "Hold & Win",
         "Volatility Switch"
       ],
       "image": "/slots/img/money-train-5-relax-gaming.webp",
@@ -1334,7 +1333,7 @@
         "Multiplier",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid"
       ],
       "image": "/slots/img/white-rabbit-2-big-time-gaming.webp",
@@ -1435,7 +1434,7 @@
         "Tumble",
         "Cluster Pays",
         "Symbol Transformation",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid"
       ],
       "image": "/slots/img/quackers-elk-studios.webp",
@@ -2612,7 +2611,7 @@
         "Scatter",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Wheel Bonus"
       ],
       "image": "/slots/img/majestic-fury-megaways-unleashed-blueprint-gaming.webp",
@@ -2879,7 +2878,7 @@
         "Scatter",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Random Features"
       ],
       "image": "/slots/img/the-goonies-megaways-quest-for-riches-blueprint-gaming.webp",
@@ -3387,8 +3386,7 @@
         "Scatter",
         "Respins",
         "Level Up",
-        "Stacked Wilds",
-        "Ways"
+        "Stacked Wilds"
       ],
       "image": "/slots/img/tombstone-slaughter-el-gordos-revenge-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/tombstone-slaughter-nolimit-city/gameplay-1.webp",
@@ -3456,7 +3454,7 @@
         "Ante Bet",
         "Cash Collect",
         "Sticky Symbols",
-        "Hold And Win",
+        "Hold & Win",
         "Multiplier Spots"
       ],
       "image": "/slots/img/le-viking-hacksaw-gaming.webp",
@@ -3619,7 +3617,7 @@
         "Buy Bonus",
         "Multiplier",
         "Wild",
-        "Hold And Win",
+        "Hold & Win",
         "Pick Bonus"
       ],
       "image": "/slots/img/donut-division-hacksaw-gaming.webp",
@@ -3722,38 +3720,6 @@
       "image": "/slots/img/mahjong-wins-3-black-scatter-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mahjong-wins-3-black-scatter-pragmatic-play/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/mahjong-wins-3-black-scatter-pragmatic-play",
-      "demoUrl": null
-    },
-    {
-      "slug": "duel-at-dawn-hacksaw-gaming",
-      "name": "Duel at Dawn",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.3,
-      "volatility": "high",
-      "maxWin": "15,000x",
-      "grid": "5x5",
-      "hitFrequency": null,
-      "releaseDate": "2024-11-21",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Adventure",
-        "Western"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Expanding Wilds",
-        "Random Wilds",
-        "Bonus Game"
-      ],
-      "image": "/slots/img/duel-at-dawn-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/duel-at-dawn-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/duel-at-dawn-hacksaw-gaming",
       "demoUrl": null
     },
     {
@@ -4142,7 +4108,6 @@
         "Buy Bonus",
         "Respins",
         "Split Symbols",
-        "Ways",
         "xNudge",
         "xWays"
       ],
@@ -4646,8 +4611,7 @@
         "Wild",
         "Scatter",
         "Gamble",
-        "Random Features",
-        "Ways"
+        "Random Features"
       ],
       "image": "/slots/img/brick-snake-2000-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/brick-snake-2000-nolimit-city/gameplay-1.webp",
@@ -4709,7 +4673,7 @@
         "Buy Bonus",
         "Wild",
         "Tumble",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Big Symbols"
       ],
@@ -4743,7 +4707,7 @@
         "Respins",
         "Cash Collect",
         "Sticky Symbols",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Instant Prize"
       ],
@@ -4812,8 +4776,7 @@
         "Wheel Bonus",
         "Expanding Grid",
         "Pick Bonus",
-        "Random Features",
-        "Ways"
+        "Random Features"
       ],
       "image": "/slots/img/invaders-takeover-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/invaders-takeover-light-wonder/gameplay-1.webp",
@@ -4911,8 +4874,7 @@
         "Tumble",
         "Sticky Wilds",
         "Win Both Ways",
-        "Symbol Transformation",
-        "Ways"
+        "Symbol Transformation"
       ],
       "image": "/slots/img/the-cage-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/the-cage-nolimit-city-gameplay.webp",
@@ -4980,7 +4942,7 @@
         "Tumble",
         "Gamble",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/who-wants-to-be-a-millionaire-megapays-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/who-wants-to-be-a-millionaire-megapays-big-time-gaming/gameplay-1.webp",
@@ -5049,7 +5011,7 @@
         "Tumble",
         "Ante Bet",
         "Respins",
-        "Hold And Win",
+        "Hold & Win",
         "Mystery Symbol"
       ],
       "image": "/slots/img/floating-dragon-new-year-festival-ultra-megaways-hold-spin-pragmatic-play.webp",
@@ -5219,38 +5181,6 @@
       "demoUrl": null
     },
     {
-      "slug": "chaos-crew-2-hacksaw-gaming",
-      "name": "Chaos Crew 2",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.27,
-      "volatility": "very-high",
-      "maxWin": "20,000x",
-      "grid": "5x5",
-      "hitFrequency": null,
-      "releaseDate": "2023-09-28",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Punk",
-        "Urban",
-        "Crime"
-      ],
-      "features": [
-        "Buy Bonus",
-        "Multiplier",
-        "Wild",
-        "Scatter",
-        "Symbol Collection",
-        "Bonus Game"
-      ],
-      "image": "/slots/img/chaos-crew-2-hacksaw-gaming.webp",
-      "screenshot": null,
-      "sourceUrl": "https://slotsreach.com/games/chaos-crew-2-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "dead-mans-trail-dream-drop-relax-gaming",
       "name": "Dead Man's Trail Dream Drop",
       "provider": "Relax Gaming",
@@ -5342,7 +5272,7 @@
         "Scatter",
         "Tumble",
         "Cash Collect",
-        "Hold And Win",
+        "Hold & Win",
         "Mystery Symbol"
       ],
       "image": "/slots/img/big-bass-hold-spinner-megaways-pragmatic-play.webp",
@@ -5406,7 +5336,6 @@
         "Sticky Wilds",
         "Ante Bet",
         "Respins",
-        "Ways",
         "xNudge"
       ],
       "image": "/slots/img/bounty-hunters-nolimit-city.webp",
@@ -5536,7 +5465,6 @@
         "Wild",
         "Scatter",
         "Split Symbols",
-        "Ways",
         "xNudge",
         "xWays"
       ],
@@ -5875,8 +5803,7 @@
         "Tumble",
         "Expanding Wilds",
         "Roaming Wilds",
-        "Expanding Grid",
-        "Ways"
+        "Expanding Grid"
       ],
       "image": "/slots/img/kiss-my-chainsaw-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/kiss-my-chainsaw-nolimit-city-gameplay.webp",
@@ -6231,8 +6158,7 @@
         "Buy Bonus",
         "Tumble",
         "Respins",
-        "Expanding Grid",
-        "Ways"
+        "Expanding Grid"
       ],
       "image": "/slots/img/evil-goblins-xbomb-nolimit-city.webp",
       "screenshot": "https://img.slotsreach.com/screenshots/evil-goblins-nolimit-city-gameplay.webp",
@@ -6266,7 +6192,7 @@
         "Scatter",
         "Expanding Wilds",
         "Respins",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/apollo-pays-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/apollo-pays-big-time-gaming/gameplay-1.webp",
@@ -6398,7 +6324,6 @@
         "Scatter",
         "Sticky Wilds",
         "Expanding Grid",
-        "Ways",
         "xWays"
       ],
       "image": "/slots/img/infectious-5-xways-nolimit-city.webp",
@@ -6557,7 +6482,7 @@
         "Wild",
         "Scatter",
         "Respins",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/floating-dragon-hold-and-spin-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/floating-dragon-pragmatic-play/gameplay-1.webp",
@@ -6590,7 +6515,6 @@
         "Roaming Wilds",
         "Mystery Symbol",
         "Split Symbols",
-        "Ways",
         "xWays"
       ],
       "image": "/slots/img/san-quentin-xways-nolimit-city.webp",
@@ -6921,8 +6845,7 @@
         "Pick Bonus",
         "Stacked Symbols",
         "Random Features",
-        "Retrigger",
-        "Lines"
+        "Retrigger"
       ],
       "image": "/slots/img/the-wizard-of-oz-road-to-emerald-city-light-wonder.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-wizard-of-oz-road-to-emerald-city-light-wonder/gameplay-1.webp",
@@ -7050,7 +6973,7 @@
         "Respins",
         "Cash Collect",
         "Sticky Symbols",
-        "Hold And Win",
+        "Hold & Win",
         "Retrigger"
       ],
       "image": "/slots/img/the-collector-betsoft.webp",
@@ -7083,7 +7006,7 @@
         "Wild",
         "Scatter",
         "Symbol Transformation",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Instant Prize"
       ],
@@ -7118,7 +7041,7 @@
         "Cluster Pays",
         "Symbol Collection",
         "Random Wilds",
-        "Hold And Win",
+        "Hold & Win",
         "Retrigger"
       ],
       "image": "/slots/img/propaganda-2-elk-studios.webp",
@@ -7153,8 +7076,7 @@
         "Sticky Wilds",
         "Ante Bet",
         "Symbol Transformation",
-        "Retrigger",
-        "Ways"
+        "Retrigger"
       ],
       "image": "/slots/img/rat-royale-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/rat-royale-pragmatic-play/gameplay-1.webp",
@@ -7255,8 +7177,7 @@
         "Random Wilds",
         "Expanding Grid",
         "Stacked Wilds",
-        "Retrigger",
-        "Ways"
+        "Retrigger"
       ],
       "image": "/slots/img/moonlight-romance-twilight-microgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/moonlight-romance-twilight-microgaming/gameplay-3.webp",
@@ -7557,8 +7478,7 @@
         "Expanding Wilds",
         "Ante Bet",
         "Symbol Collection",
-        "Bonus Game",
-        "Lines"
+        "Bonus Game"
       ],
       "image": "/slots/img/moon-dynasty-backseat-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/moon-dynasty-backseat-gaming/gameplay-1.webp",
@@ -7624,7 +7544,7 @@
         "Cluster Pays",
         "Symbol Collection",
         "Random Wilds",
-        "Hold And Win",
+        "Hold & Win",
         "Instant Prize"
       ],
       "image": "/slots/img/chunky-carlos-money-mania-playn-go.webp",
@@ -7725,7 +7645,7 @@
         "Multiplier",
         "Wild",
         "Ante Bet",
-        "Hold And Win",
+        "Hold & Win",
         "Wheel Bonus",
         "Expanding Grid",
         "Instant Prize"
@@ -7827,7 +7747,7 @@
         "Multiplier",
         "Sticky Wilds",
         "Ante Bet",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Instant Prize"
       ],
@@ -7864,7 +7784,7 @@
         "Respins",
         "Symbol Collection",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/pots-of-power-dragons-blessing-avatarux.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/pots-of-power-dragons-blessing-avatarux/gameplay-1-20261024.webp",
@@ -7897,8 +7817,7 @@
         "Scatter",
         "Ante Bet",
         "Symbol Collection",
-        "Expanding Grid",
-        "Ways"
+        "Expanding Grid"
       ],
       "image": "/slots/img/triple-beasts-of-fortune-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/triple-beasts-of-fortune-play-n-go/gameplay-1.webp",
@@ -7929,7 +7848,7 @@
         "Multiplier",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Mystery Symbol",
         "Expanding Grid",
         "Instant Prize",
@@ -7967,7 +7886,7 @@
         "Cash Collect",
         "Symbol Collection",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Random Features"
       ],
       "image": "/slots/img/3-fisher-cats-amigo-gaming.webp",
@@ -8240,8 +8159,7 @@
         "Scatter",
         "Cash Collect",
         "Expanding Grid",
-        "Instant Prize",
-        "Ways"
+        "Instant Prize"
       ],
       "image": "/slots/img/cursed-moon-power-collection-playn-go.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/cursed-moon-power-collection-play-n-go/gameplay-1.webp",
@@ -8273,7 +8191,7 @@
         "Wild",
         "Ante Bet",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Instant Prize"
       ],
@@ -8306,7 +8224,7 @@
         "Multiplier",
         "Ante Bet",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Wheel Bonus",
         "Expanding Grid",
         "Instant Prize"
@@ -8343,8 +8261,7 @@
         "Respins",
         "Symbol Collection",
         "Symbol Transformation",
-        "Retrigger",
-        "Lines"
+        "Retrigger"
       ],
       "image": "/slots/img/decay-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/decay-hacksaw-gaming/gameplay-1-20261029.webp",
@@ -8377,7 +8294,7 @@
         "Expanding Wilds",
         "Respins",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/mega-fire-blaze-coyol-diosa-de-la-luna-playtech.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/mega-fire-blaze-coyol-diosa-de-la-luna-playtech/gameplay-1-20261028.webp",
@@ -8411,7 +8328,7 @@
         "Expanding Wilds",
         "Cash Collect",
         "Symbol Transformation",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/agroculture-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/agroculture-relax-gaming/gameplay-1.webp",
@@ -8545,8 +8462,7 @@
         "Ante Bet",
         "Respins",
         "Sticky Symbols",
-        "Random Wilds",
-        "Ways"
+        "Random Wilds"
       ],
       "image": "/slots/img/judgemental-netent.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/judgemental-netent/gameplay-6.webp",
@@ -8852,7 +8768,7 @@
         "Wild",
         "Scatter",
         "Ante Bet",
-        "Hold And Win",
+        "Hold & Win",
         "Wheel Bonus"
       ],
       "image": "/slots/img/enriched-wicked-games.webp",
@@ -9019,7 +8935,7 @@
         "Tumble",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/monopoly-megapots-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monopoly-megapots-big-time-gaming/gameplay-1.webp",
@@ -9052,7 +8968,7 @@
         "Ante Bet",
         "Respins",
         "Cash Collect",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/the-gem-master-betsoft.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-gem-master-betsoft/gameplay-1.webp",
@@ -9153,7 +9069,7 @@
         "Tumble",
         "Gamble",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/millionaire-megapots-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/millionaire-megapots-big-time-gaming/gameplay-1.webp",
@@ -9250,7 +9166,7 @@
         "Ante Bet",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Expanding Grid",
         "Big Symbols",
         "Instant Prize"
@@ -9318,7 +9234,7 @@
         "Jackpot",
         "Roaming Wilds",
         "Random Wilds",
-        "Hold And Win",
+        "Hold & Win",
         "Wheel Bonus"
       ],
       "image": "/slots/img/wolfs-moon-3-zillion-games.webp",
@@ -9451,7 +9367,7 @@
         "Multiplier",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Instant Prize"
       ],
       "image": "/slots/img/le-sortudo-hacksaw-gaming.webp",
@@ -9486,7 +9402,7 @@
         "Wild",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win"
+        "Hold & Win"
       ],
       "image": "/slots/img/monster-quest-big-time-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/monster-quest-big-time-gaming/gameplay-1.webp",
@@ -9585,7 +9501,7 @@
         "Multiplier",
         "Tumble",
         "Ante Bet",
-        "Hold And Win",
+        "Hold & Win",
         "Scatter Pays",
         "Expanding Grid",
         "Retrigger",
@@ -9655,7 +9571,7 @@
         "Tumble",
         "Cash Collect",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Mystery Symbol",
         "Instant Prize"
       ],
@@ -9891,10 +9807,9 @@
         "Cash Collect",
         "Symbol Collection",
         "Jackpot",
-        "Hold And Win",
+        "Hold & Win",
         "Stacked Symbols",
-        "Retrigger",
-        "Ways"
+        "Retrigger"
       ],
       "image": "/slots/img/bison-fire-charge-microgaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/bison-fire-charge-microgaming/gameplay-1-20261027.webp",
@@ -10032,6 +9947,68 @@
       "image": "/slots/img/world-class-kick-off-dream-drop-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/world-class-kick-off-dream-drop-relax-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/world-class-kick-off-dream-drop-relax-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "caishens-cash-pots-pragmatic-play",
+      "name": "Caishen's Cash Pots",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.49,
+      "volatility": "medium",
+      "maxWin": "10,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-04",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Asian",
+        "Chinese",
+        "Fortune"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Wild",
+        "Scatter",
+        "Ante Bet",
+        "Cash Collect",
+        "Instant Prize",
+        "Multiplier Spots"
+      ],
+      "image": "/slots/img/caishens-cash-pots-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/caishens-cash-pots-pragmatic-play/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/caishens-cash-pots-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "orbital-rush-riddec-games",
+      "name": "Orbital Rush",
+      "provider": "Riddec Games",
+      "providerSlug": "riddec-games",
+      "rtp": 96,
+      "volatility": "medium-high",
+      "maxWin": "1,000x",
+      "grid": "100x1",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-04",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Space",
+        "Dice"
+      ],
+      "features": [
+        "Multiplier",
+        "Cash Out"
+      ],
+      "image": "/slots/img/orbital-rush-riddec-games.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/orbital-rush-riddec-games/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/orbital-rush-riddec-games",
       "demoUrl": null
     }
   ]
