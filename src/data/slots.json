@@ -1,42 +1,13 @@
 {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-27",
   "source": "slotsreach",
-  "total": 6741,
+  "total": 6745,
   "thumbs": {
     "downloaded": 1,
     "failed": 0,
     "errors": {}
   },
   "games": [
-    {
-      "slug": "fortune-tiger-pg-soft",
-      "name": "Fortune Tiger",
-      "provider": "PG Soft",
-      "providerSlug": "pg-soft",
-      "rtp": 96.81,
-      "volatility": "medium",
-      "maxWin": "2,500x",
-      "grid": "3x3",
-      "hitFrequency": 23.15,
-      "releaseDate": "2022-08-22",
-      "rating": 10,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Animals",
-        "Chinese",
-        "Tiger"
-      ],
-      "features": [
-        "Multiplier",
-        "Respins",
-        "Sticky Symbols"
-      ],
-      "image": "/slots/img/fortune-tiger-pg-soft.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/fortune-tiger-pg-soft-gameplay.png",
-      "sourceUrl": "https://slotsreach.com/games/fortune-tiger-pg-soft",
-      "demoUrl": null
-    },
     {
       "slug": "gates-of-olympus-pragmatic-play",
       "name": "Gates of Olympus",
@@ -9857,6 +9828,40 @@
       "image": "/slots/img/heist-guys-2-elk-studios.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/heist-guys-2-elk-studios/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/heist-guys-2-elk-studios",
+      "demoUrl": null
+    },
+    {
+      "slug": "ginger-wins-peter-sons",
+      "name": "Ginger Wins",
+      "provider": "Peter & Sons",
+      "providerSlug": "peter-sons",
+      "rtp": 96.4,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "5x4-6x4",
+      "hitFrequency": 25.06,
+      "releaseDate": "2026-06-01",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Adventure",
+        "Jungle"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Expanding Wilds",
+        "Sticky Wilds",
+        "Expanding Grid",
+        "Retrigger"
+      ],
+      "image": "/slots/img/ginger-wins-peter-sons.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/ginger-wins-peter-sons/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/ginger-wins-peter-sons",
       "demoUrl": null
     }
   ]
