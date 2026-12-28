@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-27",
+  "fetchedAt": "2026-12-28",
   "source": "slotsreach",
-  "total": 6745,
+  "total": 6757,
   "thumbs": {
-    "downloaded": 1,
+    "downloaded": 6,
     "failed": 0,
     "errors": {}
   },
@@ -560,39 +560,6 @@
       "demoUrl": null
     },
     {
-      "slug": "mental-2-nolimit-city",
-      "name": "Mental 2",
-      "provider": "Nolimit City",
-      "providerSlug": "nolimit-city",
-      "rtp": 96.06,
-      "volatility": "very-high",
-      "maxWin": "99,999x",
-      "grid": "3-2-3-2-3",
-      "hitFrequency": 31.41,
-      "releaseDate": "2025-03-25",
-      "rating": 9,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Horror",
-        "Dark",
-        "Gothic"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Sticky Wilds",
-        "Symbol Transformation",
-        "Expanding Grid"
-      ],
-      "image": "/slots/img/mental-2-nolimit-city.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/mental-2-nolimit-city/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/mental-2-nolimit-city",
-      "demoUrl": null
-    },
-    {
       "slug": "pearl-harbor-nolimit-city",
       "name": "Pearl Harbor",
       "provider": "Nolimit City",
@@ -781,39 +748,6 @@
       "image": "/slots/img/slayers-inc-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/slayers-inc-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/slayers-inc-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "fire-in-the-hole-2-nolimit-city",
-      "name": "Fire in the Hole 2",
-      "provider": "Nolimit City",
-      "providerSlug": "nolimit-city",
-      "rtp": 96.07,
-      "volatility": "very-high",
-      "maxWin": "65,000x",
-      "grid": "6x3-6x6",
-      "hitFrequency": null,
-      "releaseDate": "2024-02-20",
-      "rating": 9,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Fantasy",
-        "Mining",
-        "Gold"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Ante Bet",
-        "Expanding Grid"
-      ],
-      "image": "/slots/img/fire-in-the-hole-2-nolimit-city.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/fire-in-the-hole-2-nolimit-city/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/fire-in-the-hole-2-nolimit-city",
       "demoUrl": null
     },
     {
@@ -2176,40 +2110,6 @@
       "demoUrl": null
     },
     {
-      "slug": "snake-arena-2-relax-gaming",
-      "name": "Snake Arena 2",
-      "provider": "Relax Gaming",
-      "providerSlug": "relax-gaming",
-      "rtp": 96.1,
-      "volatility": "high",
-      "maxWin": "50,000x",
-      "grid": "6x4",
-      "hitFrequency": null,
-      "releaseDate": "2025-11-18",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Cyberpunk",
-        "Sci Fi",
-        "Warriors"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Sticky Wilds",
-        "Ante Bet",
-        "Expanding Grid",
-        "Pick Bonus"
-      ],
-      "image": "/slots/img/snake-arena-2-relax-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/snake-arena-2-relax-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/snake-arena-2-relax-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "treasure-tumble-dream-drop-relax-gaming",
       "name": "Treasure Tumble Dream Drop",
       "provider": "Relax Gaming",
@@ -2241,38 +2141,6 @@
       "image": "/slots/img/treasure-tumble-dream-drop-relax-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/treasure-tumble-dream-drop-relax-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/treasure-tumble-dream-drop-relax-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "bangkok-hilton-nolimit-city",
-      "name": "Bangkok Hilton",
-      "provider": "Nolimit City",
-      "providerSlug": "nolimit-city",
-      "rtp": 96.1,
-      "volatility": "very-high",
-      "maxWin": "44,444x",
-      "grid": "2-3-4-4-4-4",
-      "hitFrequency": null,
-      "releaseDate": "2025-10-28",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Asian",
-        "Crime"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Scatter",
-        "Expanding Wilds",
-        "Sticky Wilds",
-        "Respins",
-        "Expanding Symbols"
-      ],
-      "image": "/slots/img/bangkok-hilton-nolimit-city.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/bangkok-hilton-nolimit-city/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/bangkok-hilton-nolimit-city",
       "demoUrl": null
     },
     {
@@ -3166,39 +3034,6 @@
       "image": "/slots/img/hounds-of-hell-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/hounds-of-hell-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/hounds-of-hell-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "duck-hunters-nolimit-city",
-      "name": "Duck Hunters",
-      "provider": "Nolimit City",
-      "providerSlug": "nolimit-city",
-      "rtp": 96.05,
-      "volatility": "very-high",
-      "maxWin": "30,000x",
-      "grid": "6x5",
-      "hitFrequency": 17.07,
-      "releaseDate": "2025-02-11",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Animals",
-        "Nature",
-        "Comedy"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Cluster Pays",
-        "Multiplier Spots"
-      ],
-      "image": "/slots/img/duck-hunters-nolimit-city.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/duck-hunters-nolimit-city/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/duck-hunters-nolimit-city",
       "demoUrl": null
     },
     {
@@ -6605,38 +6440,6 @@
       "demoUrl": null
     },
     {
-      "slug": "white-rabbit-megaways-big-time-gaming",
-      "name": "White Rabbit Megaways",
-      "provider": "Big Time Gaming",
-      "providerSlug": "big-time-gaming",
-      "rtp": 97.24,
-      "volatility": "medium-high",
-      "maxWin": "17,420x",
-      "grid": "5x2-12",
-      "hitFrequency": null,
-      "releaseDate": "2017-10-25",
-      "rating": 8,
-      "payType": "megaways",
-      "isNew": false,
-      "themes": [
-        "Fantasy",
-        "Gems",
-        "Fairytale"
-      ],
-      "features": [
-        "Free Spins",
-        "Megaways",
-        "Buy Bonus",
-        "Scatter",
-        "Expanding Grid",
-        "Stacked Wilds"
-      ],
-      "image": "/slots/img/white-rabbit-megaways-big-time-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/white-rabbit-megaways-big-time-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/white-rabbit-megaways-big-time-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "the-wizard-of-oz-road-to-emerald-city-light-wonder",
       "name": "The Wizard of Oz: Road to Emerald City",
       "provider": "Light & Wonder",
@@ -9862,6 +9665,204 @@
       "image": "/slots/img/ginger-wins-peter-sons.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/ginger-wins-peter-sons/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/ginger-wins-peter-sons",
+      "demoUrl": null
+    },
+    {
+      "slug": "fire-eruption-octoplay",
+      "name": "Fire Eruption",
+      "provider": "Octoplay",
+      "providerSlug": "octoplay",
+      "rtp": 95.74,
+      "volatility": "high",
+      "maxWin": "5,000x",
+      "grid": "5x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-01",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Mythology",
+        "Fruit",
+        "Fire",
+        "Volcano"
+      ],
+      "features": [
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Ante Bet",
+        "Cash Collect",
+        "Jackpot",
+        "Hold & Win",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/fire-eruption-octoplay.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/fire-eruption-octoplay/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/fire-eruption-octoplay",
+      "demoUrl": null
+    },
+    {
+      "slug": "track-n-gold-playn-go",
+      "name": "Track n' Gold",
+      "provider": "Play'n GO",
+      "providerSlug": "playn-go",
+      "rtp": 96.2,
+      "volatility": null,
+      "maxWin": "5,500x",
+      "grid": "5x3-5x5",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-28",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Trains",
+        "Gold"
+      ],
+      "features": [
+        "Free Spins",
+        "Multiplier",
+        "Respins",
+        "Random Wilds",
+        "Hold & Win",
+        "Expanding Grid",
+        "Big Symbols",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/track-n-gold-playn-go.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/track-n-gold-playn-go/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/track-n-gold-playn-go",
+      "demoUrl": null
+    },
+    {
+      "slug": "3-cursed-chests-hold-win-hacksaw-gaming",
+      "name": "3 Cursed Chests: Hold & Win",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 96.3,
+      "volatility": "medium",
+      "maxWin": "2,500x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-28",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Pirate",
+        "Treasure",
+        "Underwater"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Respins",
+        "Cash Collect",
+        "Hold & Win",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/3-cursed-chests-hold-win-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/3-cursed-chests-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/3-cursed-chests-hold-win-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "football-hits-amigo-gaming",
+      "name": "Football Hits",
+      "provider": "Amigo Gaming",
+      "providerSlug": "amigo-gaming",
+      "rtp": 96.03,
+      "volatility": "high",
+      "maxWin": "2,000x",
+      "grid": "5x3",
+      "hitFrequency": 26.88,
+      "releaseDate": "2026-05-28",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Sports",
+        "Football"
+      ],
+      "features": [
+        "Cash Collect",
+        "Jackpot",
+        "Hold & Win",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/football-hits-amigo-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/football-hits-amigo-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/football-hits-amigo-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "true-grit-redemption-2-nolimit-city",
+      "name": "True Grit Redemption 2",
+      "provider": "Nolimit City",
+      "providerSlug": "nolimit-city",
+      "rtp": 96.07,
+      "volatility": "very-high",
+      "maxWin": "34,000x",
+      "grid": "6x4 + enhancer row",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-26",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Western",
+        "Dark"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Expanding Wilds",
+        "Multiple Grids"
+      ],
+      "image": "/slots/img/true-grit-redemption-2-nolimit-city.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/true-grit-redemption-2-nolimit-city/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/true-grit-redemption-2-nolimit-city",
+      "demoUrl": null
+    },
+    {
+      "slug": "the-big-dog-house-pragmatic-play",
+      "name": "The Big Dog House",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.53,
+      "volatility": "medium",
+      "maxWin": "15,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-21",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Cartoon",
+        "Dogs"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Expanding Wilds",
+        "Sticky Wilds",
+        "Ante Bet",
+        "Big Symbols"
+      ],
+      "image": "/slots/img/the-big-dog-house-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/the-big-dog-house-pragmatic-play/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/the-big-dog-house-pragmatic-play",
       "demoUrl": null
     }
   ]
