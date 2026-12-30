@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-30",
   "source": "slotsreach",
-  "total": 6781,
+  "total": 6798,
   "thumbs": {
-    "downloaded": 0,
+    "downloaded": 6,
     "failed": 0,
     "errors": {}
   },
@@ -346,7 +346,7 @@
       "maxWin": "15,000x",
       "grid": "6x5",
       "hitFrequency": null,
-      "releaseDate": "2026-03-27",
+      "releaseDate": "2026-05-07",
       "rating": 9,
       "payType": "scatter-pays",
       "isNew": false,
@@ -2095,41 +2095,6 @@
       "demoUrl": null
     },
     {
-      "slug": "le-santa-hacksaw-gaming",
-      "name": "Le Santa",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.14,
-      "volatility": "medium",
-      "maxWin": "20,000x",
-      "grid": "6x5",
-      "hitFrequency": 41.33,
-      "releaseDate": "2025-11-27",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Christmas",
-        "Winter"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Tumble",
-        "Cluster Pays",
-        "Symbol Collection",
-        "Jackpot",
-        "Bonus Game",
-        "Golden Squares",
-        "FeatureSpins"
-      ],
-      "image": "/slots/img/le-santa-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/le-santa-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-santa-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "spear-of-athena-hacksaw-gaming",
       "name": "Spear of Athena",
       "provider": "Hacksaw Gaming",
@@ -2366,41 +2331,6 @@
       "demoUrl": null
     },
     {
-      "slug": "sweet-bonanza-super-scatter-pragmatic-play",
-      "name": "Sweet Bonanza Super Scatter",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 96.51,
-      "volatility": "high",
-      "maxWin": "50,000x",
-      "grid": "6x5",
-      "hitFrequency": null,
-      "releaseDate": "2025-07-31",
-      "rating": 8,
-      "payType": "scatter-pays",
-      "isNew": false,
-      "themes": [
-        "Fruit",
-        "Food",
-        "Candy"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Tumble",
-        "Ante Bet",
-        "Scatter Pays",
-        "Instant Prize",
-        "Super Scatter"
-      ],
-      "image": "/slots/img/sweet-bonanza-super-scatter-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/sweet-bonanza-super-scatter-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/sweet-bonanza-super-scatter-pragmatic-play",
-      "demoUrl": null
-    },
-    {
       "slug": "majestic-fury-megaways-unleashed-blueprint-gaming",
       "name": "Majestic Fury Megaways Unleashed",
       "provider": "Blueprint Gaming",
@@ -2439,7 +2369,7 @@
       "provider": "ELK Studios",
       "providerSlug": "elk-studios",
       "rtp": 94,
-      "volatility": "high",
+      "volatility": "medium-high",
       "maxWin": "10,000x",
       "grid": "6x6-8x8",
       "hitFrequency": 25,
@@ -2973,38 +2903,6 @@
       "demoUrl": null
     },
     {
-      "slug": "oxygen-2-elk-studios",
-      "name": "Oxygen 2",
-      "provider": "ELK Studios",
-      "providerSlug": "elk-studios",
-      "rtp": 94,
-      "volatility": "high",
-      "maxWin": "25,000x",
-      "grid": "6x7",
-      "hitFrequency": 29,
-      "releaseDate": "2025-03-04",
-      "rating": 8,
-      "payType": "cluster",
-      "isNew": false,
-      "themes": [
-        "Fantasy",
-        "Underwater"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Tumble",
-        "Cluster Pays",
-        "Multiplier Spots",
-        "X-iter"
-      ],
-      "image": "/slots/img/oxygen-2-elk-studios.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/oxygen-2-elk-studios/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/oxygen-2-elk-studios",
-      "demoUrl": null
-    },
-    {
       "slug": "raging-waterfall-megaways-pragmatic-play",
       "name": "Raging Waterfall Megaways",
       "provider": "Pragmatic Play",
@@ -3209,44 +3107,6 @@
       "image": "/slots/img/phoenix-duelreels-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/phoenix-duelreels-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/phoenix-duelreels-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "le-viking-hacksaw-gaming",
-      "name": "Le Viking",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.32,
-      "volatility": "medium",
-      "maxWin": "10,000x",
-      "grid": "6x5",
-      "hitFrequency": 38.17,
-      "releaseDate": "2025-01-16",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Adventure",
-        "Cartoon",
-        "Norse",
-        "Vikings"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Scatter",
-        "Ante Bet",
-        "Cash Collect",
-        "Sticky Symbols",
-        "Hold & Win",
-        "Multiplier Spots",
-        "Golden Squares",
-        "FeatureSpins"
-      ],
-      "image": "/slots/img/le-viking-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/screenshots/le-viking-hacksaw-gaming-gameplay.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-viking-hacksaw-gaming",
       "demoUrl": null
     },
     {
@@ -3476,37 +3336,6 @@
       "image": "/slots/img/snow-slingers-hacksaw-gaming.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/snow-slingers-hacksaw-gaming/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/snow-slingers-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
-      "slug": "mahjong-wins-3-black-scatter-pragmatic-play",
-      "name": "Mahjong Wins 3 Black Scatter",
-      "provider": "Pragmatic Play",
-      "providerSlug": "pragmatic-play",
-      "rtp": 97,
-      "volatility": "high",
-      "maxWin": "100,000x",
-      "grid": "4-5-5-5-4",
-      "hitFrequency": null,
-      "releaseDate": "2024-11-26",
-      "rating": 8,
-      "payType": "ways",
-      "isNew": false,
-      "themes": [
-        "Asian",
-        "Chinese",
-        "Mahjong"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Tumble",
-        "Symbol Transformation"
-      ],
-      "image": "/slots/img/mahjong-wins-3-black-scatter-pragmatic-play.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/mahjong-wins-3-black-scatter-pragmatic-play/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/mahjong-wins-3-black-scatter-pragmatic-play",
       "demoUrl": null
     },
     {
@@ -3838,39 +3667,6 @@
       "image": "/slots/img/good-luck-spell-evoplay.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/good-luck-spell-evoplay/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/good-luck-spell-evoplay",
-      "demoUrl": null
-    },
-    {
-      "slug": "donny-dough-hacksaw-gaming",
-      "name": "Donny Dough",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 96.26,
-      "volatility": "medium",
-      "maxWin": "10,000x",
-      "grid": "5x4",
-      "hitFrequency": 30,
-      "releaseDate": "2024-08-14",
-      "rating": 8,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Money",
-        "Game Show",
-        "Comedy"
-      ],
-      "features": [
-        "Free Spins",
-        "Buy Bonus",
-        "Multiplier",
-        "Respins",
-        "Sticky Symbols",
-        "Instant Prize",
-        "FeatureSpins"
-      ],
-      "image": "/slots/img/donny-dough-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/donny-dough-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/donny-dough-hacksaw-gaming",
       "demoUrl": null
     },
     {
@@ -8333,6 +8129,39 @@
       "demoUrl": null
     },
     {
+      "slug": "le-sortudo-hacksaw-gaming",
+      "name": "Le Sortudo",
+      "provider": "Hacksaw Gaming",
+      "providerSlug": "hacksaw-gaming",
+      "rtp": 95.29,
+      "volatility": "very-high",
+      "maxWin": "10,000x",
+      "grid": "3x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-08-04",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Irish",
+        "Cartoon",
+        "Brazilian"
+      ],
+      "features": [
+        "Buy Bonus",
+        "Multiplier",
+        "Cash Collect",
+        "Jackpot",
+        "Hold & Win",
+        "Instant Prize",
+        "Golden Squares"
+      ],
+      "image": "/slots/img/le-sortudo-hacksaw-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/le-sortudo-hacksaw-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/le-sortudo-hacksaw-gaming",
+      "demoUrl": null
+    },
+    {
       "slug": "zombie-dawgs-backseat-gaming",
       "name": "Zombie Dawgs",
       "provider": "Backseat Gaming",
@@ -9097,39 +8926,6 @@
       "demoUrl": null
     },
     {
-      "slug": "le-sortudo-hacksaw-gaming",
-      "name": "Le Sortudo",
-      "provider": "Hacksaw Gaming",
-      "providerSlug": "hacksaw-gaming",
-      "rtp": 95.29,
-      "volatility": "very-high",
-      "maxWin": "10,000x",
-      "grid": "3x3",
-      "hitFrequency": null,
-      "releaseDate": "2026-06-25",
-      "rating": 7,
-      "payType": "lines",
-      "isNew": false,
-      "themes": [
-        "Irish",
-        "Cartoon",
-        "Brazilian"
-      ],
-      "features": [
-        "Buy Bonus",
-        "Multiplier",
-        "Cash Collect",
-        "Jackpot",
-        "Hold & Win",
-        "Instant Prize",
-        "Golden Squares"
-      ],
-      "image": "/slots/img/le-sortudo-hacksaw-gaming.webp",
-      "screenshot": "https://img.slotsreach.com/slot-images/le-sortudo-hacksaw-gaming/gameplay-1.webp",
-      "sourceUrl": "https://slotsreach.com/games/le-sortudo-hacksaw-gaming",
-      "demoUrl": null
-    },
-    {
       "slug": "monster-quest-big-time-gaming",
       "name": "Monster Quest",
       "provider": "Big Time Gaming",
@@ -9601,6 +9397,40 @@
       "demoUrl": null
     },
     {
+      "slug": "huff-n-lots-of-goals-light-wonder",
+      "name": "Huff N Lots of Goals",
+      "provider": "Light & Wonder",
+      "providerSlug": "light-wonder",
+      "rtp": 96.05,
+      "volatility": "high",
+      "maxWin": "7,800x",
+      "grid": "5x3-5x6",
+      "hitFrequency": null,
+      "releaseDate": "2026-06-08",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Sports",
+        "Football"
+      ],
+      "features": [
+        "Free Spins",
+        "Scatter",
+        "Symbol Collection",
+        "Jackpot",
+        "Wheel Bonus",
+        "Expanding Grid",
+        "Big Symbols",
+        "Huff N' Puff"
+      ],
+      "image": "/slots/img/huff-n-lots-of-goals-light-wonder.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/huff-n-lots-of-goals-light-and-wonder/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/huff-n-lots-of-goals-light-wonder",
+      "demoUrl": null
+    },
+    {
       "slug": "marlin-masters-og-hacksaw-gaming",
       "name": "Marlin Masters OG",
       "provider": "Hacksaw Gaming",
@@ -9639,8 +9469,8 @@
       "name": "Fishin' Frenzy: The Big Match",
       "provider": "Blueprint Gaming",
       "providerSlug": "blueprint-gaming",
-      "rtp": 95,
-      "volatility": "high",
+      "rtp": 93,
+      "volatility": "medium",
       "maxWin": "2,500x",
       "grid": "5x3",
       "hitFrequency": null,
@@ -10024,6 +9854,170 @@
       "image": "/slots/img/the-big-dog-house-pragmatic-play.webp",
       "screenshot": "https://img.slotsreach.com/slot-images/the-big-dog-house-pragmatic-play/gameplay-1.webp",
       "sourceUrl": "https://slotsreach.com/games/the-big-dog-house-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "whats-up-witches-netent",
+      "name": "What's Up? Witches",
+      "provider": "NetEnt",
+      "providerSlug": "netent",
+      "rtp": 96.03,
+      "volatility": "very-high",
+      "maxWin": "10,180x",
+      "grid": "4-6-6-6-6-4",
+      "hitFrequency": 22.78,
+      "releaseDate": "2026-05-21",
+      "rating": 7,
+      "payType": "ways",
+      "isNew": false,
+      "themes": [
+        "Anime",
+        "Magic",
+        "Witches"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Scatter",
+        "Bonus Game"
+      ],
+      "image": "/slots/img/whats-up-witches-netent.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/whats-up-witches-netent/gameplay-1.jpg",
+      "sourceUrl": "https://slotsreach.com/games/whats-up-witches-netent",
+      "demoUrl": null
+    },
+    {
+      "slug": "coinboy-amigo-gaming",
+      "name": "Coinboy",
+      "provider": "Amigo Gaming",
+      "providerSlug": "amigo-gaming",
+      "rtp": 96.05,
+      "volatility": "medium-high",
+      "maxWin": "4,000x",
+      "grid": "5x3",
+      "hitFrequency": 28.17,
+      "releaseDate": "2026-05-21",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Animals",
+        "Western",
+        "Cartoon"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Scatter",
+        "Symbol Collection",
+        "Jackpot",
+        "Hold & Win",
+        "Wheel Bonus",
+        "Pick Bonus"
+      ],
+      "image": "/slots/img/coinboy-amigo-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/coinboy-amigo-gaming/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/coinboy-amigo-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "midnight-marauder-clusterbreaker-relax-gaming",
+      "name": "Midnight Marauder Clusterbreaker",
+      "provider": "Relax Gaming",
+      "providerSlug": "relax-gaming",
+      "rtp": 96.1,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "4x4",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-20",
+      "rating": 7,
+      "payType": "cluster",
+      "isNew": false,
+      "themes": [
+        "Money",
+        "Crime",
+        "Heist"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Tumble",
+        "Ante Bet",
+        "Cluster Pays",
+        "Symbol Transformation",
+        "Hold & Win"
+      ],
+      "image": "/slots/img/midnight-marauder-clusterbreaker-relax-gaming.webp",
+      "screenshot": "https://img.slotsreach.com/screenshots/midnight-marauder-clusterbreaker-relax-gaming-gameplay.webp",
+      "sourceUrl": "https://slotsreach.com/games/midnight-marauder-clusterbreaker-relax-gaming",
+      "demoUrl": null
+    },
+    {
+      "slug": "dragons-gate-bonus-choice-pragmatic-play",
+      "name": "Dragon's Gate - Bonus Choice",
+      "provider": "Pragmatic Play",
+      "providerSlug": "pragmatic-play",
+      "rtp": 96.5,
+      "volatility": "high",
+      "maxWin": "10,000x",
+      "grid": "5x3",
+      "hitFrequency": null,
+      "releaseDate": "2026-05-18",
+      "rating": 7,
+      "payType": "lines",
+      "isNew": false,
+      "themes": [
+        "Mythology",
+        "Chinese",
+        "Dragons"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Scatter",
+        "Respins",
+        "Jackpot",
+        "Hold & Win",
+        "Instant Prize"
+      ],
+      "image": "/slots/img/dragons-gate-bonus-choice-pragmatic-play.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/dragons-gate-bonus-choice-pragmatic-play/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/dragons-gate-bonus-choice-pragmatic-play",
+      "demoUrl": null
+    },
+    {
+      "slug": "tasty-bonanza-max-scatter-booming-games",
+      "name": "Tasty Bonanza Max Scatter",
+      "provider": "Booming Games",
+      "providerSlug": "booming-games",
+      "rtp": 95.9,
+      "volatility": "high",
+      "maxWin": "15,000x",
+      "grid": "6x5",
+      "hitFrequency": 35.93,
+      "releaseDate": "2026-05-18",
+      "rating": 7,
+      "payType": "scatter-pays",
+      "isNew": false,
+      "themes": [
+        "Fantasy",
+        "Food",
+        "Candy"
+      ],
+      "features": [
+        "Free Spins",
+        "Buy Bonus",
+        "Multiplier",
+        "Scatter",
+        "Tumble",
+        "Scatter Pays",
+        "Random Features"
+      ],
+      "image": "/slots/img/tasty-bonanza-max-scatter-booming-games.webp",
+      "screenshot": "https://img.slotsreach.com/slot-images/tasty-bonanza-max-scatter-booming-games/gameplay-1.webp",
+      "sourceUrl": "https://slotsreach.com/games/tasty-bonanza-max-scatter-booming-games",
       "demoUrl": null
     }
   ]
